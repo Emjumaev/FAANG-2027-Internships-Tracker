@@ -4866,9 +4866,9 @@
       "url": "https://careers.cisco.com/global/en/job/2025180"
     },
     "cisco:2025611": {
-      "active": true,
+      "active": false,
       "category": "AI/ML",
-      "closed": "2026-11-13",
+      "closed": "2026-11-28",
       "company": "Cisco",
       "degrees": [
         "PhD"
@@ -8758,7 +8758,7 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=130095"
     },
     "ibm:130103": {
-      "active": false,
+      "active": true,
       "category": "Software",
       "closed": "2026-11-28",
       "company": "IBM",
@@ -9716,7 +9716,7 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=132806"
     },
     "ibm:132822": {
-      "active": false,
+      "active": true,
       "category": "Backend/Infra",
       "closed": "2026-11-28",
       "company": "IBM",
@@ -9814,7 +9814,7 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=133067"
     },
     "ibm:133127": {
-      "active": false,
+      "active": true,
       "category": "Backend/Infra",
       "closed": "2026-11-28",
       "company": "IBM",
@@ -9974,7 +9974,7 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=133782"
     },
     "ibm:133801": {
-      "active": false,
+      "active": true,
       "category": "AI/ML",
       "closed": "2026-11-28",
       "company": "IBM",
@@ -10570,7 +10570,7 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=137105"
     },
     "ibm:137106": {
-      "active": false,
+      "active": true,
       "category": "Backend/Infra",
       "closed": "2026-11-28",
       "company": "IBM",
@@ -10910,9 +10910,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=139618"
     },
     "ibm:139670": {
-      "active": true,
+      "active": false,
       "category": "Backend/Infra",
-      "closed": "2026-11-22",
+      "closed": "2026-11-28",
       "company": "IBM",
       "degrees": [],
       "external_id": "139670",
@@ -26255,5 +26255,5 @@
       "url": "https://wise.jobs/job/software-engineering-intern-in-london-jid-4355"
     }
   },
-  "updated_at": "2026-11-28T16:59:39Z"
+  "updated_at": "2026-11-28T23:48:37Z"
 }
