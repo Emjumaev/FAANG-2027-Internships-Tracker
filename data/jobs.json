@@ -8214,9 +8214,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=128807"
     },
     "ibm:128815": {
-      "active": true,
+      "active": false,
       "category": "Software",
-      "closed": "2026-11-27",
+      "closed": "2026-11-29",
       "company": "IBM",
       "degrees": [],
       "external_id": "128815",
@@ -8710,9 +8710,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=130074"
     },
     "ibm:130092": {
-      "active": true,
+      "active": false,
       "category": "Software",
-      "closed": "2026-11-27",
+      "closed": "2026-11-29",
       "company": "IBM",
       "degrees": [],
       "external_id": "130092",
@@ -9684,9 +9684,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=132725"
     },
     "ibm:132776": {
-      "active": true,
+      "active": false,
       "category": "Data",
-      "closed": "2026-11-27",
+      "closed": "2026-11-29",
       "company": "IBM",
       "degrees": [],
       "external_id": "132776",
@@ -9716,14 +9716,14 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=132806"
     },
     "ibm:132822": {
-      "active": false,
+      "active": true,
       "category": "Backend/Infra",
       "closed": "2026-11-29",
       "company": "IBM",
       "degrees": [],
       "external_id": "132822",
       "first_seen": "2026-10-15",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "locations": [
         "ROCHESTER, United States"
       ],
@@ -9862,14 +9862,14 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=133140"
     },
     "ibm:133145": {
-      "active": false,
+      "active": true,
       "category": "Backend/Infra",
       "closed": "2026-11-29",
       "company": "IBM",
       "degrees": [],
       "external_id": "133145",
       "first_seen": "2026-10-15",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "locations": [
         "Multiple Cities"
       ],
@@ -9974,14 +9974,14 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=133782"
     },
     "ibm:133801": {
-      "active": false,
+      "active": true,
       "category": "AI/ML",
       "closed": "2026-11-29",
       "company": "IBM",
       "degrees": [],
       "external_id": "133801",
       "first_seen": "2026-10-15",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "locations": [
         "Yorktown Heights, United States"
       ],
@@ -11546,14 +11546,14 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=146757"
     },
     "ibm:146898": {
-      "active": false,
+      "active": true,
       "category": "Frontend",
       "closed": "2026-11-28",
       "company": "IBM",
       "degrees": [],
       "external_id": "146898",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "locations": [
         "Multiple Cities"
       ],
@@ -24727,7 +24727,7 @@
       "locations": [
         "NL - Amsterdam, Netherlands"
       ],
-      "posted": "2026-11-19",
+      "posted": "2026-11-18",
       "title": "Consulting & Analytics Summer Intern (Dutch Speakers)",
       "url": "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/NL---Amsterdam-Netherlands/Consulting---Analytics-Summer-Intern_REF089622W-2"
     },
@@ -24742,7 +24742,7 @@
       "locations": [
         "DE - Frankfurt, Germany"
       ],
-      "posted": "2026-11-27",
+      "posted": "2026-11-26",
       "title": "Consulting & Analytics Summer Intern",
       "url": "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/DE---Frankfurt-Germany/Consulting---Analytics-Summer-Intern_REF089625W-2"
     },
@@ -24757,7 +24757,7 @@
       "locations": [
         "PL - Warsaw, Poland"
       ],
-      "posted": "2026-11-18",
+      "posted": "2026-11-17",
       "title": "Software Engineer Intern",
       "url": "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/PL---Warsaw-Poland/Software-Engineer-Intern_REF089675W-2"
     },
@@ -25011,7 +25011,7 @@
       "locations": [
         "PT - Lisbon, Portugal"
       ],
-      "posted": "2026-11-19",
+      "posted": "2026-11-18",
       "title": "Consulting & Analytics Summer Intern",
       "url": "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/PT---Lisbon-Portugal/Consulting---Analytics-Summer-Intern_REF090118W-2"
     },
@@ -26255,5 +26255,5 @@
       "url": "https://wise.jobs/job/software-engineering-intern-in-london-jid-4355"
     }
   },
-  "updated_at": "2026-11-29T07:37:23Z"
+  "updated_at": "2026-11-29T17:03:05Z"
 }
