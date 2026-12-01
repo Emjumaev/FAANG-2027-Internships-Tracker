@@ -821,9 +821,9 @@
       "url": "https://www.amazon.jobs/en/jobs/10489527/software-dev-intern"
     },
     "amazon:10503558": {
-      "active": true,
+      "active": false,
       "category": "Software",
-      "closed": "2026-11-05",
+      "closed": "2026-12-01",
       "company": "Amazon",
       "degrees": [],
       "external_id": "10503558",
@@ -1020,8 +1020,9 @@
       "url": "https://www.amazon.jobs/en/jobs/10538066/ml-systems-software-development-engineer-intern-annapurna-labs-2027"
     },
     "amazon:10544261": {
-      "active": true,
+      "active": false,
       "category": "Security",
+      "closed": "2026-12-01",
       "company": "Amazon",
       "degrees": [],
       "external_id": "10544261",
@@ -2045,8 +2046,9 @@
       "url": "https://www.amazon.jobs/en/jobs/10576777/physical-security-specialist-intern-2027-internship-dub-west"
     },
     "amazon:10576785": {
-      "active": true,
+      "active": false,
       "category": "Software",
+      "closed": "2026-12-01",
       "company": "Amazon",
       "degrees": [],
       "external_id": "10576785",
@@ -3733,6 +3735,21 @@
       "title": "Software Undergrad Engineering Internships",
       "url": "https://jobs.apple.com/en-us/details/200664785/software-undergrad-engineering-internships"
     },
+    "apple:200670629": {
+      "active": true,
+      "category": "AI/ML",
+      "company": "Apple",
+      "degrees": [],
+      "external_id": "200670629",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "locations": [
+        "Beijing"
+      ],
+      "posted": "2026-07-01",
+      "title": "CV/ML Intern (Video Reasoning & Photography Intelligence)",
+      "url": "https://jobs.apple.com/en-us/details/200670629/cv-ml-intern-video-reasoning-photography-intelligence"
+    },
     "apple:200673612": {
       "active": true,
       "category": "Data",
@@ -4325,6 +4342,21 @@
       "title": "Research Scientist Intern \u2013 Human-Centric Generative AI",
       "url": "https://jobs.apple.com/en-us/details/200690377/research-scientist-intern-human-centric-generative-ai"
     },
+    "apple:200690664": {
+      "active": true,
+      "category": "Backend/Infra",
+      "company": "Apple",
+      "degrees": [],
+      "external_id": "200690664",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "locations": [
+        "London"
+      ],
+      "posted": "2026-10-22",
+      "title": "Internship - Compiler Engineering",
+      "url": "https://jobs.apple.com/en-us/details/200690664/internship-compiler-engineering"
+    },
     "apple:200690892": {
       "active": true,
       "category": "AI/ML",
@@ -4614,6 +4646,21 @@
       "title": "Software Engineering Intern, Creativity Apps - Copenhagen, Denmark",
       "url": "https://jobs.apple.com/en-us/details/200695425/software-engineering-intern-creativity-apps-copenhagen-denmark"
     },
+    "apple:200695453": {
+      "active": true,
+      "category": "Software",
+      "company": "Apple",
+      "degrees": [],
+      "external_id": "200695453",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "locations": [
+        "Munich"
+      ],
+      "posted": "2026-11-30",
+      "title": "Internship - Software Development Engineer",
+      "url": "https://jobs.apple.com/en-us/details/200695453/internship-software-development-engineer"
+    },
     "apple:200695667": {
       "active": false,
       "category": "Software",
@@ -4704,6 +4751,23 @@
       "posted": "2026-11-30",
       "title": "Internship - Machine Learning Research",
       "url": "https://jobs.apple.com/en-us/details/200697022/internship-machine-learning-research"
+    },
+    "apple:200697050": {
+      "active": true,
+      "category": "AI/ML",
+      "company": "Apple",
+      "degrees": [
+        "PhD"
+      ],
+      "external_id": "200697050",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "locations": [
+        "Cambridge"
+      ],
+      "posted": "2026-12-01",
+      "title": "Machine Learning Research Intern (PhD), Science of Training, Cambridge UK",
+      "url": "https://jobs.apple.com/en-us/details/200697050/machine-learning-research-intern-phd-science-of-training-cambridge-uk"
     },
     "cisco:2005347": {
       "active": false,
@@ -6377,8 +6441,9 @@
       "url": "https://www.google.com/about/careers/applications/jobs/results/112518690523488966"
     },
     "google:113855697199735494": {
-      "active": true,
+      "active": false,
       "category": "AI/ML",
+      "closed": "2026-12-01",
       "company": "Google",
       "degrees": [
         "BS",
@@ -6609,8 +6674,9 @@
       "url": "https://www.google.com/about/careers/applications/jobs/results/125423735539671750"
     },
     "google:128430823337534150": {
-      "active": true,
+      "active": false,
       "category": "AI/ML",
+      "closed": "2026-12-01",
       "company": "Google",
       "degrees": [
         "PhD"
@@ -6707,8 +6773,9 @@
       "url": "https://www.google.com/about/careers/applications/jobs/results/132315893450318534"
     },
     "google:132362676918461126": {
-      "active": true,
+      "active": false,
       "category": "AI/ML",
+      "closed": "2026-12-01",
       "company": "Google",
       "degrees": [
         "BS",
@@ -7292,8 +7359,9 @@
       "url": "https://www.google.com/about/careers/applications/jobs/results/83199557986329286"
     },
     "google:83535564552184518": {
-      "active": true,
+      "active": false,
       "category": "AI/ML",
+      "closed": "2026-12-01",
       "company": "Google",
       "degrees": [
         "PhD"
@@ -8366,14 +8434,14 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=128807"
     },
     "ibm:128815": {
-      "active": false,
+      "active": true,
       "category": "Software",
       "closed": "2026-12-01",
       "company": "IBM",
       "degrees": [],
       "external_id": "128815",
       "first_seen": "2026-10-15",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "locations": [
         "BATON ROUGE, United States"
       ],
@@ -8702,9 +8770,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=129919"
     },
     "ibm:129926": {
-      "active": true,
+      "active": false,
       "category": "Software",
-      "closed": "2026-11-24",
+      "closed": "2026-12-01",
       "company": "IBM",
       "degrees": [],
       "external_id": "129926",
@@ -8862,14 +8930,14 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=130074"
     },
     "ibm:130092": {
-      "active": false,
+      "active": true,
       "category": "Software",
       "closed": "2026-12-01",
       "company": "IBM",
       "degrees": [],
       "external_id": "130092",
       "first_seen": "2026-10-15",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "locations": [
         "TUCSON, United States"
       ],
@@ -9262,14 +9330,14 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=130928"
     },
     "ibm:131072": {
-      "active": false,
+      "active": true,
       "category": "Backend/Infra",
       "closed": "2026-11-24",
       "company": "IBM",
       "degrees": [],
       "external_id": "131072",
       "first_seen": "2026-10-15",
-      "last_seen": "2026-11-24",
+      "last_seen": "2026-12-01",
       "locations": [
         "TUCSON, United States"
       ],
@@ -9836,14 +9904,14 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=132725"
     },
     "ibm:132776": {
-      "active": false,
+      "active": true,
       "category": "Data",
       "closed": "2026-12-01",
       "company": "IBM",
       "degrees": [],
       "external_id": "132776",
       "first_seen": "2026-10-15",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "locations": [
         "Yorktown Heights, United States"
       ],
@@ -10158,9 +10226,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=133909"
     },
     "ibm:134050": {
-      "active": true,
+      "active": false,
       "category": "Software",
-      "closed": "2026-11-30",
+      "closed": "2026-12-01",
       "company": "IBM",
       "degrees": [],
       "external_id": "134050",
@@ -10722,9 +10790,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=137105"
     },
     "ibm:137106": {
-      "active": true,
+      "active": false,
       "category": "Backend/Infra",
-      "closed": "2026-11-28",
+      "closed": "2026-12-01",
       "company": "IBM",
       "degrees": [],
       "external_id": "137106",
@@ -11698,19 +11766,19 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=146392"
     },
     "ibm:146420": {
-      "active": false,
+      "active": true,
       "category": "AI/ML",
       "closed": "2026-11-30",
       "company": "IBM",
       "degrees": [],
       "external_id": "146420",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "locations": [
         "Multiple Cities"
       ],
       "posted": null,
-      "title": "IBM internship AI Enginner",
+      "title": "IBM internship AI Engineer",
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=146420"
     },
     "ibm:146748": {
@@ -11759,7 +11827,7 @@
         "Multiple Cities"
       ],
       "posted": null,
-      "title": "IBM Internship Fullstack Javascript",
+      "title": "IBM Internship Fullstack Javascript with French or German language",
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=146898"
     },
     "ibm:146923": {
@@ -11789,7 +11857,7 @@
         "Multiple Cities"
       ],
       "posted": null,
-      "title": "IBM Internship - Mobile Developer",
+      "title": "IBM Internship - Mobile Developer with French/German",
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=147273"
     },
     "ibm:147280": {
@@ -15298,6 +15366,23 @@
       "title": "Research Scientist Intern, Robotics Foundation Models, Agentic RL (PhD)",
       "url": "https://www.metacareers.com/jobs/1414987577372371"
     },
+    "meta:1416472113892601": {
+      "active": true,
+      "category": "AI/ML",
+      "company": "Meta",
+      "degrees": [
+        "PhD"
+      ],
+      "external_id": "1416472113892601",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "locations": [
+        "Redmond, WA"
+      ],
+      "posted": null,
+      "title": "Research Scientist Intern, Applied Perception Science (PhD)",
+      "url": "https://www.metacareers.com/jobs/1416472113892601"
+    },
     "meta:1416549056773684": {
       "active": true,
       "category": "AI/ML",
@@ -17070,6 +17155,23 @@
       "title": "Research Scientist Intern, Wireless Research (PhD)",
       "url": "https://www.metacareers.com/jobs/2374839409720164"
     },
+    "meta:2381366716034460": {
+      "active": true,
+      "category": "AI/ML",
+      "company": "Meta",
+      "degrees": [
+        "MS"
+      ],
+      "external_id": "2381366716034460",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "locations": [
+        "Paris, France"
+      ],
+      "posted": null,
+      "title": "Research Scientist Intern, AI Core Machine Learning (MSc)",
+      "url": "https://www.metacareers.com/jobs/2381366716034460"
+    },
     "meta:2432079507324778": {
       "active": true,
       "category": "AI/ML",
@@ -17566,8 +17668,9 @@
       "url": "https://www.metacareers.com/jobs/3549654831867862"
     },
     "meta:4070678619908522": {
-      "active": true,
+      "active": false,
       "category": "AI/ML",
+      "closed": "2026-12-01",
       "company": "Meta",
       "degrees": [
         "PhD"
@@ -18224,7 +18327,7 @@
       "degrees": [],
       "external_id": "1970393556917519",
       "first_seen": "2026-07-09",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "locations": [
         "India, Multiple Locations, Multiple Locations"
       ],
@@ -18249,50 +18352,50 @@
       "url": "https://apply.careers.microsoft.com/careers/job/1970393556917520"
     },
     "microsoft:1970393556922922": {
-      "active": false,
+      "active": true,
       "category": "Software",
       "closed": "2026-10-27",
       "company": "Microsoft",
       "degrees": [],
       "external_id": "1970393556922922",
       "first_seen": "2026-08-04",
-      "last_seen": "2026-10-25",
+      "last_seen": "2026-12-01",
       "locations": [
         "United States, Washington, Redmond"
       ],
-      "posted": "2026-10-22",
+      "posted": "2026-12-01",
       "title": "Software Engineer: Fullstack Product (Web + Services)  Intern Opportunities for University Students,",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393556922922"
     },
     "microsoft:1970393556922923": {
-      "active": false,
+      "active": true,
       "category": "Backend/Infra",
       "closed": "2026-10-08",
       "company": "Microsoft",
       "degrees": [],
       "external_id": "1970393556922923",
       "first_seen": "2026-08-04",
-      "last_seen": "2026-10-08",
+      "last_seen": "2026-12-01",
       "locations": [
         "United States, Washington, Redmond"
       ],
-      "posted": "2026-10-01",
+      "posted": "2026-12-01",
       "title": "Software Engineer: Cloud & Distributed Backend Intern Opportunities for University Students, Redmond",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393556922923"
     },
     "microsoft:1970393556922929": {
-      "active": false,
+      "active": true,
       "category": "AI/ML",
       "closed": "2026-10-08",
       "company": "Microsoft",
       "degrees": [],
       "external_id": "1970393556922929",
       "first_seen": "2026-08-04",
-      "last_seen": "2026-10-08",
+      "last_seen": "2026-12-01",
       "locations": [
         "United States, Washington, Redmond"
       ],
-      "posted": "2026-10-01",
+      "posted": "2026-12-01",
       "title": "Software Engineer: AI/ML & LLM Intern Opportunities for University Students, Redmond",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393556922929"
     },
@@ -18345,9 +18448,9 @@
       "url": "https://apply.careers.microsoft.com/careers/job/1970393556939161"
     },
     "microsoft:1970393556942310": {
-      "active": true,
+      "active": false,
       "category": "Backend/Infra",
-      "closed": "2026-10-11",
+      "closed": "2026-12-01",
       "company": "Microsoft",
       "degrees": [],
       "external_id": "1970393556942310",
@@ -18592,7 +18695,7 @@
       "degrees": [],
       "external_id": "1970393556972877",
       "first_seen": "2026-08-20",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "locations": [
         "Japan, Tokyo-to, Tokyo"
       ],
@@ -18730,7 +18833,7 @@
       "degrees": [],
       "external_id": "1970393556983221",
       "first_seen": "2026-09-11",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "locations": [
         "United States, Washington, Redmond"
       ],
@@ -18745,7 +18848,7 @@
       "degrees": [],
       "external_id": "1970393556983223",
       "first_seen": "2026-09-11",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "locations": [
         "United States, Virginia, Reston"
       ],
@@ -18772,9 +18875,9 @@
       "url": "https://apply.careers.microsoft.com/careers/job/1970393556986137"
     },
     "microsoft:1970393556986140": {
-      "active": true,
+      "active": false,
       "category": "AI/ML",
-      "closed": "2026-10-31",
+      "closed": "2026-12-01",
       "company": "Microsoft",
       "degrees": [
         "PhD"
@@ -18910,7 +19013,7 @@
       "degrees": [],
       "external_id": "1970393556998387",
       "first_seen": "2026-09-14",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "locations": [
         "Belgium, Brussels Region, Brussels"
       ],
@@ -19039,7 +19142,7 @@
       "degrees": [],
       "external_id": "1970393557008574",
       "first_seen": "2026-09-26",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "locations": [
         "United States, Washington, Redmond"
       ],
@@ -19118,7 +19221,7 @@
       "degrees": [],
       "external_id": "1970393557022480",
       "first_seen": "2026-10-02",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "locations": [
         "United States, Washington, Redmond"
       ],
@@ -19223,8 +19326,9 @@
       "url": "https://apply.careers.microsoft.com/careers/job/1970393557037856"
     },
     "microsoft:1970393557037859": {
-      "active": true,
+      "active": false,
       "category": "Software",
+      "closed": "2026-12-01",
       "company": "Microsoft",
       "degrees": [],
       "external_id": "1970393557037859",
@@ -19292,7 +19396,7 @@
       "degrees": [],
       "external_id": "1970393557040333",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "locations": [
         "United States, Massachusetts, Cambridge"
       ],
@@ -19308,7 +19412,7 @@
       "degrees": [],
       "external_id": "1970393557040344",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "locations": [
         "United States, Washington, Redmond"
       ],
@@ -19323,7 +19427,7 @@
       "degrees": [],
       "external_id": "1970393557040502",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "locations": [
         "United States, Massachusetts, Cambridge",
         "United States, Washington, Redmond"
@@ -19339,7 +19443,7 @@
       "degrees": [],
       "external_id": "1970393557040927",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "locations": [
         "Canada, Qu\u00e9bec, Montreal"
       ],
@@ -19357,7 +19461,7 @@
       ],
       "external_id": "1970393557040991",
       "first_seen": "2026-10-20",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "locations": [
         "United States, Washington, Redmond"
       ],
@@ -19404,7 +19508,7 @@
       "degrees": [],
       "external_id": "1970393557041731",
       "first_seen": "2026-10-16",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "locations": [
         "United States, Washington, Redmond"
       ],
@@ -19419,7 +19523,7 @@
       "degrees": [],
       "external_id": "1970393557042145",
       "first_seen": "2026-10-16",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "locations": [
         "United States, Massachusetts, Cambridge",
         "United States, New York, New York"
@@ -19435,7 +19539,7 @@
       "degrees": [],
       "external_id": "1970393557042156",
       "first_seen": "2026-10-16",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "locations": [
         "United States, New York, New York",
         "United States, Washington, Redmond"
@@ -19486,7 +19590,7 @@
       "degrees": [],
       "external_id": "1970393557042488",
       "first_seen": "2026-10-18",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "locations": [
         "Israel, Tel Aviv, Herzliya"
       ],
@@ -19501,7 +19605,7 @@
       "degrees": [],
       "external_id": "1970393557043380",
       "first_seen": "2026-10-23",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "locations": [
         "India, Multiple Locations, Multiple Locations"
       ],
@@ -19532,7 +19636,7 @@
       "degrees": [],
       "external_id": "1970393557043465",
       "first_seen": "2026-10-21",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "locations": [
         "Israel, Tel Aviv, Tel Aviv"
       ],
@@ -19547,7 +19651,7 @@
       "degrees": [],
       "external_id": "1970393557043740",
       "first_seen": "2026-10-19",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "locations": [
         "United States, Washington, Redmond"
       ],
@@ -19562,7 +19666,7 @@
       "degrees": [],
       "external_id": "1970393557043754",
       "first_seen": "2026-10-19",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "locations": [
         "United States, Washington, Redmond"
       ],
@@ -19578,7 +19682,7 @@
       "degrees": [],
       "external_id": "1970393557044053",
       "first_seen": "2026-11-12",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "locations": [
         "Finland, Satakunta, Tampere"
       ],
@@ -19657,7 +19761,7 @@
       "degrees": [],
       "external_id": "1970393557049981",
       "first_seen": "2026-10-30",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "locations": [
         "United States, Washington, Redmond"
       ],
@@ -19666,8 +19770,9 @@
       "url": "https://apply.careers.microsoft.com/careers/job/1970393557049981"
     },
     "microsoft:1970393557050102": {
-      "active": true,
+      "active": false,
       "category": "Security",
+      "closed": "2026-12-01",
       "company": "Microsoft",
       "degrees": [],
       "external_id": "1970393557050102",
@@ -19687,11 +19792,11 @@
       "degrees": [],
       "external_id": "1970393557050150",
       "first_seen": "2026-10-30",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "locations": [
         "United States, Washington, Redmond"
       ],
-      "posted": "2026-10-29",
+      "posted": "2026-12-01",
       "title": "Applied Scientist: Internship Opportunities, Turing",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393557050150"
     },
@@ -19704,11 +19809,11 @@
       ],
       "external_id": "1970393557050154",
       "first_seen": "2026-10-30",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "locations": [
         "United States, Washington, Redmond"
       ],
-      "posted": "2026-10-29",
+      "posted": "2026-12-01",
       "title": "Applied Science: PhD Internship Opportunities, Turing",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393557050154"
     },
@@ -19735,7 +19840,7 @@
       "degrees": [],
       "external_id": "1970393557054069",
       "first_seen": "2026-11-05",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "locations": [
         "United States, Washington, Redmond"
       ],
@@ -19750,7 +19855,7 @@
       "degrees": [],
       "external_id": "1970393557056017",
       "first_seen": "2026-11-07",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "locations": [
         "United States, Massachusetts, Cambridge",
         "United States, New York, New York"
@@ -19766,7 +19871,7 @@
       "degrees": [],
       "external_id": "1970393557070079",
       "first_seen": "2026-11-12",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "locations": [
         "United States, Washington, Redmond"
       ],
@@ -19781,7 +19886,7 @@
       "degrees": [],
       "external_id": "1970393557070382",
       "first_seen": "2026-11-12",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "locations": [
         "United Kingdom, Cambridgeshire, Cambridge"
       ],
@@ -19798,7 +19903,7 @@
       ],
       "external_id": "1970393557072640",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "locations": [
         "Switzerland, Z\u00fcrich, Z\u00fcrich"
       ],
@@ -19813,7 +19918,7 @@
       "degrees": [],
       "external_id": "1970393557073162",
       "first_seen": "2026-11-14",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "locations": [
         "Egypt, Cairo, Cairo"
       ],
@@ -19828,7 +19933,7 @@
       "degrees": [],
       "external_id": "1970393557073416",
       "first_seen": "2026-11-14",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "locations": [
         "United States, Washington, Redmond"
       ],
@@ -19843,7 +19948,7 @@
       "degrees": [],
       "external_id": "1970393557073455",
       "first_seen": "2026-11-14",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "locations": [
         "United States, Washington, Redmond"
       ],
@@ -19860,7 +19965,7 @@
       ],
       "external_id": "1970393557074642",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "locations": [
         "United States, Washington, Redmond"
       ],
@@ -19875,7 +19980,7 @@
       "degrees": [],
       "external_id": "1970393557075136",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "locations": [
         "United States, Washington, Redmond"
       ],
@@ -19890,7 +19995,7 @@
       "degrees": [],
       "external_id": "1970393557075140",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "locations": [
         "United States, Washington, Redmond"
       ],
@@ -19905,7 +20010,7 @@
       "degrees": [],
       "external_id": "1970393557075448",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "locations": [
         "United Kingdom, Cambridgeshire, Cambridge"
       ],
@@ -19920,7 +20025,7 @@
       "degrees": [],
       "external_id": "1970393557075490",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "locations": [
         "United States, Washington, Redmond"
       ],
@@ -19935,7 +20040,7 @@
       "degrees": [],
       "external_id": "1970393557075527",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "locations": [
         "United States, Washington, Redmond"
       ],
@@ -19950,7 +20055,7 @@
       "degrees": [],
       "external_id": "1970393557076037",
       "first_seen": "2026-11-22",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "locations": [
         "Germany, Baden-W\u00fcrttemberg, Stuttgart"
       ],
@@ -19965,7 +20070,7 @@
       "degrees": [],
       "external_id": "1970393557076095",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "locations": [
         "United States, Washington, Redmond"
       ],
@@ -19980,7 +20085,7 @@
       "degrees": [],
       "external_id": "1970393557076142",
       "first_seen": "2026-11-22",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "locations": [
         "United States, California, Mountain View",
         "United States, Washington, Redmond"
@@ -19996,7 +20101,7 @@
       "degrees": [],
       "external_id": "1970393557076159",
       "first_seen": "2026-11-22",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "locations": [
         "United States, California, Mountain View",
         "United States, Washington, Redmond"
@@ -20012,7 +20117,7 @@
       "degrees": [],
       "external_id": "1970393557076203",
       "first_seen": "2026-11-22",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "locations": [
         "Canada, British Columbia, Vancouver"
       ],
@@ -20027,7 +20132,7 @@
       "degrees": [],
       "external_id": "1970393557076215",
       "first_seen": "2026-11-22",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "locations": [
         "United States, California, Mountain View",
         "United States, Washington, Redmond"
@@ -20043,7 +20148,7 @@
       "degrees": [],
       "external_id": "1970393557077583",
       "first_seen": "2026-11-22",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "locations": [
         "United States, Oregon, Hillsboro"
       ],
@@ -20058,7 +20163,7 @@
       "degrees": [],
       "external_id": "1970393557079428",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "locations": [
         "United States, Washington, Redmond"
       ],
@@ -20073,7 +20178,7 @@
       "degrees": [],
       "external_id": "1970393557097217",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "locations": [
         "United States, Washington, Redmond"
       ],
@@ -20088,13 +20193,29 @@
       "degrees": [],
       "external_id": "1970393557106762",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "locations": [
         "United Kingdom, Cambridgeshire, Cambridge"
       ],
       "posted": "2026-11-27",
       "title": "Cambridge Research Intern - Distributed AI systems for agentic workflows",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393557106762"
+    },
+    "microsoft:1970393557106763": {
+      "active": true,
+      "category": "AI/ML",
+      "company": "Microsoft",
+      "degrees": [],
+      "external_id": "1970393557106763",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "locations": [
+        "Germany, Berlin, Berlin",
+        "United Kingdom, Cambridgeshire, Cambridge"
+      ],
+      "posted": "2026-11-30",
+      "title": "AI for Science Internship - AI for biomolecular modelling and simulation",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557106763"
     },
     "mongodb:8209134": {
       "active": true,
@@ -26658,5 +26779,5 @@
       "url": "https://wise.jobs/job/software-engineering-intern-in-london-jid-4355"
     }
   },
-  "updated_at": "2026-12-01T02:18:47Z"
+  "updated_at": "2026-12-01T19:30:49Z"
 }
