@@ -2956,6 +2956,96 @@
       "title": "Robotics - System Admin Engineer Intern 2027",
       "url": "https://www.amazon.jobs/en/jobs/10620592/robotics-system-admin-engineer-intern-2027"
     },
+    "amazon:10621262": {
+      "active": true,
+      "category": "Software",
+      "company": "Amazon",
+      "degrees": [],
+      "external_id": "10621262",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "locations": [
+        "San Francisco, California, USA"
+      ],
+      "posted": "2026-12-04",
+      "title": "Software Engineering Intern",
+      "url": "https://www.amazon.jobs/en/jobs/10621262/software-engineering-intern"
+    },
+    "amazon:10621263": {
+      "active": true,
+      "category": "Software",
+      "company": "Amazon",
+      "degrees": [],
+      "external_id": "10621263",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "locations": [
+        "San Francisco, California, USA"
+      ],
+      "posted": "2026-12-04",
+      "title": "Software Engineering Intern",
+      "url": "https://www.amazon.jobs/en/jobs/10621263/software-engineering-intern"
+    },
+    "amazon:10621264": {
+      "active": true,
+      "category": "Software",
+      "company": "Amazon",
+      "degrees": [],
+      "external_id": "10621264",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "locations": [
+        "San Francisco, California, USA"
+      ],
+      "posted": "2026-12-04",
+      "title": "Software Engineering Intern",
+      "url": "https://www.amazon.jobs/en/jobs/10621264/software-engineering-intern"
+    },
+    "amazon:10621265": {
+      "active": true,
+      "category": "Software",
+      "company": "Amazon",
+      "degrees": [],
+      "external_id": "10621265",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "locations": [
+        "San Francisco, California, USA"
+      ],
+      "posted": "2026-12-04",
+      "title": "Software Engineering Intern",
+      "url": "https://www.amazon.jobs/en/jobs/10621265/software-engineering-intern"
+    },
+    "amazon:10621266": {
+      "active": true,
+      "category": "Software",
+      "company": "Amazon",
+      "degrees": [],
+      "external_id": "10621266",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "locations": [
+        "San Francisco, California, USA"
+      ],
+      "posted": "2026-12-04",
+      "title": "Software Engineering Intern",
+      "url": "https://www.amazon.jobs/en/jobs/10621266/software-engineering-intern"
+    },
+    "amazon:10621267": {
+      "active": true,
+      "category": "Software",
+      "company": "Amazon",
+      "degrees": [],
+      "external_id": "10621267",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "locations": [
+        "San Francisco, California, USA"
+      ],
+      "posted": "2026-12-04",
+      "title": "Software Engineering Intern",
+      "url": "https://www.amazon.jobs/en/jobs/10621267/software-engineering-intern"
+    },
     "amazon:3063220": {
       "active": false,
       "category": "Software",
@@ -4850,6 +4940,21 @@
       "title": "2027 Apple Internship - Information Systems and Technology (Security)",
       "url": "https://jobs.apple.com/en-us/details/200697663/2027-apple-internship-information-systems-and-technology-security"
     },
+    "apple:200697956": {
+      "active": true,
+      "category": "AI/ML",
+      "company": "Apple",
+      "degrees": [],
+      "external_id": "200697956",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "locations": [
+        "Barcelona"
+      ],
+      "posted": "2026-12-04",
+      "title": "Internship -  Machine Learning Research (recurrent models | generative models |  interpretability)",
+      "url": "https://jobs.apple.com/en-us/details/200697956/internship-machine-learning-research-recurrent-models-generative-models-interpretability"
+    },
     "cisco:2005347": {
       "active": false,
       "category": "AI/ML",
@@ -6466,7 +6571,7 @@
       "url": "https://www.google.com/about/careers/applications/jobs/results/109864326646375110"
     },
     "google:109976286780105414": {
-      "active": false,
+      "active": true,
       "category": "Software",
       "closed": "2026-12-04",
       "company": "Google",
@@ -6475,7 +6580,7 @@
       ],
       "external_id": "109976286780105414",
       "first_seen": "2026-09-07",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-04",
       "locations": [
         "Bengaluru, Karnataka, India",
         "Hyderabad, Telangana, India",
@@ -6486,7 +6591,7 @@
       "url": "https://www.google.com/about/careers/applications/jobs/results/109976286780105414"
     },
     "google:111285665542349510": {
-      "active": false,
+      "active": true,
       "category": "AI/ML",
       "closed": "2026-12-04",
       "company": "Google",
@@ -6495,7 +6600,7 @@
       ],
       "external_id": "111285665542349510",
       "first_seen": "2026-08-17",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-04",
       "locations": [
         "Munich, Germany",
         "Paris, France",
@@ -7224,7 +7329,7 @@
       "url": "https://www.google.com/about/careers/applications/jobs/results/140245524367188678"
     },
     "google:141525012002546374": {
-      "active": false,
+      "active": true,
       "category": "AI/ML",
       "closed": "2026-12-04",
       "company": "Google",
@@ -7233,7 +7338,7 @@
       ],
       "external_id": "141525012002546374",
       "first_seen": "2026-09-14",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-04",
       "locations": [
         "Montreal, QC, Canada"
       ],
@@ -8489,14 +8594,14 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=128792"
     },
     "ibm:128797": {
-      "active": false,
+      "active": true,
       "category": "Software",
       "closed": "2026-12-04",
       "company": "IBM",
       "degrees": [],
       "external_id": "128797",
       "first_seen": "2026-10-15",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-04",
       "locations": [
         "Buffalo, United States"
       ],
@@ -11134,7 +11239,7 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=138776"
     },
     "ibm:138790": {
-      "active": false,
+      "active": true,
       "category": "Backend/Infra",
       "closed": "2026-12-03",
       "company": "IBM",
@@ -11143,7 +11248,7 @@
       ],
       "external_id": "138790",
       "first_seen": "2026-11-02",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-04",
       "locations": [
         "Ehningen, Germany"
       ],
@@ -11744,6 +11849,21 @@
       "title": "IBM Internship Oracle Application Developer",
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=145236"
     },
+    "ibm:145253": {
+      "active": true,
+      "category": "Data",
+      "company": "IBM",
+      "degrees": [],
+      "external_id": "145253",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "locations": [
+        "Multiple Cities"
+      ],
+      "posted": null,
+      "title": "IBM Internship Data Engineer",
+      "url": "https://careers.ibm.com/careers/JobDetail?jobId=145253"
+    },
     "ibm:145527": {
       "active": true,
       "category": "Security",
@@ -11869,9 +11989,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=146392"
     },
     "ibm:146420": {
-      "active": true,
+      "active": false,
       "category": "AI/ML",
-      "closed": "2026-11-30",
+      "closed": "2026-12-04",
       "company": "IBM",
       "degrees": [],
       "external_id": "146420",
@@ -17382,8 +17502,9 @@
       "url": "https://www.metacareers.com/jobs/24536664159369645"
     },
     "meta:2535222523640873": {
-      "active": true,
+      "active": false,
       "category": "Security",
+      "closed": "2026-12-04",
       "company": "Meta",
       "degrees": [],
       "external_id": "2535222523640873",
@@ -24030,6 +24151,21 @@
       "title": "OCI Intern Conversion - Undergrad Software Engineer Full-Time  - Nashville, TN - Summer 2027",
       "url": "https://careers.oracle.com/jobs/#en/sites/jobsearch/job/352642"
     },
+    "oracle:352861": {
+      "active": true,
+      "category": "Software",
+      "company": "Oracle",
+      "degrees": [],
+      "external_id": "352861",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "locations": [
+        "ZAPOPAN, JALISCO, Mexico"
+      ],
+      "posted": "2026-12-04",
+      "title": "Intern Software Engineer",
+      "url": "https://careers.oracle.com/jobs/#en/sites/jobsearch/job/352861"
+    },
     "paypal:R0137285": {
       "active": false,
       "category": "Software",
@@ -25022,6 +25158,91 @@
       "posted": "2026-09-08",
       "title": "Applied AI Intern - Warsaw",
       "url": "https://careers.snowflake.com/us/en/job/efbbdddd-18a1-4d9d-9455-3e82166b42f6"
+    },
+    "spotify:2027-summer-internship-research-scientist-phd-content-platform-london": {
+      "active": true,
+      "category": "AI/ML",
+      "company": "Spotify",
+      "degrees": [
+        "PhD"
+      ],
+      "external_id": "2027-summer-internship-research-scientist-phd-content-platform-london",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "locations": [
+        "London"
+      ],
+      "posted": null,
+      "title": "2027 Summer Internship, Research Scientist, PhD, Content Platform (London)",
+      "url": "https://www.lifeatspotify.com/jobs/2027-summer-internship-research-scientist-phd-content-platform-london"
+    },
+    "spotify:2027-summer-internship-research-scientist-phd-content-platform-new-york-city": {
+      "active": true,
+      "category": "AI/ML",
+      "company": "Spotify",
+      "degrees": [
+        "PhD"
+      ],
+      "external_id": "2027-summer-internship-research-scientist-phd-content-platform-new-york-city",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "locations": [
+        "New York"
+      ],
+      "posted": null,
+      "title": "2027 Summer Internship, Research Scientist, PhD, Content Platform (New York City)",
+      "url": "https://www.lifeatspotify.com/jobs/2027-summer-internship-research-scientist-phd-content-platform-new-york-city"
+    },
+    "spotify:2027-summer-internship-research-scientist-phd-personalization-london": {
+      "active": true,
+      "category": "AI/ML",
+      "company": "Spotify",
+      "degrees": [
+        "PhD"
+      ],
+      "external_id": "2027-summer-internship-research-scientist-phd-personalization-london",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "locations": [
+        "London"
+      ],
+      "posted": null,
+      "title": "2027 Summer Internship, Research Scientist, PhD, Personalization (London)",
+      "url": "https://www.lifeatspotify.com/jobs/2027-summer-internship-research-scientist-phd-personalization-london"
+    },
+    "spotify:2027-summer-internship-research-scientist-phd-personalization-new-york-city": {
+      "active": true,
+      "category": "AI/ML",
+      "company": "Spotify",
+      "degrees": [
+        "PhD"
+      ],
+      "external_id": "2027-summer-internship-research-scientist-phd-personalization-new-york-city",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "locations": [
+        "New York"
+      ],
+      "posted": null,
+      "title": "2027 Summer Internship, Research Scientist, PhD, Personalization (New York City)",
+      "url": "https://www.lifeatspotify.com/jobs/2027-summer-internship-research-scientist-phd-personalization-new-york-city"
+    },
+    "spotify:2027-summer-internship-research-scientist-phd-personalization-stockholm": {
+      "active": true,
+      "category": "AI/ML",
+      "company": "Spotify",
+      "degrees": [
+        "PhD"
+      ],
+      "external_id": "2027-summer-internship-research-scientist-phd-personalization-stockholm",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "locations": [
+        "Stockholm"
+      ],
+      "posted": null,
+      "title": "2027 Summer Internship, Research Scientist, PhD, Personalization (Stockholm)",
+      "url": "https://www.lifeatspotify.com/jobs/2027-summer-internship-research-scientist-phd-personalization-stockholm"
     },
     "stripe:8031833": {
       "active": false,
@@ -26514,8 +26735,9 @@
       "url": "https://careers.withwaymo.com/jobs?gh_jid=8250220"
     },
     "waymo:8257159": {
-      "active": true,
+      "active": false,
       "category": "AI/ML",
+      "closed": "2026-12-04",
       "company": "Waymo",
       "degrees": [
         "MS",
@@ -26986,5 +27208,5 @@
       "url": "https://wise.jobs/job/software-engineering-intern-in-london-jid-4355"
     }
   },
-  "updated_at": "2026-12-04T09:48:22Z"
+  "updated_at": "2026-12-04T19:13:16Z"
 }
