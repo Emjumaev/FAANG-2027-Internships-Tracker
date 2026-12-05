@@ -5238,7 +5238,7 @@
       "url": "https://careers.cisco.com/global/en/job/2025180"
     },
     "cisco:2025611": {
-      "active": false,
+      "active": true,
       "category": "AI/ML",
       "closed": "2026-12-05",
       "company": "Cisco",
@@ -5247,7 +5247,7 @@
       ],
       "external_id": "2025611",
       "first_seen": "2026-10-17",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "locations": [
         "Chicago, Illinois, United States of America",
         "San Jose, California, United States of America",
@@ -9107,9 +9107,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=130059"
     },
     "ibm:130074": {
-      "active": true,
+      "active": false,
       "category": "QA",
-      "closed": "2026-10-28",
+      "closed": "2026-12-05",
       "company": "IBM",
       "degrees": [],
       "external_id": "130074",
@@ -10017,9 +10017,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=132567"
     },
     "ibm:132569": {
-      "active": true,
+      "active": false,
       "category": "AI/ML",
-      "closed": "2026-11-21",
+      "closed": "2026-12-05",
       "company": "IBM",
       "degrees": [],
       "external_id": "132569",
@@ -10081,9 +10081,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=132708"
     },
     "ibm:132725": {
-      "active": true,
+      "active": false,
       "category": "AI/ML",
-      "closed": "2026-11-02",
+      "closed": "2026-12-05",
       "company": "IBM",
       "degrees": [],
       "external_id": "132725",
@@ -10531,9 +10531,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=134474"
     },
     "ibm:134486": {
-      "active": true,
+      "active": false,
       "category": "Software",
-      "closed": "2026-11-21",
+      "closed": "2026-12-05",
       "company": "IBM",
       "degrees": [],
       "external_id": "134486",
@@ -11015,9 +11015,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=137106"
     },
     "ibm:137214": {
-      "active": true,
+      "active": false,
       "category": "AI/ML",
-      "closed": "2026-11-21",
+      "closed": "2026-12-05",
       "company": "IBM",
       "degrees": [],
       "external_id": "137214",
@@ -11642,9 +11642,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=141091"
     },
     "ibm:141093": {
-      "active": true,
+      "active": false,
       "category": "QA",
-      "closed": "2026-11-21",
+      "closed": "2026-12-05",
       "company": "IBM",
       "degrees": [],
       "external_id": "141093",
@@ -11867,9 +11867,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=145253"
     },
     "ibm:145527": {
-      "active": true,
+      "active": false,
       "category": "Security",
-      "closed": "2026-11-22",
+      "closed": "2026-12-05",
       "company": "IBM",
       "degrees": [],
       "external_id": "145527",
@@ -24638,6 +24638,21 @@
       "title": "Machine Learning Intern 2027 (Dublin)",
       "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8244922"
     },
+    "salesforce:JR267880": {
+      "active": true,
+      "category": "AI/ML",
+      "company": "Salesforce",
+      "degrees": [],
+      "external_id": "JR267880",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "locations": [
+        "Singapore - Singapore"
+      ],
+      "posted": "2026-11-19",
+      "title": "Summer 2027 Intern - AI Research",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Singapore---Singapore/XMLNAME-2025-PhD-Intern---AI-Research--Singapore_JR267880-2"
+    },
     "salesforce:JR337715": {
       "active": false,
       "category": "Software",
@@ -24661,7 +24676,7 @@
       "degrees": [],
       "external_id": "JR340771",
       "first_seen": "2026-08-28",
-      "last_seen": "2026-11-15",
+      "last_seen": "2026-12-05",
       "locations": [
         "8 Locations"
       ],
@@ -24740,7 +24755,7 @@
       "degrees": [],
       "external_id": "JR364911",
       "first_seen": "2026-10-20",
-      "last_seen": "2026-11-15",
+      "last_seen": "2026-12-05",
       "locations": [
         "2 Locations"
       ],
@@ -24755,7 +24770,7 @@
       "degrees": [],
       "external_id": "JR365111",
       "first_seen": "2026-10-20",
-      "last_seen": "2026-11-15",
+      "last_seen": "2026-12-05",
       "locations": [
         "California - Palo Alto"
       ],
@@ -24770,7 +24785,7 @@
       "degrees": [],
       "external_id": "JR366655",
       "first_seen": "2026-11-10",
-      "last_seen": "2026-11-15",
+      "last_seen": "2026-12-05",
       "locations": [
         "2 Locations"
       ],
@@ -27245,5 +27260,5 @@
       "url": "https://wise.jobs/job/software-engineering-intern-in-london-jid-4355"
     }
   },
-  "updated_at": "2026-12-05T02:33:13Z"
+  "updated_at": "2026-12-05T13:30:32Z"
 }
