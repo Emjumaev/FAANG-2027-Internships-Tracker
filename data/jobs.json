@@ -8371,9 +8371,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=128551"
     },
     "ibm:128560": {
-      "active": true,
+      "active": false,
       "category": "Backend/Infra",
-      "closed": "2026-11-21",
+      "closed": "2026-12-06",
       "company": "IBM",
       "degrees": [],
       "external_id": "128560",
@@ -8675,9 +8675,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=128818"
     },
     "ibm:128823": {
-      "active": true,
+      "active": false,
       "category": "Data",
-      "closed": "2026-11-25",
+      "closed": "2026-12-06",
       "company": "IBM",
       "degrees": [],
       "external_id": "128823",
@@ -8787,14 +8787,14 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=129258"
     },
     "ibm:129628": {
-      "active": false,
+      "active": true,
       "category": "AI/ML",
       "closed": "2026-12-05",
       "company": "IBM",
       "degrees": [],
       "external_id": "129628",
       "first_seen": "2026-10-15",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "locations": [
         "MONROE, United States"
       ],
@@ -9905,14 +9905,14 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=132407"
     },
     "ibm:132416": {
-      "active": false,
+      "active": true,
       "category": "AI/ML",
       "closed": "2026-12-05",
       "company": "IBM",
       "degrees": [],
       "external_id": "132416",
       "first_seen": "2026-10-15",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "locations": [
         "Yorktown Heights, United States"
       ],
@@ -9921,9 +9921,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=132416"
     },
     "ibm:132423": {
-      "active": true,
+      "active": false,
       "category": "AI/ML",
-      "closed": "2026-11-24",
+      "closed": "2026-12-06",
       "company": "IBM",
       "degrees": [],
       "external_id": "132423",
@@ -10355,14 +10355,14 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=133470"
     },
     "ibm:133504": {
-      "active": false,
+      "active": true,
       "category": "Backend/Infra",
       "closed": "2026-12-06",
       "company": "IBM",
       "degrees": [],
       "external_id": "133504",
       "first_seen": "2026-10-19",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "locations": [
         "Yorktown Heights, United States"
       ],
@@ -10483,9 +10483,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=134121"
     },
     "ibm:134130": {
-      "active": true,
+      "active": false,
       "category": "QA",
-      "closed": "2026-11-25",
+      "closed": "2026-12-06",
       "company": "IBM",
       "degrees": [],
       "external_id": "134130",
@@ -11483,14 +11483,14 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=140069"
     },
     "ibm:140091": {
-      "active": false,
+      "active": true,
       "category": "Software",
       "closed": "2026-12-06",
       "company": "IBM",
       "degrees": [],
       "external_id": "140091",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "locations": [
         "Ehningen, Germany"
       ],
@@ -11627,9 +11627,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=140610"
     },
     "ibm:141091": {
-      "active": true,
+      "active": false,
       "category": "AI/ML",
-      "closed": "2026-11-24",
+      "closed": "2026-12-06",
       "company": "IBM",
       "degrees": [],
       "external_id": "141091",
@@ -12009,8 +12009,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=146420"
     },
     "ibm:146748": {
-      "active": true,
+      "active": false,
       "category": "Data",
+      "closed": "2026-12-06",
       "company": "IBM",
       "degrees": [],
       "external_id": "146748",
@@ -12103,8 +12104,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=147280"
     },
     "ibm:147282": {
-      "active": true,
+      "active": false,
       "category": "Software",
+      "closed": "2026-12-06",
       "company": "IBM",
       "degrees": [],
       "external_id": "147282",
@@ -24649,7 +24651,7 @@
       "locations": [
         "Singapore - Singapore"
       ],
-      "posted": "2026-11-20",
+      "posted": "2026-11-19",
       "title": "Summer 2027 Intern - AI Research",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Singapore---Singapore/XMLNAME-2025-PhD-Intern---AI-Research--Singapore_JR267880-2"
     },
@@ -24789,7 +24791,7 @@
       "locations": [
         "2 Locations"
       ],
-      "posted": "2026-11-11",
+      "posted": "2026-11-10",
       "title": "Summer 2027 Intern - AI Research Incubator",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---Palo-Alto/Summer-2027-Intern---AI-Foundry-Incubation_JR366655"
     },
@@ -27260,5 +27262,5 @@
       "url": "https://wise.jobs/job/software-engineering-intern-in-london-jid-4355"
     }
   },
-  "updated_at": "2026-12-06T03:22:26Z"
+  "updated_at": "2026-12-06T13:39:23Z"
 }
