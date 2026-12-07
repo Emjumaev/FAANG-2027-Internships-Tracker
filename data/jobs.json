@@ -39,7 +39,7 @@
       "degrees": [],
       "external_id": "R171519",
       "first_seen": "2026-08-31",
-      "last_seen": "2026-11-18",
+      "last_seen": "2026-12-07",
       "locations": [
         "7 Locations"
       ],
@@ -54,7 +54,7 @@
       "degrees": [],
       "external_id": "R171666",
       "first_seen": "2026-09-03",
-      "last_seen": "2026-11-18",
+      "last_seen": "2026-12-07",
       "locations": [
         "7 Locations"
       ],
@@ -69,17 +69,18 @@
       "degrees": [],
       "external_id": "R172064",
       "first_seen": "2026-10-05",
-      "last_seen": "2026-11-18",
+      "last_seen": "2026-12-07",
       "locations": [
         "6 Locations"
       ],
-      "posted": "2026-10-21",
+      "posted": "2026-11-23",
       "title": "2027 Intern - Applied and Research Scientist/Engineer",
       "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Applied-and-Research-Scientist-Engineer_R172064"
     },
     "adobe:R172468": {
-      "active": true,
+      "active": false,
       "category": "Security",
+      "closed": "2026-12-07",
       "company": "Adobe",
       "degrees": [],
       "external_id": "R172468",
@@ -115,7 +116,7 @@
       "degrees": [],
       "external_id": "R172998",
       "first_seen": "2026-10-19",
-      "last_seen": "2026-11-18",
+      "last_seen": "2026-12-07",
       "locations": [
         "San Jose"
       ],
@@ -130,7 +131,7 @@
       "degrees": [],
       "external_id": "R173000",
       "first_seen": "2026-10-19",
-      "last_seen": "2026-11-18",
+      "last_seen": "2026-12-07",
       "locations": [
         "Lehi"
       ],
@@ -145,7 +146,7 @@
       "degrees": [],
       "external_id": "R173001",
       "first_seen": "2026-10-20",
-      "last_seen": "2026-11-18",
+      "last_seen": "2026-12-07",
       "locations": [
         "San Jose"
       ],
@@ -160,7 +161,7 @@
       "degrees": [],
       "external_id": "R173015",
       "first_seen": "2026-10-19",
-      "last_seen": "2026-11-18",
+      "last_seen": "2026-12-07",
       "locations": [
         "Basel"
       ],
@@ -169,8 +170,9 @@
       "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Basel/XMLNAME-2027-Intern--Software-Engineer_R173015"
     },
     "adobe:R173018": {
-      "active": true,
+      "active": false,
       "category": "Software",
+      "closed": "2026-12-07",
       "company": "Adobe",
       "degrees": [],
       "external_id": "R173018",
@@ -184,8 +186,9 @@
       "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Bucharest/XMLNAME-2027-Intern--Software-Engineer_R173018"
     },
     "adobe:R173019": {
-      "active": true,
+      "active": false,
       "category": "Software",
+      "closed": "2026-12-07",
       "company": "Adobe",
       "degrees": [],
       "external_id": "R173019",
@@ -205,11 +208,11 @@
       "degrees": [],
       "external_id": "R173345",
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-18",
+      "last_seen": "2026-12-07",
       "locations": [
         "London"
       ],
-      "posted": "2026-11-14",
+      "posted": "2026-11-13",
       "title": "2027 Intern - Research Scientist",
       "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/London/XMLNAME-2027-Intern---Research-Scientist_R173345"
     },
@@ -3047,6 +3050,36 @@
       "title": "Software Engineering Intern",
       "url": "https://www.amazon.jobs/en/jobs/10621267/software-engineering-intern"
     },
+    "amazon:10621714": {
+      "active": true,
+      "category": "Software",
+      "company": "Amazon",
+      "degrees": [],
+      "external_id": "10621714",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "locations": [
+        "Shanghai, CHN"
+      ],
+      "posted": "2026-12-07",
+      "title": "Software Development Engineer Intern - 2027, Shanghai",
+      "url": "https://www.amazon.jobs/en/jobs/10621714/software-development-engineer-intern-2027-shanghai"
+    },
+    "amazon:10621716": {
+      "active": true,
+      "category": "Software",
+      "company": "Amazon",
+      "degrees": [],
+      "external_id": "10621716",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "locations": [
+        "Shenzhen, CHN"
+      ],
+      "posted": "2026-12-07",
+      "title": "Software Development Engineer Intern - 2027, Shenzhen",
+      "url": "https://www.amazon.jobs/en/jobs/10621716/software-development-engineer-intern-2027-shenzhen"
+    },
     "amazon:3063220": {
       "active": false,
       "category": "Software",
@@ -4773,8 +4806,9 @@
       "url": "https://jobs.apple.com/en-us/details/200695373/software-engineering-intern-full-stack-ai-integration-shanghai"
     },
     "apple:200695425": {
-      "active": true,
+      "active": false,
       "category": "Software",
+      "closed": "2026-12-07",
       "company": "Apple",
       "degrees": [],
       "external_id": "200695425",
@@ -4911,6 +4945,21 @@
       "title": "Machine Learning Research Intern (PhD), Science of Training, Cambridge UK",
       "url": "https://jobs.apple.com/en-us/details/200697050/machine-learning-research-intern-phd-science-of-training-cambridge-uk"
     },
+    "apple:200697249": {
+      "active": true,
+      "category": "Backend/Infra",
+      "company": "Apple",
+      "degrees": [],
+      "external_id": "200697249",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "locations": [
+        "London"
+      ],
+      "posted": "2026-12-07",
+      "title": "Internship - Character Animation with Neural Networks",
+      "url": "https://jobs.apple.com/en-us/details/200697249/internship-character-animation-with-neural-networks"
+    },
     "apple:200697411": {
       "active": true,
       "category": "AI/ML",
@@ -4955,6 +5004,21 @@
       "posted": "2026-12-04",
       "title": "Internship -  Machine Learning Research (recurrent models | generative models |  interpretability)",
       "url": "https://jobs.apple.com/en-us/details/200697956/internship-machine-learning-research-recurrent-models-generative-models-interpretability"
+    },
+    "apple:200698078": {
+      "active": true,
+      "category": "AI/ML",
+      "company": "Apple",
+      "degrees": [],
+      "external_id": "200698078",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "locations": [
+        "London"
+      ],
+      "posted": "2026-12-07",
+      "title": "Internship - Applied Machine Learning - Developer Publications Intelligence",
+      "url": "https://jobs.apple.com/en-us/details/200698078/internship-applied-machine-learning-developer-publications-intelligence"
     },
     "cisco:2005347": {
       "active": false,
@@ -11628,14 +11692,14 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=140610"
     },
     "ibm:141091": {
-      "active": false,
+      "active": true,
       "category": "AI/ML",
       "closed": "2026-12-07",
       "company": "IBM",
       "degrees": [],
       "external_id": "141091",
       "first_seen": "2026-11-06",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "locations": [
         "Multiple Cities"
       ],
@@ -12010,9 +12074,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=146420"
     },
     "ibm:146748": {
-      "active": true,
+      "active": false,
       "category": "Data",
-      "closed": "2026-12-06",
+      "closed": "2026-12-07",
       "company": "IBM",
       "degrees": [],
       "external_id": "146748",
@@ -24197,7 +24261,7 @@
       ],
       "external_id": "R0138579",
       "first_seen": "2026-11-05",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-12-07",
       "locations": [
         "San Jose, California, United States of America"
       ],
@@ -24206,8 +24270,9 @@
       "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/San-Jose-California-United-States-of-America/Machine-Learning-Engineer-PhD-Intern---Summer-2027_R0138579"
     },
     "paypal:R0138581": {
-      "active": true,
+      "active": false,
       "category": "AI/ML",
+      "closed": "2026-12-07",
       "company": "PayPal",
       "degrees": [],
       "external_id": "R0138581",
@@ -24221,8 +24286,9 @@
       "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/San-Jose-California-United-States-of-America/Machine-Learning-Engineer-Intern---Summer-2027_R0138581"
     },
     "paypal:R0138582": {
-      "active": true,
+      "active": false,
       "category": "Data",
+      "closed": "2026-12-07",
       "company": "PayPal",
       "degrees": [],
       "external_id": "R0138582",
@@ -24236,8 +24302,9 @@
       "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/San-Jose-California-United-States-of-America/Data-Scientist-Intern---Summer-2027_R0138582"
     },
     "paypal:R0138583": {
-      "active": true,
+      "active": false,
       "category": "Mobile",
+      "closed": "2026-12-07",
       "company": "PayPal",
       "degrees": [],
       "external_id": "R0138583",
@@ -24251,8 +24318,9 @@
       "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/San-Jose-California-United-States-of-America/Mobile-Engineer-Intern---Summer-2027_R0138583"
     },
     "paypal:R0138586": {
-      "active": true,
+      "active": false,
       "category": "Software",
+      "closed": "2026-12-07",
       "company": "PayPal",
       "degrees": [],
       "external_id": "R0138586",
@@ -24266,8 +24334,9 @@
       "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/San-Jose-California-United-States-of-America/Software-Engineer-Intern---Summer-2027_R0138586"
     },
     "paypal:R0138587": {
-      "active": true,
+      "active": false,
       "category": "Security",
+      "closed": "2026-12-07",
       "company": "PayPal",
       "degrees": [],
       "external_id": "R0138587",
@@ -24296,6 +24365,36 @@
       "title": "Software Engineer Intern",
       "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Tel-Aviv-Tel-Aviv-District-Israel/Software-Engineer-Intern_R0138730"
     },
+    "paypal:R0138787": {
+      "active": true,
+      "category": "Security",
+      "company": "PayPal",
+      "degrees": [],
+      "external_id": "R0138787",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "locations": [
+        "Sydney, New South Wales, Australia"
+      ],
+      "posted": "2026-12-07",
+      "title": "Cybersecurity Risk Intern",
+      "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Sydney-New-South-Wales-Australia/Cybersecurity-Risk-Intern_R0138787"
+    },
+    "paypal:R0138820": {
+      "active": true,
+      "category": "AI/ML",
+      "company": "PayPal",
+      "degrees": [],
+      "external_id": "R0138820",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "locations": [
+        "Beijing, China"
+      ],
+      "posted": "2026-12-03",
+      "title": "PaaS AI Infrastructure & Agents Intern",
+      "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Beijing-China/PaaS-AI-Infrastructure---Agents-Intern_R0138820"
+    },
     "paypal:R0138921": {
       "active": false,
       "category": "Software",
@@ -24319,7 +24418,7 @@
       "degrees": [],
       "external_id": "R0138930",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-12-07",
       "locations": [
         "Central Singapore, Singapore"
       ],
@@ -24334,7 +24433,7 @@
       "degrees": [],
       "external_id": "R0138931",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-12-07",
       "locations": [
         "Central Singapore, Singapore"
       ],
@@ -24349,11 +24448,11 @@
       "degrees": [],
       "external_id": "R0138932",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-12-07",
       "locations": [
         "Central Singapore, Singapore"
       ],
-      "posted": "2026-11-18",
+      "posted": "2026-11-30",
       "title": "Cyber Defense Intern",
       "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Central-Singapore-Singapore/Cyber-Defense-Intern_R0138932"
     },
@@ -24364,11 +24463,11 @@
       "degrees": [],
       "external_id": "R0138933",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-12-07",
       "locations": [
         "Central Singapore, Singapore"
       ],
-      "posted": "2026-11-18",
+      "posted": "2026-12-07",
       "title": "Cybersecurity Risk Intern",
       "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Central-Singapore-Singapore/Cybersecurity-Risk-Intern_R0138933"
     },
@@ -24652,7 +24751,7 @@
       "locations": [
         "Singapore - Singapore"
       ],
-      "posted": "2026-11-20",
+      "posted": "2026-11-19",
       "title": "Summer 2027 Intern - AI Research",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Singapore---Singapore/XMLNAME-2025-PhD-Intern---AI-Research--Singapore_JR267880-2"
     },
@@ -24792,7 +24891,7 @@
       "locations": [
         "2 Locations"
       ],
-      "posted": "2026-11-11",
+      "posted": "2026-11-10",
       "title": "Summer 2027 Intern - AI Research Incubator",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---Palo-Alto/Summer-2027-Intern---AI-Foundry-Incubation_JR366655"
     },
@@ -24881,7 +24980,7 @@
       "degrees": [],
       "external_id": "R0047179",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-12-07",
       "locations": [
         "Los Angeles, California"
       ],
@@ -25662,11 +25761,11 @@
       "degrees": [],
       "external_id": "REF089622W",
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-07",
       "locations": [
         "NL - Amsterdam, Netherlands"
       ],
-      "posted": "2026-11-19",
+      "posted": "2026-11-18",
       "title": "Consulting & Analytics Summer Intern (Dutch Speakers)",
       "url": "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/NL---Amsterdam-Netherlands/Consulting---Analytics-Summer-Intern_REF089622W-2"
     },
@@ -25677,11 +25776,11 @@
       "degrees": [],
       "external_id": "REF089625W",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-07",
       "locations": [
         "DE - Frankfurt, Germany"
       ],
-      "posted": "2026-11-27",
+      "posted": "2026-11-26",
       "title": "Consulting & Analytics Summer Intern",
       "url": "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/DE---Frankfurt-Germany/Consulting---Analytics-Summer-Intern_REF089625W-2"
     },
@@ -25692,11 +25791,11 @@
       "degrees": [],
       "external_id": "REF089675W",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-07",
       "locations": [
         "PL - Warsaw, Poland"
       ],
-      "posted": "2026-11-18",
+      "posted": "2026-11-17",
       "title": "Software Engineer Intern",
       "url": "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/PL---Warsaw-Poland/Software-Engineer-Intern_REF089675W-2"
     },
@@ -25883,7 +25982,7 @@
       "degrees": [],
       "external_id": "REF089917W",
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-07",
       "locations": [
         "ES - Madrid, Spain"
       ],
@@ -25946,11 +26045,11 @@
       "degrees": [],
       "external_id": "REF090118W",
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-07",
       "locations": [
         "PT - Lisbon, Portugal"
       ],
-      "posted": "2026-11-19",
+      "posted": "2026-11-18",
       "title": "Consulting & Analytics Summer Intern",
       "url": "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/PT---Lisbon-Portugal/Consulting---Analytics-Summer-Intern_REF090118W-2"
     },
@@ -26009,11 +26108,11 @@
       "degrees": [],
       "external_id": "REF091143W",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-07",
       "locations": [
         "2 Locations"
       ],
-      "posted": "2026-12-02",
+      "posted": "2026-12-01",
       "title": "Consulting & Analytics, MBA Intern - Summer 2027",
       "url": "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/US---Atlanta-GA/Consulting---Analytics--MBA-Intern---Summer-2027_REF091143W-1"
     },
@@ -26024,11 +26123,11 @@
       "degrees": [],
       "external_id": "REF091284W",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-07",
       "locations": [
         "US - Ashburn, VA"
       ],
-      "posted": "2026-12-04",
+      "posted": "2026-12-03",
       "title": "Associate Cybersecurity Engineer, Intern - 2027 Ashburn VA",
       "url": "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/US---Ashburn-VA/Associate-Cybersecurity-Engineer--Intern---2027-Ashburn-VA_REF091284W-1"
     },
@@ -27263,5 +27362,5 @@
       "url": "https://wise.jobs/job/software-engineering-intern-in-london-jid-4355"
     }
   },
-  "updated_at": "2026-12-07T03:38:21Z"
+  "updated_at": "2026-12-07T15:36:38Z"
 }
