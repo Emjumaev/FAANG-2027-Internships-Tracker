@@ -1180,8 +1180,9 @@
       "url": "https://www.amazon.jobs/en/jobs/10554586/2027-software-dev-engineer-intern-united-kingdom"
     },
     "amazon:10554652": {
-      "active": true,
+      "active": false,
       "category": "Software",
+      "closed": "2026-12-08",
       "company": "Amazon",
       "degrees": [],
       "external_id": "10554652",
@@ -4592,8 +4593,9 @@
       "url": "https://jobs.apple.com/en-us/details/200691892/intern-site-reliability-engineer-icloud"
     },
     "apple:200692236": {
-      "active": true,
+      "active": false,
       "category": "AI/ML",
+      "closed": "2026-12-08",
       "company": "Apple",
       "degrees": [],
       "external_id": "200692236",
@@ -6314,8 +6316,9 @@
       "url": "https://boards.greenhouse.io/figma/jobs/6152695004?gh_jid=6152695004"
     },
     "figma:6178851004": {
-      "active": true,
+      "active": false,
       "category": "Data",
+      "closed": "2026-12-08",
       "company": "Figma",
       "degrees": [],
       "external_id": "6178851004",
@@ -8692,9 +8695,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=128807"
     },
     "ibm:128815": {
-      "active": true,
+      "active": false,
       "category": "Software",
-      "closed": "2026-12-05",
+      "closed": "2026-12-08",
       "company": "IBM",
       "degrees": [],
       "external_id": "128815",
@@ -8740,14 +8743,14 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=128818"
     },
     "ibm:128823": {
-      "active": false,
+      "active": true,
       "category": "Data",
       "closed": "2026-12-08",
       "company": "IBM",
       "degrees": [],
       "external_id": "128823",
       "first_seen": "2026-10-15",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "locations": [
         "MONROE, United States"
       ],
@@ -8772,9 +8775,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=128824"
     },
     "ibm:128825": {
-      "active": true,
+      "active": false,
       "category": "Software",
-      "closed": "2026-11-21",
+      "closed": "2026-12-08",
       "company": "IBM",
       "degrees": [],
       "external_id": "128825",
@@ -9188,9 +9191,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=130074"
     },
     "ibm:130092": {
-      "active": true,
+      "active": false,
       "category": "Software",
-      "closed": "2026-12-05",
+      "closed": "2026-12-08",
       "company": "IBM",
       "degrees": [],
       "external_id": "130092",
@@ -9986,14 +9989,14 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=132416"
     },
     "ibm:132423": {
-      "active": false,
+      "active": true,
       "category": "AI/ML",
       "closed": "2026-12-08",
       "company": "IBM",
       "degrees": [],
       "external_id": "132423",
       "first_seen": "2026-10-15",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "locations": [
         "Yorktown Heights, United States"
       ],
@@ -10082,9 +10085,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=132567"
     },
     "ibm:132569": {
-      "active": true,
+      "active": false,
       "category": "AI/ML",
-      "closed": "2026-12-05",
+      "closed": "2026-12-08",
       "company": "IBM",
       "degrees": [],
       "external_id": "132569",
@@ -10162,9 +10165,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=132725"
     },
     "ibm:132776": {
-      "active": true,
+      "active": false,
       "category": "Data",
-      "closed": "2026-12-05",
+      "closed": "2026-12-08",
       "company": "IBM",
       "degrees": [],
       "external_id": "132776",
@@ -10548,14 +10551,14 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=134121"
     },
     "ibm:134130": {
-      "active": false,
+      "active": true,
       "category": "QA",
       "closed": "2026-12-08",
       "company": "IBM",
       "degrees": [],
       "external_id": "134130",
       "first_seen": "2026-10-19",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "locations": [
         "POUGHKEEPSIE, United States"
       ],
@@ -10596,9 +10599,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=134474"
     },
     "ibm:134486": {
-      "active": true,
+      "active": false,
       "category": "Software",
-      "closed": "2026-12-05",
+      "closed": "2026-12-08",
       "company": "IBM",
       "degrees": [],
       "external_id": "134486",
@@ -11080,9 +11083,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=137106"
     },
     "ibm:137214": {
-      "active": true,
+      "active": false,
       "category": "AI/ML",
-      "closed": "2026-12-05",
+      "closed": "2026-12-08",
       "company": "IBM",
       "degrees": [],
       "external_id": "137214",
@@ -11548,14 +11551,14 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=140069"
     },
     "ibm:140091": {
-      "active": false,
+      "active": true,
       "category": "Software",
       "closed": "2026-12-08",
       "company": "IBM",
       "degrees": [],
       "external_id": "140091",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "locations": [
         "Ehningen, Germany"
       ],
@@ -11660,9 +11663,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=140170"
     },
     "ibm:140606": {
-      "active": true,
+      "active": false,
       "category": "Software",
-      "closed": "2026-11-26",
+      "closed": "2026-12-08",
       "company": "IBM",
       "degrees": [],
       "external_id": "140606",
@@ -11691,15 +11694,30 @@
       "title": "Data Scientist Intern 2027",
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=140610"
     },
+    "ibm:140614": {
+      "active": true,
+      "category": "Security",
+      "company": "IBM",
+      "degrees": [],
+      "external_id": "140614",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "locations": [
+        "Rocket Center, United States"
+      ],
+      "posted": null,
+      "title": "Federal Cyber Security Apprentices (Rocket Center, WV)",
+      "url": "https://careers.ibm.com/careers/JobDetail?jobId=140614"
+    },
     "ibm:141091": {
-      "active": false,
+      "active": true,
       "category": "AI/ML",
       "closed": "2026-12-08",
       "company": "IBM",
       "degrees": [],
       "external_id": "141091",
       "first_seen": "2026-11-06",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "locations": [
         "Multiple Cities"
       ],
@@ -11918,9 +11936,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=145236"
     },
     "ibm:145253": {
-      "active": true,
+      "active": false,
       "category": "Data",
-      "closed": "2026-12-05",
+      "closed": "2026-12-08",
       "company": "IBM",
       "degrees": [],
       "external_id": "145253",
@@ -12169,9 +12187,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=147280"
     },
     "ibm:147282": {
-      "active": true,
+      "active": false,
       "category": "Software",
-      "closed": "2026-12-06",
+      "closed": "2026-12-08",
       "company": "IBM",
       "degrees": [],
       "external_id": "147282",
@@ -14694,8 +14712,9 @@
       "url": "https://app.careerpuck.com/job-board/lyft/job/8767710002?gh_jid=8767710002"
     },
     "lyft:8767715002": {
-      "active": true,
+      "active": false,
       "category": "Backend/Infra",
+      "closed": "2026-12-08",
       "company": "Lyft",
       "degrees": [],
       "external_id": "8767715002",
@@ -16274,8 +16293,9 @@
       "url": "https://www.metacareers.com/jobs/1658187582680157"
     },
     "meta:1667187061776108": {
-      "active": true,
+      "active": false,
       "category": "AI/ML",
+      "closed": "2026-12-08",
       "company": "Meta",
       "degrees": [
         "PhD"
@@ -17529,6 +17549,23 @@
       "posted": null,
       "title": "Research Scientist Intern, AI Core Machine Learning (MSc)",
       "url": "https://www.metacareers.com/jobs/2381366716034460"
+    },
+    "meta:2406739783423460": {
+      "active": true,
+      "category": "AI/ML",
+      "company": "Meta",
+      "degrees": [
+        "PhD"
+      ],
+      "external_id": "2406739783423460",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "locations": [
+        "Redmond, WA"
+      ],
+      "posted": null,
+      "title": "Research Scientist Intern, Eye Tracking and Health (PhD)",
+      "url": "https://www.metacareers.com/jobs/2406739783423460"
     },
     "meta:2432079507324778": {
       "active": true,
@@ -20620,8 +20657,9 @@
       "url": "https://www.mongodb.com/careers/job/?gh_jid=8267099"
     },
     "mongodb:8346138": {
-      "active": true,
+      "active": false,
       "category": "AI/ML",
+      "closed": "2026-12-08",
       "company": "MongoDB",
       "degrees": [],
       "external_id": "8346138",
@@ -20633,6 +20671,21 @@
       "posted": "2026-11-19",
       "title": "2027 - AI and People Transformation Intern, NYC",
       "url": "https://www.mongodb.com/careers/job/?gh_jid=8346138"
+    },
+    "mongodb:8462940": {
+      "active": true,
+      "category": "AI/ML",
+      "company": "MongoDB",
+      "degrees": [],
+      "external_id": "8462940",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "locations": [
+        "New York City"
+      ],
+      "posted": "2026-12-08",
+      "title": "2027 - AI and People Transformation Intern, NYC",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=8462940"
     },
     "netflix:790313241540": {
       "active": false,
@@ -24204,8 +24257,9 @@
       "url": "https://careers.oracle.com/jobs/#en/sites/jobsearch/job/350821"
     },
     "oracle:351109": {
-      "active": true,
+      "active": false,
       "category": "Software",
+      "closed": "2026-12-08",
       "company": "Oracle",
       "degrees": [],
       "external_id": "351109",
@@ -24781,7 +24835,7 @@
       "locations": [
         "Singapore - Singapore"
       ],
-      "posted": "2026-11-20",
+      "posted": "2026-11-19",
       "title": "Summer 2027 Intern - AI Research",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Singapore---Singapore/XMLNAME-2025-PhD-Intern---AI-Research--Singapore_JR267880-2"
     },
@@ -24921,7 +24975,7 @@
       "locations": [
         "2 Locations"
       ],
-      "posted": "2026-11-11",
+      "posted": "2026-11-10",
       "title": "Summer 2027 Intern - AI Research Incubator",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---Palo-Alto/Summer-2027-Intern---AI-Foundry-Incubation_JR366655"
     },
@@ -25791,7 +25845,7 @@
       "degrees": [],
       "external_id": "REF089622W",
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "locations": [
         "NL - Amsterdam, Netherlands"
       ],
@@ -25806,7 +25860,7 @@
       "degrees": [],
       "external_id": "REF089625W",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "locations": [
         "DE - Frankfurt, Germany"
       ],
@@ -25821,7 +25875,7 @@
       "degrees": [],
       "external_id": "REF089675W",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "locations": [
         "PL - Warsaw, Poland"
       ],
@@ -26012,7 +26066,7 @@
       "degrees": [],
       "external_id": "REF089917W",
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "locations": [
         "ES - Madrid, Spain"
       ],
@@ -26075,7 +26129,7 @@
       "degrees": [],
       "external_id": "REF090118W",
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "locations": [
         "PT - Lisbon, Portugal"
       ],
@@ -26138,7 +26192,7 @@
       "degrees": [],
       "external_id": "REF091143W",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "locations": [
         "2 Locations"
       ],
@@ -26153,7 +26207,7 @@
       "degrees": [],
       "external_id": "REF091284W",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "locations": [
         "US - Ashburn, VA"
       ],
@@ -27411,5 +27465,5 @@
       "url": "https://wise.jobs/job/software-engineering-intern-in-london-jid-4355"
     }
   },
-  "updated_at": "2026-12-08T05:10:51Z"
+  "updated_at": "2026-12-08T18:40:25Z"
 }
