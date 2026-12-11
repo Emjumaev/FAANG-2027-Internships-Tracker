@@ -1058,14 +1058,14 @@
       "url": "https://www.amazon.jobs/en/jobs/10544261/software-developer-intern-field-innovation-security-search-and-observability-sso"
     },
     "amazon:10544726": {
-      "active": false,
+      "active": true,
       "category": "Software",
       "closed": "2026-10-21",
       "company": "Amazon",
       "degrees": [],
       "external_id": "10544726",
       "first_seen": "2026-09-16",
-      "last_seen": "2026-10-21",
+      "last_seen": "2026-12-11",
       "locations": [
         "Munich, Bavaria, DEU"
       ],
@@ -2801,8 +2801,9 @@
       "url": "https://www.amazon.jobs/en/jobs/10604778/2027-applied-science-internship-robotics-united-states"
     },
     "amazon:10606968": {
-      "active": true,
+      "active": false,
       "category": "Software",
+      "closed": "2026-12-11",
       "company": "Amazon",
       "degrees": [],
       "external_id": "10606968",
@@ -3265,6 +3266,36 @@
       "posted": "2026-12-10",
       "title": "SLAM / Computer Vision Intern, RIVR",
       "url": "https://www.amazon.jobs/en/jobs/10625663/slam-computer-vision-intern-rivr"
+    },
+    "amazon:10626930": {
+      "active": true,
+      "category": "Software",
+      "company": "Amazon",
+      "degrees": [],
+      "external_id": "10626930",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "locations": [
+        "Edinburgh, Scotland, GBR"
+      ],
+      "posted": "2026-12-11",
+      "title": "2027 Software Dev Engineer Intern - Edinburgh",
+      "url": "https://www.amazon.jobs/en/jobs/10626930/2027-software-dev-engineer-intern-edinburgh"
+    },
+    "amazon:10627155": {
+      "active": true,
+      "category": "Security",
+      "company": "Amazon",
+      "degrees": [],
+      "external_id": "10627155",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "locations": [
+        "Arlington, Virginia, USA"
+      ],
+      "posted": "2026-12-11",
+      "title": "Associate Engagement Manager Intern- National Security, AWS Professional Services",
+      "url": "https://www.amazon.jobs/en/jobs/10627155/associate-engagement-manager-intern-national-security-aws-professional-services"
     },
     "amazon:3063220": {
       "active": false,
@@ -5011,8 +5042,9 @@
       "url": "https://jobs.apple.com/en-us/details/200695425/software-engineering-intern-creativity-apps-copenhagen-denmark"
     },
     "apple:200695453": {
-      "active": true,
+      "active": false,
       "category": "Software",
+      "closed": "2026-12-11",
       "company": "Apple",
       "degrees": [],
       "external_id": "200695453",
@@ -5492,9 +5524,9 @@
       "url": "https://careers.cisco.com/global/en/job/2025180"
     },
     "cisco:2025611": {
-      "active": true,
+      "active": false,
       "category": "AI/ML",
-      "closed": "2026-12-05",
+      "closed": "2026-12-11",
       "company": "Cisco",
       "degrees": [
         "PhD"
@@ -7766,8 +7798,9 @@
       "url": "https://www.google.com/about/careers/applications/jobs/results/77684590197514950"
     },
     "google:78075739043177158": {
-      "active": true,
+      "active": false,
       "category": "AI/ML",
+      "closed": "2026-12-11",
       "company": "Google",
       "degrees": [],
       "external_id": "78075739043177158",
@@ -8916,9 +8949,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=128807"
     },
     "ibm:128815": {
-      "active": true,
+      "active": false,
       "category": "Software",
-      "closed": "2026-12-09",
+      "closed": "2026-12-11",
       "company": "IBM",
       "degrees": [],
       "external_id": "128815",
@@ -9076,14 +9109,14 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=129258"
     },
     "ibm:129628": {
-      "active": false,
+      "active": true,
       "category": "AI/ML",
       "closed": "2026-12-11",
       "company": "IBM",
       "degrees": [],
       "external_id": "129628",
       "first_seen": "2026-10-15",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "locations": [
         "MONROE, United States"
       ],
@@ -9412,9 +9445,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=130074"
     },
     "ibm:130092": {
-      "active": true,
+      "active": false,
       "category": "Software",
-      "closed": "2026-12-09",
+      "closed": "2026-12-11",
       "company": "IBM",
       "degrees": [],
       "external_id": "130092",
@@ -10194,14 +10227,14 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=132407"
     },
     "ibm:132416": {
-      "active": false,
+      "active": true,
       "category": "AI/ML",
       "closed": "2026-12-11",
       "company": "IBM",
       "degrees": [],
       "external_id": "132416",
       "first_seen": "2026-10-15",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "locations": [
         "Yorktown Heights, United States"
       ],
@@ -10306,9 +10339,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=132567"
     },
     "ibm:132569": {
-      "active": true,
+      "active": false,
       "category": "AI/ML",
-      "closed": "2026-12-08",
+      "closed": "2026-12-11",
       "company": "IBM",
       "degrees": [],
       "external_id": "132569",
@@ -10386,9 +10419,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=132725"
     },
     "ibm:132776": {
-      "active": true,
+      "active": false,
       "category": "Data",
-      "closed": "2026-12-09",
+      "closed": "2026-12-11",
       "company": "IBM",
       "degrees": [],
       "external_id": "132776",
@@ -10548,8 +10581,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=133131"
     },
     "ibm:133139": {
-      "active": true,
+      "active": false,
       "category": "Software",
+      "closed": "2026-12-11",
       "company": "IBM",
       "degrees": [],
       "external_id": "133139",
@@ -10659,14 +10693,14 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=133470"
     },
     "ibm:133504": {
-      "active": false,
+      "active": true,
       "category": "Backend/Infra",
       "closed": "2026-12-11",
       "company": "IBM",
       "degrees": [],
       "external_id": "133504",
       "first_seen": "2026-10-19",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "locations": [
         "Yorktown Heights, United States"
       ],
@@ -10835,9 +10869,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=134474"
     },
     "ibm:134486": {
-      "active": true,
+      "active": false,
       "category": "Software",
-      "closed": "2026-12-08",
+      "closed": "2026-12-11",
       "company": "IBM",
       "degrees": [],
       "external_id": "134486",
@@ -10899,14 +10933,14 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=134708"
     },
     "ibm:134827": {
-      "active": false,
+      "active": true,
       "category": "Security",
       "closed": "2026-10-28",
       "company": "IBM",
       "degrees": [],
       "external_id": "134827",
       "first_seen": "2026-10-15",
-      "last_seen": "2026-10-28",
+      "last_seen": "2026-12-11",
       "locations": [
         "Dublin, Ireland"
       ],
@@ -11319,9 +11353,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=137106"
     },
     "ibm:137214": {
-      "active": true,
+      "active": false,
       "category": "AI/ML",
-      "closed": "2026-12-08",
+      "closed": "2026-12-11",
       "company": "IBM",
       "degrees": [],
       "external_id": "137214",
@@ -12173,9 +12207,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=145236"
     },
     "ibm:145253": {
-      "active": true,
+      "active": false,
       "category": "Data",
-      "closed": "2026-12-09",
+      "closed": "2026-12-11",
       "company": "IBM",
       "degrees": [],
       "external_id": "145253",
@@ -12485,6 +12519,36 @@
       "posted": null,
       "title": "IBM Internship Security Consultant with French/German",
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=148378"
+    },
+    "ibm:149103": {
+      "active": true,
+      "category": "Software",
+      "company": "IBM",
+      "degrees": [],
+      "external_id": "149103",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "locations": [
+        "Ciudad Aut\u00f3noma De Buenos Aires, Argentina"
+      ],
+      "posted": null,
+      "title": "Student Application Developer-SAP ABAP",
+      "url": "https://careers.ibm.com/careers/JobDetail?jobId=149103"
+    },
+    "ibm:149123": {
+      "active": true,
+      "category": "AI/ML",
+      "company": "IBM",
+      "degrees": [],
+      "external_id": "149123",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "locations": [
+        "Austin, United States"
+      ],
+      "posted": null,
+      "title": "Data Science and AI Intern - Austin 2027",
+      "url": "https://careers.ibm.com/careers/JobDetail?jobId=149123"
     },
     "intel:JR0282639": {
       "active": false,
@@ -15521,6 +15585,25 @@
       "title": "Research Scientist Intern, Generative AI (PhD)",
       "url": "https://www.metacareers.com/jobs/1127102149763705"
     },
+    "meta:1129574636745960": {
+      "active": true,
+      "category": "AI/ML",
+      "company": "Meta",
+      "degrees": [
+        "PhD"
+      ],
+      "external_id": "1129574636745960",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "locations": [
+        "Burlingame, CA",
+        "Menlo Park, CA",
+        "Redmond, WA"
+      ],
+      "posted": null,
+      "title": "Research Scientist Intern, Machine Perception for Input and Interaction (PhD)",
+      "url": "https://www.metacareers.com/jobs/1129574636745960"
+    },
     "meta:1134052755889538": {
       "active": false,
       "category": "AI/ML",
@@ -17539,8 +17622,9 @@
       "url": "https://www.metacareers.com/jobs/2160167211413098"
     },
     "meta:2162858564439476": {
-      "active": true,
+      "active": false,
       "category": "AI/ML",
+      "closed": "2026-12-11",
       "company": "Meta",
       "degrees": [],
       "external_id": "2162858564439476",
@@ -21085,8 +21169,9 @@
       "url": "https://www.mongodb.com/careers/job/?gh_jid=8209134"
     },
     "mongodb:8258279": {
-      "active": true,
+      "active": false,
       "category": "Software",
+      "closed": "2026-12-11",
       "company": "MongoDB",
       "degrees": [],
       "external_id": "8258279",
@@ -25435,7 +25520,7 @@
       "locations": [
         "2 Locations"
       ],
-      "posted": "2026-12-11",
+      "posted": "2026-12-10",
       "title": "Summer 2027 Intern - DevOps Engineer - Security & Government",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---DevOps-Engineer---Security---Government_JR364927-2"
     },
@@ -27229,8 +27314,9 @@
       "url": "https://careers.withwaymo.com/jobs?gh_jid=8227640"
     },
     "waymo:8231711": {
-      "active": true,
+      "active": false,
       "category": "AI/ML",
+      "closed": "2026-12-11",
       "company": "Waymo",
       "degrees": [
         "MS",
@@ -27996,5 +28082,5 @@
       "url": "https://wise.jobs/job/software-engineering-intern-in-london-jid-4355"
     }
   },
-  "updated_at": "2026-12-11T06:00:26Z"
+  "updated_at": "2026-12-11T23:41:55Z"
 }
