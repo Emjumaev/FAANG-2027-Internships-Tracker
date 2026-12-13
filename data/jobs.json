@@ -8503,9 +8503,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=123753"
     },
     "ibm:123754": {
-      "active": true,
+      "active": false,
       "category": "Security",
-      "closed": "2026-11-23",
+      "closed": "2026-12-13",
       "company": "IBM",
       "degrees": [],
       "external_id": "123754",
@@ -8949,14 +8949,14 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=128807"
     },
     "ibm:128815": {
-      "active": false,
+      "active": true,
       "category": "Software",
       "closed": "2026-12-11",
       "company": "IBM",
       "degrees": [],
       "external_id": "128815",
       "first_seen": "2026-10-15",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-13",
       "locations": [
         "BATON ROUGE, United States"
       ],
@@ -9445,14 +9445,14 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=130074"
     },
     "ibm:130092": {
-      "active": false,
+      "active": true,
       "category": "Software",
       "closed": "2026-12-11",
       "company": "IBM",
       "degrees": [],
       "external_id": "130092",
       "first_seen": "2026-10-15",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-13",
       "locations": [
         "TUCSON, United States"
       ],
@@ -10419,14 +10419,14 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=132725"
     },
     "ibm:132776": {
-      "active": false,
+      "active": true,
       "category": "Data",
       "closed": "2026-12-11",
       "company": "IBM",
       "degrees": [],
       "external_id": "132776",
       "first_seen": "2026-10-15",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-13",
       "locations": [
         "Yorktown Heights, United States"
       ],
@@ -10581,14 +10581,14 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=133131"
     },
     "ibm:133139": {
-      "active": false,
+      "active": true,
       "category": "Software",
       "closed": "2026-12-11",
       "company": "IBM",
       "degrees": [],
       "external_id": "133139",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-13",
       "locations": [
         "San Jose, United States"
       ],
@@ -10821,14 +10821,14 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=134121"
     },
     "ibm:134130": {
-      "active": false,
+      "active": true,
       "category": "QA",
       "closed": "2026-12-13",
       "company": "IBM",
       "degrees": [],
       "external_id": "134130",
       "first_seen": "2026-10-19",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "locations": [
         "POUGHKEEPSIE, United States"
       ],
@@ -11980,9 +11980,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=140614"
     },
     "ibm:141091": {
-      "active": true,
+      "active": false,
       "category": "AI/ML",
-      "closed": "2026-12-10",
+      "closed": "2026-12-13",
       "company": "IBM",
       "degrees": [],
       "external_id": "141091",
@@ -25569,7 +25569,7 @@
       "locations": [
         "2 Locations"
       ],
-      "posted": "2026-12-11",
+      "posted": "2026-12-10",
       "title": "Summer 2027 Intern - DevOps Engineer - Security & Government",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---DevOps-Engineer---Security---Government_JR364927-2"
     },
@@ -26478,7 +26478,7 @@
       "locations": [
         "NL - Amsterdam, Netherlands"
       ],
-      "posted": "2026-11-19",
+      "posted": "2026-11-18",
       "title": "Consulting & Analytics Summer Intern (Dutch Speakers)",
       "url": "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/NL---Amsterdam-Netherlands/Consulting---Analytics-Summer-Intern_REF089622W-2"
     },
@@ -26493,7 +26493,7 @@
       "locations": [
         "DE - Frankfurt, Germany"
       ],
-      "posted": "2026-11-27",
+      "posted": "2026-11-26",
       "title": "Consulting & Analytics Summer Intern",
       "url": "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/DE---Frankfurt-Germany/Consulting---Analytics-Summer-Intern_REF089625W-2"
     },
@@ -26508,7 +26508,7 @@
       "locations": [
         "PL - Warsaw, Poland"
       ],
-      "posted": "2026-11-18",
+      "posted": "2026-11-17",
       "title": "Software Engineer Intern",
       "url": "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/PL---Warsaw-Poland/Software-Engineer-Intern_REF089675W-2"
     },
@@ -26860,7 +26860,7 @@
       "locations": [
         "US - Foster City, CA"
       ],
-      "posted": "2026-12-11",
+      "posted": "2026-12-10",
       "title": "Staff Research Scientist, Intern - PhD Quantum Security, Communications, and/or Networking",
       "url": "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/US---Foster-City-CA/Staff-Research-Scientist--Intern---PhD-Quantum-Security--Communications--and-or-Networking_REF091614W-1"
     },
@@ -26875,7 +26875,7 @@
       "locations": [
         "US - Atlanta, GA"
       ],
-      "posted": "2026-12-11",
+      "posted": "2026-12-10",
       "title": "Visa Consulting & Analytics (Customer Experience Practice), MBA Intern - Summer 2027",
       "url": "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/US---Atlanta-GA/Visa-Consulting---Analytics--Customer-Experience-Practice---MBA-Intern---Summer-2027_REF091625W-1"
     },
@@ -28166,5 +28166,5 @@
       "url": "https://wise.jobs/job/software-engineering-intern-in-london-jid-4355"
     }
   },
-  "updated_at": "2026-12-13T06:33:01Z"
+  "updated_at": "2026-12-13T23:56:53Z"
 }
