@@ -107,6 +107,14 @@
   .nav-right { margin-left: auto; display: flex; align-items: center; gap: 10px; }
   .nav-right a { color: var(--dim); text-decoration: none; font-size: 13.5px; font-weight: 500; }
   .nav-right a:hover { color: var(--brand); }
+  .nav-right a.bmc-btn {
+    display: inline-flex; align-items: center; gap: 6px;
+    background: #FFDD00; color: #1a1a1a; font-weight: 600;
+    padding: 6px 12px; border-radius: 999px; line-height: 1;
+    box-shadow: 0 1px 2px rgba(0,0,0,.12); transition: transform .15s, box-shadow .15s;
+  }
+  .nav-right a.bmc-btn:hover { color: #000; transform: translateY(-1px); box-shadow: 0 3px 8px rgba(0,0,0,.18); }
+  @media (max-width: 560px) { .nav-right a.bmc-btn .bmc-label { display: none; } .nav-right a.bmc-btn { padding: 6px 9px; } }
   .theme-btn {
     background: none; border: 1px solid var(--border); color: var(--dim);
     border-radius: 8px; padding: 6px 9px; cursor: pointer; font-size: 14px; line-height: 1;
@@ -304,6 +312,7 @@
   <div class="nav-inner">
     <span class="name"><span class="faang" aria-label="Faang"><b class="l-f">F</b><b class="l-a1">a</b><b class="l-a2">a</b><b class="l-n">n</b><b class="l-g">g</b></span>Intern<span>Tracker</span></span>
     <div class="nav-right">
+      <a class="bmc-btn" href="https://buymeacoffee.com/mehriddin" target="_blank" rel="noopener" title="Support this free tracker">☕<span class="bmc-label">Buy me a coffee</span></a>
       <a id="repo-link" href="#" target="_blank" rel="noopener">GitHub</a>
       <button class="theme-btn" id="theme-btn" title="Toggle theme">◐</button>
     </div>
