@@ -13,6 +13,10 @@ GitHub Actions.
 
 ⭐ Star this repo to keep an eye on new openings — or watch *Releases/Activity* for commits titled “new internship(s)”.
 
+☕ This tracker is free and maintained in my spare time — if it helped your search, [buy me a coffee](https://buymeacoffee.com/mehriddin)!
+
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/mehriddin)
+
 | Company | Open internships |
 |---|---|
 | [Adobe](#adobe) | 8 |
