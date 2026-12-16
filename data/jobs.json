@@ -3316,8 +3316,9 @@
       "url": "https://www.amazon.jobs/en/jobs/10627155/associate-engagement-manager-intern-national-security-aws-professional-services"
     },
     "amazon:10629217": {
-      "active": true,
+      "active": false,
       "category": "Software",
+      "closed": "2026-12-16",
       "company": "Amazon",
       "degrees": [],
       "external_id": "10629217",
@@ -5846,18 +5847,18 @@
       "url": "https://careers.cisco.com/global/en/job/2029145"
     },
     "cisco:2030131": {
-      "active": false,
+      "active": true,
       "category": "Data",
       "closed": "2026-12-03",
       "company": "Cisco",
       "degrees": [],
       "external_id": "2030131",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-16",
       "locations": [
         "Research Triangle Park, North Carolina, United States of America"
       ],
-      "posted": "2026-11-30",
+      "posted": "2026-12-16",
       "title": "Data Engineer I (Intern) - United States",
       "url": "https://careers.cisco.com/global/en/job/2030131"
     },
@@ -9025,14 +9026,14 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=128807"
     },
     "ibm:128815": {
-      "active": false,
+      "active": true,
       "category": "Software",
       "closed": "2026-12-16",
       "company": "IBM",
       "degrees": [],
       "external_id": "128815",
       "first_seen": "2026-10-15",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "locations": [
         "BATON ROUGE, United States"
       ],
@@ -9057,9 +9058,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=128816"
     },
     "ibm:128818": {
-      "active": true,
+      "active": false,
       "category": "AI/ML",
-      "closed": "2026-11-21",
+      "closed": "2026-12-16",
       "company": "IBM",
       "degrees": [],
       "external_id": "128818",
@@ -9649,9 +9650,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=130113"
     },
     "ibm:130114": {
-      "active": true,
+      "active": false,
       "category": "Software",
-      "closed": "2026-12-15",
+      "closed": "2026-12-16",
       "company": "IBM",
       "degrees": [],
       "external_id": "130114",
@@ -9841,9 +9842,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=130787"
     },
     "ibm:130788": {
-      "active": true,
+      "active": false,
       "category": "Backend/Infra",
-      "closed": "2026-12-15",
+      "closed": "2026-12-16",
       "company": "IBM",
       "degrees": [],
       "external_id": "130788",
@@ -10753,9 +10754,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=133462"
     },
     "ibm:133470": {
-      "active": true,
+      "active": false,
       "category": "Backend/Infra",
-      "closed": "2026-12-15",
+      "closed": "2026-12-16",
       "company": "IBM",
       "degrees": [],
       "external_id": "133470",
@@ -11705,9 +11706,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=138998"
     },
     "ibm:139034": {
-      "active": true,
+      "active": false,
       "category": "Backend/Infra",
-      "closed": "2026-12-15",
+      "closed": "2026-12-16",
       "company": "IBM",
       "degrees": [],
       "external_id": "139034",
@@ -12394,14 +12395,14 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=146219"
     },
     "ibm:146284": {
-      "active": false,
+      "active": true,
       "category": "Backend/Infra",
       "closed": "2026-12-10",
       "company": "IBM",
       "degrees": [],
       "external_id": "146284",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-16",
       "locations": [
         "Waterford, Ireland"
       ],
@@ -12556,9 +12557,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=147282"
     },
     "ibm:147693": {
-      "active": true,
+      "active": false,
       "category": "Software",
-      "closed": "2026-12-15",
+      "closed": "2026-12-16",
       "company": "IBM",
       "degrees": [],
       "external_id": "147693",
@@ -12603,9 +12604,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=148378"
     },
     "ibm:148859": {
-      "active": true,
+      "active": false,
       "category": "Data",
-      "closed": "2026-12-15",
+      "closed": "2026-12-16",
       "company": "IBM",
       "degrees": [],
       "external_id": "148859",
@@ -15410,6 +15411,23 @@
       "title": "Hardware Field Quality Engineer Intern (Summer 2027)",
       "url": "https://app.careerpuck.com/job-board/lyft/job/8862215002?gh_jid=8862215002"
     },
+    "meta:1019098644606906": {
+      "active": true,
+      "category": "AI/ML",
+      "company": "Meta",
+      "degrees": [
+        "PhD"
+      ],
+      "external_id": "1019098644606906",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "locations": [
+        "Menlo Park, CA"
+      ],
+      "posted": null,
+      "title": "Research Scientist Intern, Robotics - Meta Reality Labs Research (PhD)",
+      "url": "https://www.metacareers.com/jobs/1019098644606906"
+    },
     "meta:1023154190171838": {
       "active": true,
       "category": "AI/ML",
@@ -15825,7 +15843,6 @@
       "first_seen": "2026-10-13",
       "last_seen": "2026-12-16",
       "locations": [
-        "Menlo Park, CA",
         "Redmond, WA"
       ],
       "posted": null,
@@ -16612,7 +16629,8 @@
       "first_seen": "2026-10-21",
       "last_seen": "2026-12-16",
       "locations": [
-        "Menlo Park, CA"
+        "Menlo Park, CA",
+        "New York, NY"
       ],
       "posted": null,
       "title": "Research Scientist Intern, PhD \u2014 Meta Superintelligence Labs",
@@ -25693,23 +25711,23 @@
       "locations": [
         "Singapore - Singapore"
       ],
-      "posted": "2026-12-16",
+      "posted": "2026-12-15",
       "title": "Summer 2027 Intern - AI Research",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Singapore---Singapore/XMLNAME-2025-PhD-Intern---AI-Research--Singapore_JR267880-2"
     },
     "salesforce:JR337715": {
-      "active": false,
+      "active": true,
       "category": "Software",
       "closed": "2026-12-15",
       "company": "Salesforce",
       "degrees": [],
       "external_id": "JR337715",
       "first_seen": "2026-07-14",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-16",
       "locations": [
         "2 Locations"
       ],
-      "posted": "2026-12-14",
+      "posted": "2026-12-16",
       "title": "Summer 2027 Intern - Software Engineer",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/Summer-2027-Intern---Software-Engineer_JR337715"
     },
@@ -25818,7 +25836,7 @@
       "locations": [
         "2 Locations"
       ],
-      "posted": "2026-12-11",
+      "posted": "2026-12-10",
       "title": "Summer 2027 Intern - DevOps Engineer - Security & Government",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---DevOps-Engineer---Security---Government_JR364927-2"
     },
@@ -25868,6 +25886,21 @@
       "title": "Summer 2027 Intern - Applied AI Strategy & Research",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Applied-AI-Strategy---Research_JR367516-1"
     },
+    "salesforce:JR372193": {
+      "active": true,
+      "category": "Data",
+      "company": "Salesforce",
+      "degrees": [],
+      "external_id": "JR372193",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "locations": [
+        "France - Paris"
+      ],
+      "posted": "2026-12-16",
+      "title": "Data Analyst Interns",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/France---Paris/Data-Analyst-Interns_JR372193"
+    },
     "salesforce:JR372300": {
       "active": true,
       "category": "AI/ML",
@@ -25879,7 +25912,7 @@
       "locations": [
         "New York - New York"
       ],
-      "posted": "2026-12-15",
+      "posted": "2026-12-14",
       "title": "Summer 2027 Intern - AI Builder",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/New-York---New-York/Summer-2027-Intern---AI-Builder_JR372300-1"
     },
@@ -27497,8 +27530,9 @@
       "url": "https://careers.withwaymo.com/jobs?gh_jid=8221198"
     },
     "waymo:8221795": {
-      "active": true,
+      "active": false,
       "category": "AI/ML",
+      "closed": "2026-12-16",
       "company": "Waymo",
       "degrees": [
         "MS",
@@ -28447,5 +28481,5 @@
       "url": "https://wise.jobs/job/software-engineering-intern-in-london-jid-4355"
     }
   },
-  "updated_at": "2026-12-16T06:04:09Z"
+  "updated_at": "2026-12-16T17:24:39Z"
 }
