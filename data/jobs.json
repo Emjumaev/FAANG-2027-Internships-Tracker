@@ -4840,8 +4840,8 @@
         "Beijing"
       ],
       "posted": "2026-10-23",
-      "title": "Machine Learning Research Intern",
-      "url": "https://jobs.apple.com/en-us/details/200691169/machine-learning-research-intern"
+      "title": "Machine Learning Research Intern - LLM",
+      "url": "https://jobs.apple.com/en-us/details/200691169/machine-learning-research-intern-llm"
     },
     "apple:200691508": {
       "active": true,
@@ -5306,6 +5306,21 @@
       "posted": "2026-12-07",
       "title": "Internship - Applied Machine Learning - Developer Publications Intelligence",
       "url": "https://jobs.apple.com/en-us/details/200698078/internship-applied-machine-learning-developer-publications-intelligence"
+    },
+    "apple:200698698": {
+      "active": true,
+      "category": "AI/ML",
+      "company": "Apple",
+      "degrees": [],
+      "external_id": "200698698",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "locations": [
+        "Shanghai"
+      ],
+      "posted": "2026-12-17",
+      "title": "AI Developer Intern - LLM",
+      "url": "https://jobs.apple.com/en-us/details/200698698/ai-developer-intern-llm"
     },
     "bloomberg:46559": {
       "active": true,
@@ -9044,14 +9059,14 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=128807"
     },
     "ibm:128815": {
-      "active": false,
+      "active": true,
       "category": "Software",
       "closed": "2026-12-17",
       "company": "IBM",
       "degrees": [],
       "external_id": "128815",
       "first_seen": "2026-10-15",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "BATON ROUGE, United States"
       ],
@@ -9108,9 +9123,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=128823"
     },
     "ibm:128824": {
-      "active": true,
+      "active": false,
       "category": "Data",
-      "closed": "2026-12-09",
+      "closed": "2026-12-17",
       "company": "IBM",
       "degrees": [],
       "external_id": "128824",
@@ -9540,14 +9555,14 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=130074"
     },
     "ibm:130092": {
-      "active": false,
+      "active": true,
       "category": "Software",
       "closed": "2026-12-17",
       "company": "IBM",
       "degrees": [],
       "external_id": "130092",
       "first_seen": "2026-10-15",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "TUCSON, United States"
       ],
@@ -10514,14 +10529,14 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=132725"
     },
     "ibm:132776": {
-      "active": false,
+      "active": true,
       "category": "Data",
       "closed": "2026-12-17",
       "company": "IBM",
       "degrees": [],
       "external_id": "132776",
       "first_seen": "2026-10-15",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Yorktown Heights, United States"
       ],
@@ -10676,14 +10691,14 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=133131"
     },
     "ibm:133139": {
-      "active": false,
+      "active": true,
       "category": "Software",
       "closed": "2026-12-17",
       "company": "IBM",
       "degrees": [],
       "external_id": "133139",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "San Jose, United States"
       ],
@@ -11366,9 +11381,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=137070"
     },
     "ibm:137086": {
-      "active": true,
+      "active": false,
       "category": "Backend/Infra",
-      "closed": "2026-12-09",
+      "closed": "2026-12-17",
       "company": "IBM",
       "degrees": [],
       "external_id": "137086",
@@ -12575,9 +12590,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=147282"
     },
     "ibm:147693": {
-      "active": true,
+      "active": false,
       "category": "Software",
-      "closed": "2026-12-16",
+      "closed": "2026-12-17",
       "company": "IBM",
       "degrees": [],
       "external_id": "147693",
@@ -12685,8 +12700,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=148989"
     },
     "ibm:149103": {
-      "active": true,
+      "active": false,
       "category": "Software",
+      "closed": "2026-12-17",
       "company": "IBM",
       "degrees": [],
       "external_id": "149103",
@@ -15227,8 +15243,9 @@
       "url": "https://app.careerpuck.com/job-board/lyft/job/8767697002?gh_jid=8767697002"
     },
     "lyft:8767710002": {
-      "active": true,
+      "active": false,
       "category": "Backend/Infra",
+      "closed": "2026-12-17",
       "company": "Lyft",
       "degrees": [],
       "external_id": "8767710002",
@@ -15470,7 +15487,7 @@
       ],
       "external_id": "1019098644606906",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Menlo Park, CA"
       ],
@@ -15487,7 +15504,7 @@
       ],
       "external_id": "1023154190171838",
       "first_seen": "2026-10-23",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Bellevue, WA",
         "Menlo Park, CA",
@@ -15542,7 +15559,7 @@
       ],
       "external_id": "1050177734644029",
       "first_seen": "2026-10-15",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Paris, France"
       ],
@@ -15578,7 +15595,7 @@
       ],
       "external_id": "1062032900196411",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Menlo Park, CA"
       ],
@@ -15628,7 +15645,7 @@
       "degrees": [],
       "external_id": "1079627324896327",
       "first_seen": "2026-10-20",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Menlo Park, CA",
         "New York, NY"
@@ -15646,7 +15663,7 @@
       ],
       "external_id": "1081255008061721",
       "first_seen": "2026-10-22",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "New York, NY",
         "Seattle, WA"
@@ -15700,7 +15717,7 @@
       ],
       "external_id": "1100150399514897",
       "first_seen": "2026-11-10",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Sunnyvale, CA"
       ],
@@ -15737,7 +15754,7 @@
       ],
       "external_id": "1122232790428355",
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "London, UK",
         "Zurich, Switzerland"
@@ -15755,7 +15772,7 @@
       ],
       "external_id": "1125383989877928",
       "first_seen": "2026-11-03",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Menlo Park, CA"
       ],
@@ -15788,7 +15805,7 @@
       ],
       "external_id": "1126899676481179",
       "first_seen": "2026-10-30",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Bellevue, WA",
         "Menlo Park, CA"
@@ -15806,7 +15823,7 @@
       ],
       "external_id": "1127102149763705",
       "first_seen": "2026-10-30",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Singapore"
       ],
@@ -15823,7 +15840,7 @@
       ],
       "external_id": "1129574636745960",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Burlingame, CA",
         "Menlo Park, CA",
@@ -15858,7 +15875,7 @@
       ],
       "external_id": "1136354555738164",
       "first_seen": "2026-10-22",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Menlo Park, CA"
       ],
@@ -15891,7 +15908,7 @@
       ],
       "external_id": "1139865145249047",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Redmond, WA"
       ],
@@ -15908,7 +15925,7 @@
       ],
       "external_id": "1139996808441103",
       "first_seen": "2026-11-05",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "London, UK",
         "Zurich, Switzerland"
@@ -15926,7 +15943,7 @@
       ],
       "external_id": "1141752241867684",
       "first_seen": "2026-10-16",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Redmond, WA"
       ],
@@ -15980,7 +15997,7 @@
       ],
       "external_id": "1157475613903880",
       "first_seen": "2026-11-17",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Singapore"
       ],
@@ -15997,7 +16014,7 @@
       ],
       "external_id": "1158829233342350",
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Redmond, WA"
       ],
@@ -16014,7 +16031,7 @@
       ],
       "external_id": "1160814043168431",
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Bellevue, WA",
         "Menlo Park, CA"
@@ -16048,7 +16065,7 @@
       ],
       "external_id": "1165781989214784",
       "first_seen": "2026-11-05",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Zurich, Switzerland"
       ],
@@ -16063,7 +16080,7 @@
       "degrees": [],
       "external_id": "1209043004893414",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Redmond, WA"
       ],
@@ -16080,7 +16097,7 @@
       ],
       "external_id": "1218542847568705",
       "first_seen": "2026-11-05",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Boston, MA",
         "Redmond, WA"
@@ -16116,7 +16133,7 @@
       ],
       "external_id": "1283598853967973",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Pasadena, CA",
         "Redmond, WA"
@@ -16134,7 +16151,7 @@
       ],
       "external_id": "1296888565955935",
       "first_seen": "2026-11-23",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Cork, Ireland"
       ],
@@ -16151,7 +16168,7 @@
       ],
       "external_id": "1358944629494375",
       "first_seen": "2026-10-30",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Pittsburgh, PA",
         "Redmond, WA"
@@ -16167,7 +16184,7 @@
       "degrees": [],
       "external_id": "1359570553913180",
       "first_seen": "2026-10-20",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "New York, NY"
       ],
@@ -16182,7 +16199,7 @@
       "degrees": [],
       "external_id": "1373603594867455",
       "first_seen": "2026-09-28",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Menlo Park, CA",
         "New York, NY",
@@ -16201,7 +16218,7 @@
       ],
       "external_id": "1382697917119311",
       "first_seen": "2026-11-12",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Cambridge, UK"
       ],
@@ -16218,7 +16235,7 @@
       ],
       "external_id": "1406087328180524",
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Burlingame, CA",
         "Seattle, WA"
@@ -16288,7 +16305,7 @@
       ],
       "external_id": "1414987577372371",
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Menlo Park, CA"
       ],
@@ -16305,7 +16322,7 @@
       ],
       "external_id": "1416472113892601",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Redmond, WA"
       ],
@@ -16322,7 +16339,7 @@
       ],
       "external_id": "1416549056773684",
       "first_seen": "2026-10-23",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Menlo Park, CA"
       ],
@@ -16355,7 +16372,7 @@
       ],
       "external_id": "1418948513778654",
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "London, UK"
       ],
@@ -16372,7 +16389,7 @@
       ],
       "external_id": "1420325362923811",
       "first_seen": "2026-10-21",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Zurich, Switzerland"
       ],
@@ -16424,7 +16441,7 @@
       ],
       "external_id": "1428978125312655",
       "first_seen": "2026-10-20",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Redmond, WA"
       ],
@@ -16457,7 +16474,7 @@
       ],
       "external_id": "1436615821934863",
       "first_seen": "2026-10-20",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Burlingame, CA",
         "New York, NY",
@@ -16476,7 +16493,7 @@
       ],
       "external_id": "1446699654285629",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Menlo Park, CA"
       ],
@@ -16493,7 +16510,7 @@
       ],
       "external_id": "1447131743482590",
       "first_seen": "2026-11-12",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Redmond, WA"
       ],
@@ -16510,7 +16527,7 @@
       ],
       "external_id": "1454731929468335",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Redmond, WA"
       ],
@@ -16527,7 +16544,7 @@
       ],
       "external_id": "1455976896722903",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Redmond, WA"
       ],
@@ -16544,7 +16561,7 @@
       ],
       "external_id": "1457417369832343",
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Singapore"
       ],
@@ -16561,7 +16578,7 @@
       ],
       "external_id": "1463189352436520",
       "first_seen": "2026-10-24",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Paris, France"
       ],
@@ -16576,7 +16593,7 @@
       "degrees": [],
       "external_id": "1464655882214150",
       "first_seen": "2026-10-24",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Paris, France"
       ],
@@ -16591,7 +16608,7 @@
       "degrees": [],
       "external_id": "1471718241508516",
       "first_seen": "2026-10-26",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Burlingame, CA"
       ],
@@ -16626,7 +16643,7 @@
       ],
       "external_id": "1482835147112669",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Redmond, WA"
       ],
@@ -16643,7 +16660,7 @@
       ],
       "external_id": "1500136678656794",
       "first_seen": "2026-11-17",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Sunnyvale, CA"
       ],
@@ -16660,7 +16677,7 @@
       ],
       "external_id": "1510227117690776",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Redmond, WA"
       ],
@@ -16677,7 +16694,7 @@
       ],
       "external_id": "1510576574212840",
       "first_seen": "2026-10-21",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Menlo Park, CA",
         "New York, NY"
@@ -16695,7 +16712,7 @@
       ],
       "external_id": "1553890293163197",
       "first_seen": "2026-10-30",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Bellevue, WA"
       ],
@@ -16710,7 +16727,7 @@
       "degrees": [],
       "external_id": "1560905132724186",
       "first_seen": "2026-11-10",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Burlingame, CA"
       ],
@@ -16727,7 +16744,7 @@
       ],
       "external_id": "1567168005156007",
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Menlo Park, CA",
         "New York, NY"
@@ -16745,7 +16762,7 @@
       ],
       "external_id": "1582569213186235",
       "first_seen": "2026-10-22",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Menlo Park, CA",
         "New York, NY"
@@ -16763,7 +16780,7 @@
       ],
       "external_id": "1584033410435097",
       "first_seen": "2026-10-19",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Burlingame, CA",
         "Menlo Park, CA",
@@ -16783,7 +16800,7 @@
       ],
       "external_id": "1625515955324134",
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Bellevue, WA",
         "Menlo Park, CA",
@@ -16800,7 +16817,7 @@
       "degrees": [],
       "external_id": "1633096478817942",
       "first_seen": "2026-10-06",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Menlo Park, CA",
         "New York, NY"
@@ -16834,7 +16851,7 @@
       ],
       "external_id": "1647286810370437",
       "first_seen": "2026-10-22",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Paris, France"
       ],
@@ -16851,7 +16868,7 @@
       ],
       "external_id": "1648122343381284",
       "first_seen": "2026-10-23",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Menlo Park, CA",
         "Sunnyvale, CA"
@@ -16884,7 +16901,7 @@
       ],
       "external_id": "1656954472496223",
       "first_seen": "2026-10-21",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Burlingame, CA"
       ],
@@ -16936,7 +16953,7 @@
       ],
       "external_id": "1670489511324528",
       "first_seen": "2026-11-09",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Redmond, WA"
       ],
@@ -16953,7 +16970,7 @@
       ],
       "external_id": "1674297360998408",
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Redmond, WA"
       ],
@@ -16970,7 +16987,7 @@
       ],
       "external_id": "1674394627579563",
       "first_seen": "2026-10-09",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Redmond, WA"
       ],
@@ -16987,7 +17004,7 @@
       ],
       "external_id": "1676116714093186",
       "first_seen": "2026-11-11",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Bellevue, WA",
         "New York, NY",
@@ -17004,7 +17021,7 @@
       "degrees": [],
       "external_id": "1677981003713152",
       "first_seen": "2026-10-20",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "New York, NY"
       ],
@@ -17021,7 +17038,7 @@
       ],
       "external_id": "1691709792593561",
       "first_seen": "2026-10-28",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Menlo Park, CA",
         "New York, NY"
@@ -17055,7 +17072,7 @@
       ],
       "external_id": "1700962954937243",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Burlingame, CA"
       ],
@@ -17090,7 +17107,7 @@
       ],
       "external_id": "1713161050367751",
       "first_seen": "2026-10-30",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Singapore"
       ],
@@ -17160,7 +17177,7 @@
       ],
       "external_id": "1751935042548465",
       "first_seen": "2026-10-28",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Bellevue, WA",
         "Menlo Park, CA"
@@ -17194,7 +17211,7 @@
       ],
       "external_id": "1766347491109788",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Burlingame, CA"
       ],
@@ -17246,7 +17263,7 @@
       ],
       "external_id": "1789380188995838",
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Bellevue, WA",
         "Menlo Park, CA"
@@ -17283,7 +17300,7 @@
       ],
       "external_id": "1811645993254851",
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "London, UK"
       ],
@@ -17300,7 +17317,7 @@
       ],
       "external_id": "1816476056131136",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Redmond, WA"
       ],
@@ -17317,7 +17334,7 @@
       ],
       "external_id": "1826604892017856",
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Menlo Park, CA",
         "Sunnyvale, CA"
@@ -17371,7 +17388,7 @@
       ],
       "external_id": "1837238490757659",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Redmond, WA"
       ],
@@ -17388,7 +17405,7 @@
       ],
       "external_id": "1838454487574865",
       "first_seen": "2026-11-03",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Menlo Park, CA"
       ],
@@ -17405,7 +17422,7 @@
       ],
       "external_id": "1839680137188723",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Redmond, WA"
       ],
@@ -17422,7 +17439,7 @@
       ],
       "external_id": "1847186939636437",
       "first_seen": "2026-10-30",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "London, UK"
       ],
@@ -17451,7 +17468,7 @@
       "degrees": [],
       "external_id": "1851348099357899",
       "first_seen": "2026-10-19",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Sunnyvale, CA"
       ],
@@ -17468,7 +17485,7 @@
       ],
       "external_id": "1866761794487684",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Bellevue, WA",
         "Menlo Park, CA",
@@ -17487,7 +17504,7 @@
       ],
       "external_id": "1872420890835857",
       "first_seen": "2026-11-02",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Redmond, WA"
       ],
@@ -17504,7 +17521,7 @@
       ],
       "external_id": "1875991733421297",
       "first_seen": "2026-11-11",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Singapore"
       ],
@@ -17521,7 +17538,7 @@
       ],
       "external_id": "1881544286327829",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Redmond, WA"
       ],
@@ -17536,7 +17553,7 @@
       "degrees": [],
       "external_id": "1883872846321140",
       "first_seen": "2026-11-04",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Sunnyvale, CA"
       ],
@@ -17553,7 +17570,7 @@
       ],
       "external_id": "1886039392386822",
       "first_seen": "2026-10-22",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Paris, France"
       ],
@@ -17570,7 +17587,7 @@
       ],
       "external_id": "1886852912490515",
       "first_seen": "2026-11-02",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Zurich, Switzerland"
       ],
@@ -17587,7 +17604,7 @@
       ],
       "external_id": "1895256495232542",
       "first_seen": "2026-11-06",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Sunnyvale, CA"
       ],
@@ -17604,7 +17621,7 @@
       ],
       "external_id": "1903232531024141",
       "first_seen": "2026-11-03",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Bellevue, WA",
         "Menlo Park, CA",
@@ -17623,7 +17640,7 @@
       ],
       "external_id": "1920724172670221",
       "first_seen": "2026-11-05",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Bellevue, WA",
         "Menlo Park, CA",
@@ -17642,7 +17659,7 @@
       ],
       "external_id": "1940312740718917",
       "first_seen": "2026-10-02",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Menlo Park, CA"
       ],
@@ -17675,7 +17692,7 @@
       "degrees": [],
       "external_id": "1952991802037374",
       "first_seen": "2026-10-06",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Bellevue, WA",
         "Menlo Park, CA",
@@ -17751,7 +17768,7 @@
       ],
       "external_id": "2067000203934229",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Redmond, WA"
       ],
@@ -17786,7 +17803,7 @@
       ],
       "external_id": "2082008865811696",
       "first_seen": "2026-10-29",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "London, UK",
         "Zurich, Switzerland"
@@ -17804,7 +17821,7 @@
       ],
       "external_id": "2105411693413958",
       "first_seen": "2026-10-19",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Redmond, WA"
       ],
@@ -17857,7 +17874,7 @@
       ],
       "external_id": "2145755106044175",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Redmond, WA"
       ],
@@ -17928,7 +17945,7 @@
       ],
       "external_id": "2171476533578976",
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Menlo Park, CA"
       ],
@@ -17946,7 +17963,7 @@
       ],
       "external_id": "2180490782513668",
       "first_seen": "2026-10-06",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Bellevue, WA",
         "Menlo Park, CA",
@@ -18003,7 +18020,7 @@
       ],
       "external_id": "2211974449401350",
       "first_seen": "2026-10-09",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "New York, NY",
         "Redmond, WA"
@@ -18021,7 +18038,7 @@
       ],
       "external_id": "2220426085498247",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Redmond, WA"
       ],
@@ -18038,7 +18055,7 @@
       ],
       "external_id": "2237519230439134",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Redmond, WA"
       ],
@@ -18073,7 +18090,7 @@
       ],
       "external_id": "2281070982817094",
       "first_seen": "2026-10-21",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "London, UK"
       ],
@@ -18108,7 +18125,7 @@
       ],
       "external_id": "2288012098648243",
       "first_seen": "2026-10-21",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Cambridge, UK"
       ],
@@ -18125,7 +18142,7 @@
       ],
       "external_id": "2302997017210194",
       "first_seen": "2026-11-04",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Singapore"
       ],
@@ -18142,7 +18159,7 @@
       ],
       "external_id": "2317716962106354",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Redmond, WA"
       ],
@@ -18159,7 +18176,7 @@
       ],
       "external_id": "2322361288548512",
       "first_seen": "2026-10-22",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Bellevue, WA",
         "Boston, MA",
@@ -18197,7 +18214,7 @@
       "degrees": [],
       "external_id": "2356892281747003",
       "first_seen": "2026-10-22",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Bellevue, WA",
         "Boston, MA",
@@ -18219,7 +18236,7 @@
       ],
       "external_id": "2357948038329505",
       "first_seen": "2026-11-23",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Redmond, WA"
       ],
@@ -18234,7 +18251,7 @@
       "degrees": [],
       "external_id": "2368433610564528",
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Redmond, WA"
       ],
@@ -18251,7 +18268,7 @@
       ],
       "external_id": "2374839409720164",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Sunnyvale, CA"
       ],
@@ -18268,7 +18285,7 @@
       ],
       "external_id": "2381366716034460",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Paris, France"
       ],
@@ -18285,7 +18302,7 @@
       ],
       "external_id": "2406739783423460",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Redmond, WA"
       ],
@@ -18302,7 +18319,7 @@
       ],
       "external_id": "2432079507324778",
       "first_seen": "2026-11-10",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Menlo Park, CA",
         "Sunnyvale, CA"
@@ -18320,7 +18337,7 @@
       ],
       "external_id": "2439439363131036",
       "first_seen": "2026-11-04",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Seattle, WA"
       ],
@@ -18408,7 +18425,7 @@
       ],
       "external_id": "2572072169967580",
       "first_seen": "2026-11-04",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Burlingame, CA",
         "Cambridge, MA",
@@ -18428,7 +18445,7 @@
       ],
       "external_id": "2586686598441521",
       "first_seen": "2026-10-12",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Redmond, WA"
       ],
@@ -18445,7 +18462,7 @@
       ],
       "external_id": "2615214025585454",
       "first_seen": "2026-10-22",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Bellevue, WA",
         "New York, NY",
@@ -18464,7 +18481,7 @@
       ],
       "external_id": "2621256928341063",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Sunnyvale, CA"
       ],
@@ -18517,7 +18534,7 @@
       ],
       "external_id": "2690374264750493",
       "first_seen": "2026-11-12",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Menlo Park, CA"
       ],
@@ -18534,7 +18551,7 @@
       ],
       "external_id": "2725531314532977",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "New York, NY"
       ],
@@ -18641,7 +18658,7 @@
       ],
       "external_id": "29034450339514945",
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Singapore"
       ],
@@ -18658,7 +18675,7 @@
       ],
       "external_id": "29044546168568671",
       "first_seen": "2026-10-22",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Bellevue, WA",
         "Menlo Park, CA"
@@ -18692,7 +18709,7 @@
       ],
       "external_id": "29358420983776961",
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Menlo Park, CA",
         "Seattle, WA"
@@ -18710,7 +18727,7 @@
       ],
       "external_id": "29481973694788756",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Redmond, WA"
       ],
@@ -18745,7 +18762,7 @@
       ],
       "external_id": "2988199118196184",
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Sunnyvale, CA"
       ],
@@ -18762,7 +18779,7 @@
       ],
       "external_id": "3265378000517806",
       "first_seen": "2026-10-26",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Menlo Park, CA"
       ],
@@ -18834,7 +18851,7 @@
       ],
       "external_id": "4110138665949300",
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Burlingame, CA",
         "Redmond, WA"
@@ -18852,7 +18869,7 @@
       ],
       "external_id": "4455569504707135",
       "first_seen": "2026-10-19",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Burlingame, CA",
         "Menlo Park, CA"
@@ -18886,7 +18903,7 @@
       ],
       "external_id": "4579367992208460",
       "first_seen": "2026-11-04",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Singapore"
       ],
@@ -18921,7 +18938,7 @@
       ],
       "external_id": "4723409617931131",
       "first_seen": "2026-10-19",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Redmond, WA"
       ],
@@ -18938,7 +18955,7 @@
       ],
       "external_id": "4748097332169551",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Menlo Park, CA",
         "New York, NY"
@@ -18994,7 +19011,7 @@
       ],
       "external_id": "848358355026771",
       "first_seen": "2026-10-20",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Zurich, Switzerland"
       ],
@@ -19027,7 +19044,7 @@
       ],
       "external_id": "929757023499411",
       "first_seen": "2026-10-07",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Menlo Park, CA"
       ],
@@ -19044,7 +19061,7 @@
       ],
       "external_id": "932919123033502",
       "first_seen": "2026-10-23",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Bellevue, WA",
         "Menlo Park, CA"
@@ -19063,7 +19080,7 @@
       ],
       "external_id": "945520495299801",
       "first_seen": "2026-10-06",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Bellevue, WA",
         "Menlo Park, CA"
@@ -19081,7 +19098,7 @@
       ],
       "external_id": "957720287051540",
       "first_seen": "2026-10-30",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Burlingame, CA"
       ],
@@ -19098,7 +19115,7 @@
       ],
       "external_id": "969100159096154",
       "first_seen": "2026-10-30",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Paris, France"
       ],
@@ -19115,7 +19132,7 @@
       ],
       "external_id": "971210335715482",
       "first_seen": "2026-11-16",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Redmond, WA"
       ],
@@ -19150,7 +19167,7 @@
       ],
       "external_id": "989634800608919",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Redmond, WA"
       ],
@@ -19167,7 +19184,7 @@
       ],
       "external_id": "992384923485156",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Singapore"
       ],
@@ -19184,7 +19201,7 @@
       ],
       "external_id": "993713283787464",
       "first_seen": "2026-11-04",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Menlo Park, CA",
         "San Francisco, CA"
@@ -19200,7 +19217,7 @@
       "degrees": [],
       "external_id": "994737396214791",
       "first_seen": "2026-10-20",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "London, UK"
       ],
@@ -19217,7 +19234,7 @@
       ],
       "external_id": "994911809842621",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Redmond, WA"
       ],
@@ -19234,7 +19251,7 @@
       ],
       "external_id": "997597222780035",
       "first_seen": "2026-11-10",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "Burlingame, CA",
         "Menlo Park, CA",
@@ -26837,7 +26854,7 @@
       "degrees": [],
       "external_id": "REF089622W",
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "NL - Amsterdam, Netherlands"
       ],
@@ -26868,7 +26885,7 @@
       "degrees": [],
       "external_id": "REF089675W",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "PL - Warsaw, Poland"
       ],
@@ -27059,7 +27076,7 @@
       "degrees": [],
       "external_id": "REF089917W",
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "ES - Madrid, Spain"
       ],
@@ -27220,7 +27237,7 @@
       ],
       "external_id": "REF091614W",
       "first_seen": "2026-12-13",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "locations": [
         "US - Foster City, CA"
       ],
@@ -27229,8 +27246,9 @@
       "url": "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/US---Foster-City-CA/Staff-Research-Scientist--Intern---PhD-Quantum-Security--Communications--and-or-Networking_REF091614W-1"
     },
     "visa:REF091625W": {
-      "active": true,
+      "active": false,
       "category": "Data",
+      "closed": "2026-12-17",
       "company": "Visa",
       "degrees": [],
       "external_id": "REF091625W",
@@ -28532,5 +28550,5 @@
       "url": "https://wise.jobs/job/software-engineering-intern-in-london-jid-4355"
     }
   },
-  "updated_at": "2026-12-17T00:15:19Z"
+  "updated_at": "2026-12-17T06:02:17Z"
 }
