@@ -1,7 +1,7 @@
 {
   "failed": {
     "Adobe": "request failed after 3 attempts: POST https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs (HTTP 429)",
-    "GitHub": "request failed after 3 attempts: GET https://www.github.careers/api/jobs (HTTPSConnectionPool(host='www.github.careers', port=443): Max retries exceeded with url: /api/jobs?page=1&limit=100 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.github.careers', port=443) at 0x7f465b22e840>, 'Connection to www.github.careers timed out. (connect timeout=30)')))",
+    "GitHub": "request failed after 3 attempts: GET https://www.github.careers/api/jobs (HTTPSConnectionPool(host='www.github.careers', port=443): Max retries exceeded with url: /api/jobs?page=1&limit=100 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.github.careers', port=443) at 0x7f8f69096660>, 'Connection to www.github.careers timed out. (connect timeout=30)')))",
     "Intel": "request failed after 3 attempts: POST https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs (HTTP 429)",
     "Mastercard": "request failed after 3 attempts: POST https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCareers/jobs (HTTP 429)",
     "Microsoft": "request failed after 3 attempts: GET https://apply.careers.microsoft.com/api/pcsx/search (HTTP 429)",
