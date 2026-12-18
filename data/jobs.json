@@ -828,8 +828,9 @@
       "url": "https://www.amazon.jobs/en/jobs/10489527/software-dev-intern"
     },
     "amazon:10489593": {
-      "active": true,
+      "active": false,
       "category": "AI/ML",
+      "closed": "2026-12-18",
       "company": "Amazon",
       "degrees": [],
       "external_id": "10489593",
@@ -5797,21 +5798,21 @@
       "url": "https://careers.cisco.com/global/en/job/2025890"
     },
     "cisco:2025924": {
-      "active": false,
+      "active": true,
       "category": "Backend/Infra",
       "closed": "2026-10-26",
       "company": "Cisco",
       "degrees": [],
       "external_id": "2025924",
       "first_seen": "2026-09-22",
-      "last_seen": "2026-10-26",
+      "last_seen": "2026-12-18",
       "locations": [
         "Milpitas, California, United States of America",
         "Research Triangle Park, North Carolina, United States of America",
         "San Francisco, California, United States of America",
         "San Jose, California, United States of America"
       ],
-      "posted": "2026-10-21",
+      "posted": "2026-12-18",
       "title": "Software Engineer Full Stack / Backend I (Intern) \u2013 United States",
       "url": "https://careers.cisco.com/global/en/job/2025924"
     },
@@ -6353,8 +6354,9 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8394342?gh_jid=8394342"
     },
     "coinbase:8168315": {
-      "active": true,
+      "active": false,
       "category": "Software",
+      "closed": "2026-12-18",
       "company": "Coinbase",
       "degrees": [],
       "external_id": "8168315",
@@ -6876,8 +6878,9 @@
       "url": "https://boards.greenhouse.io/figma/jobs/6238015004?gh_jid=6238015004"
     },
     "figma:6241542004": {
-      "active": true,
+      "active": false,
       "category": "Software",
+      "closed": "2026-12-18",
       "company": "Figma",
       "degrees": [
         "PhD"
@@ -9128,7 +9131,7 @@
       "first_seen": "2026-10-15",
       "last_seen": "2026-12-18",
       "locations": [
-        "BATON ROUGE, United States"
+        "Baton Rouge, United States"
       ],
       "posted": null,
       "title": "Intern Application Developer \u2013 Oracle - 2027",
@@ -9192,7 +9195,7 @@
       "first_seen": "2026-10-15",
       "last_seen": "2026-12-18",
       "locations": [
-        "BATON ROUGE, United States"
+        "Baton Rouge, United States"
       ],
       "posted": null,
       "title": "Intern Application Developer - Oracle - 2027",
@@ -9224,7 +9227,7 @@
       "first_seen": "2026-10-15",
       "last_seen": "2026-12-18",
       "locations": [
-        "BATON ROUGE, United States"
+        "Baton Rouge, United States"
       ],
       "posted": null,
       "title": "Intern Data Engineers - AI & Analytics - 2027",
@@ -9240,7 +9243,7 @@
       "first_seen": "2026-10-15",
       "last_seen": "2026-12-18",
       "locations": [
-        "MONROE, United States"
+        "Monroe, United States"
       ],
       "posted": null,
       "title": "Intern Data Engineer - Data Services - 2027",
@@ -9256,7 +9259,7 @@
       "first_seen": "2026-10-15",
       "last_seen": "2026-12-18",
       "locations": [
-        "BATON ROUGE, United States"
+        "Baton Rouge, United States"
       ],
       "posted": null,
       "title": "Intern Data Engineer - Data Services - 2027",
@@ -9352,7 +9355,7 @@
       "first_seen": "2026-10-15",
       "last_seen": "2026-12-18",
       "locations": [
-        "MONROE, United States"
+        "Monroe, United States"
       ],
       "posted": null,
       "title": "Intern Data Engineer - AI & Analytics - 2027",
@@ -10024,7 +10027,7 @@
       "first_seen": "2026-10-15",
       "last_seen": "2026-12-18",
       "locations": [
-        "POUGHKEEPSIE, United States"
+        "Poughkeepsie, United States"
       ],
       "posted": null,
       "title": "Back End Developer Intern - Poughkeepsie, NY - 2027",
@@ -10832,9 +10835,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=133139"
     },
     "ibm:133140": {
-      "active": true,
+      "active": false,
       "category": "Software",
-      "closed": "2026-12-12",
+      "closed": "2026-12-18",
       "company": "IBM",
       "degrees": [],
       "external_id": "133140",
@@ -10848,9 +10851,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=133140"
     },
     "ibm:133145": {
-      "active": true,
+      "active": false,
       "category": "Backend/Infra",
-      "closed": "2026-12-12",
+      "closed": "2026-12-18",
       "company": "IBM",
       "degrees": [],
       "external_id": "133145",
@@ -11065,7 +11068,7 @@
       "first_seen": "2026-10-19",
       "last_seen": "2026-12-18",
       "locations": [
-        "POUGHKEEPSIE, United States"
+        "Poughkeepsie, United States"
       ],
       "posted": null,
       "title": "Quantum Hardware Test Engineering Intern 2027",
@@ -11515,7 +11518,7 @@
       "first_seen": "2026-10-15",
       "last_seen": "2026-12-18",
       "locations": [
-        "POUGHKEEPSIE, United States"
+        "Poughkeepsie, United States"
       ],
       "posted": null,
       "title": "Back End Developer Intern - NY POK JO - 2027",
@@ -11531,7 +11534,7 @@
       "first_seen": "2026-10-15",
       "last_seen": "2026-12-18",
       "locations": [
-        "POUGHKEEPSIE, United States"
+        "Poughkeepsie, United States"
       ],
       "posted": null,
       "title": "Back End Developer Intern - NY POK CC - 2027",
@@ -11581,7 +11584,7 @@
       "first_seen": "2026-10-15",
       "last_seen": "2026-12-18",
       "locations": [
-        "POUGHKEEPSIE, United States"
+        "Poughkeepsie, United States"
       ],
       "posted": null,
       "title": "Back End Developer Intern - NY POK JS - 2027",
@@ -12666,6 +12669,21 @@
       "title": "Application Developer Intern",
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=146923"
     },
+    "ibm:146960": {
+      "active": true,
+      "category": "AI/ML",
+      "company": "IBM",
+      "degrees": [],
+      "external_id": "146960",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "locations": [
+        "Bedford, Canada"
+      ],
+      "posted": null,
+      "title": "Intern Applied AI Specialist \u2013 Cloud Full Stack Development \u2013 2027",
+      "url": "https://careers.ibm.com/careers/JobDetail?jobId=146960"
+    },
     "ibm:147273": {
       "active": false,
       "category": "Mobile",
@@ -12745,6 +12763,21 @@
       "posted": null,
       "title": "Confluent Software Engineering Intern 2027 - Toronto",
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=147695"
+    },
+    "ibm:148056": {
+      "active": true,
+      "category": "AI/ML",
+      "company": "IBM",
+      "degrees": [],
+      "external_id": "148056",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "locations": [
+        "Bedford, Canada"
+      ],
+      "posted": null,
+      "title": "Intern Applied AI Specialist \u2013 Front-End Development \u2013 2027",
+      "url": "https://careers.ibm.com/careers/JobDetail?jobId=148056"
     },
     "ibm:148378": {
       "active": true,
@@ -12837,9 +12870,25 @@
       "title": "Student Application Developer-SAP ABAP",
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=148708"
     },
-    "ibm:148799": {
+    "ibm:148769": {
       "active": true,
+      "category": "Software",
+      "company": "IBM",
+      "degrees": [],
+      "external_id": "148769",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "locations": [
+        "Multiple Cities"
+      ],
+      "posted": null,
+      "title": "Application Modernization Developer Intern / Stagiaire D\u00e9veloppeur en Modernisation d\u2019Applications",
+      "url": "https://careers.ibm.com/careers/JobDetail?jobId=148769"
+    },
+    "ibm:148799": {
+      "active": false,
       "category": "AI/ML",
+      "closed": "2026-12-18",
       "company": "IBM",
       "degrees": [],
       "external_id": "148799",
@@ -12962,6 +13011,21 @@
       "title": "Application Developer-Azure Cloud FullStack",
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=149174"
     },
+    "ibm:149332": {
+      "active": true,
+      "category": "Backend/Infra",
+      "company": "IBM",
+      "degrees": [],
+      "external_id": "149332",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "locations": [
+        "Bedford, Canada"
+      ],
+      "posted": null,
+      "title": "Intern Oracle HCM Cloud Specialist \u2013 2027",
+      "url": "https://careers.ibm.com/careers/JobDetail?jobId=149332"
+    },
     "ibm:149346": {
       "active": true,
       "category": "Security",
@@ -12976,6 +13040,21 @@
       "posted": null,
       "title": "X-Force Red Penetration Testing Intern (May 2027 - 4 months)",
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=149346"
+    },
+    "ibm:149354": {
+      "active": true,
+      "category": "Software",
+      "company": "IBM",
+      "degrees": [],
+      "external_id": "149354",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "locations": [
+        "Bedford, Canada"
+      ],
+      "posted": null,
+      "title": "Intern Application Developer \u2013 Contact Centre Solutions \u2013 2027",
+      "url": "https://careers.ibm.com/careers/JobDetail?jobId=149354"
     },
     "ibm:149456": {
       "active": false,
@@ -25548,8 +25627,9 @@
       "url": "https://careers.oracle.com/jobs/#en/sites/jobsearch/job/352642"
     },
     "oracle:352861": {
-      "active": true,
+      "active": false,
       "category": "Software",
+      "closed": "2026-12-18",
       "company": "Oracle",
       "degrees": [],
       "external_id": "352861",
@@ -28852,8 +28932,9 @@
       "url": "https://careers.withwaymo.com/jobs?gh_jid=8464008"
     },
     "waymo:8465430": {
-      "active": true,
+      "active": false,
       "category": "Backend/Infra",
+      "closed": "2026-12-18",
       "company": "Waymo",
       "degrees": [
         "BS"
@@ -28917,5 +28998,5 @@
       "url": "https://wise.jobs/job/software-engineering-intern-in-london-jid-4355"
     }
   },
-  "updated_at": "2026-12-18T19:09:09Z"
+  "updated_at": "2026-12-18T23:55:42Z"
 }
