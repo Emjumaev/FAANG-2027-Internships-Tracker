@@ -3394,7 +3394,7 @@
     },
     "amazon:10631867": {
       "active": true,
-      "category": "Software",
+      "category": "Backend/Infra",
       "company": "Amazon",
       "degrees": [],
       "external_id": "10631867",
@@ -3404,8 +3404,23 @@
         "Berlin, Berlin, DEU"
       ],
       "posted": "2026-12-17",
-      "title": "Software Dev Engineer Intern",
-      "url": "https://www.amazon.jobs/en/jobs/10631867/software-dev-engineer-intern"
+      "title": "Software Dev Engineer Internship, Database,  DBS Redshift",
+      "url": "https://www.amazon.jobs/en/jobs/10631867/software-dev-engineer-internship-database-dbs-redshift"
+    },
+    "amazon:10631868": {
+      "active": true,
+      "category": "Backend/Infra",
+      "company": "Amazon",
+      "degrees": [],
+      "external_id": "10631868",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "locations": [
+        "Dresden, Saxony, DEU"
+      ],
+      "posted": "2026-12-17",
+      "title": "Software Dev Engineer Internship, Amazon Linux",
+      "url": "https://www.amazon.jobs/en/jobs/10631868/software-dev-engineer-internship-amazon-linux"
     },
     "amazon:10632879": {
       "active": true,
@@ -5397,6 +5412,21 @@
       "posted": "2026-12-17",
       "title": "AI Developer Intern - LLM",
       "url": "https://jobs.apple.com/en-us/details/200698698/ai-developer-intern-llm"
+    },
+    "apple:200701681": {
+      "active": true,
+      "category": "Data",
+      "company": "Apple",
+      "degrees": [],
+      "external_id": "200701681",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "locations": [
+        "Cambridge"
+      ],
+      "posted": "2026-12-18",
+      "title": "Internship - Data Science and Evaluation Methods, Siri Agentic Evaluation",
+      "url": "https://jobs.apple.com/en-us/details/200701681/internship-data-science-and-evaluation-methods-siri-agentic-evaluation"
     },
     "bloomberg:46559": {
       "active": true,
@@ -9153,7 +9183,7 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=128807"
     },
     "ibm:128815": {
-      "active": false,
+      "active": true,
       "category": "Software",
       "closed": "2026-12-18",
       "company": "IBM",
@@ -9633,9 +9663,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=130059"
     },
     "ibm:130074": {
-      "active": true,
+      "active": false,
       "category": "QA",
-      "closed": "2026-12-05",
+      "closed": "2026-12-18",
       "company": "IBM",
       "degrees": [],
       "external_id": "130074",
@@ -9969,14 +9999,14 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=130787"
     },
     "ibm:130788": {
-      "active": false,
+      "active": true,
       "category": "Backend/Infra",
       "closed": "2026-12-17",
       "company": "IBM",
       "degrees": [],
       "external_id": "130788",
       "first_seen": "2026-10-15",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "locations": [
         "Multiple Cities"
       ],
@@ -10416,8 +10446,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=132016"
     },
     "ibm:132407": {
-      "active": true,
+      "active": false,
       "category": "Software",
+      "closed": "2026-12-18",
       "company": "IBM",
       "degrees": [],
       "external_id": "132407",
@@ -10463,9 +10494,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=132423"
     },
     "ibm:132430": {
-      "active": true,
+      "active": false,
       "category": "AI/ML",
-      "closed": "2026-11-20",
+      "closed": "2026-12-18",
       "company": "IBM",
       "degrees": [],
       "external_id": "132430",
@@ -10559,9 +10590,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=132569"
     },
     "ibm:132699": {
-      "active": true,
+      "active": false,
       "category": "Backend/Infra",
-      "closed": "2026-11-27",
+      "closed": "2026-12-18",
       "company": "IBM",
       "degrees": [],
       "external_id": "132699",
@@ -10623,7 +10654,7 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=132725"
     },
     "ibm:132776": {
-      "active": false,
+      "active": true,
       "category": "Data",
       "closed": "2026-12-18",
       "company": "IBM",
@@ -10881,14 +10912,14 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=133462"
     },
     "ibm:133470": {
-      "active": false,
+      "active": true,
       "category": "Backend/Infra",
       "closed": "2026-12-17",
       "company": "IBM",
       "degrees": [],
       "external_id": "133470",
       "first_seen": "2026-10-19",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "locations": [
         "Yorktown Heights, United States"
       ],
@@ -12570,9 +12601,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=146420"
     },
     "ibm:146748": {
-      "active": true,
+      "active": false,
       "category": "Data",
-      "closed": "2026-12-07",
+      "closed": "2026-12-18",
       "company": "IBM",
       "degrees": [],
       "external_id": "146748",
@@ -12731,6 +12762,66 @@
       "title": "IBM Internship Security Consultant with French/German",
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=148378"
     },
+    "ibm:148465": {
+      "active": true,
+      "category": "Data",
+      "company": "IBM",
+      "degrees": [],
+      "external_id": "148465",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "locations": [
+        "Toronto, Canada"
+      ],
+      "posted": null,
+      "title": "Data Services Developer Intern (May 2027 - 8 Months)",
+      "url": "https://careers.ibm.com/careers/JobDetail?jobId=148465"
+    },
+    "ibm:148558": {
+      "active": true,
+      "category": "Software",
+      "company": "IBM",
+      "degrees": [],
+      "external_id": "148558",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "locations": [
+        "Ottawa, Canada"
+      ],
+      "posted": null,
+      "title": "Federal Developer Intern, Software Engineering (May 2027 - 4 Months)",
+      "url": "https://careers.ibm.com/careers/JobDetail?jobId=148558"
+    },
+    "ibm:148574": {
+      "active": true,
+      "category": "Data",
+      "company": "IBM",
+      "degrees": [],
+      "external_id": "148574",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "locations": [
+        "Toronto, Canada"
+      ],
+      "posted": null,
+      "title": "Data Services Consultant Intern (May 2027 - 8 Months)",
+      "url": "https://careers.ibm.com/careers/JobDetail?jobId=148574"
+    },
+    "ibm:148595": {
+      "active": true,
+      "category": "AI/ML",
+      "company": "IBM",
+      "degrees": [],
+      "external_id": "148595",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "locations": [
+        "Toronto, Canada"
+      ],
+      "posted": null,
+      "title": "Microsoft Agentic AI Engineer Intern (May 2027 - 4 Months)",
+      "url": "https://careers.ibm.com/careers/JobDetail?jobId=148595"
+    },
     "ibm:148708": {
       "active": true,
       "category": "Software",
@@ -12745,6 +12836,21 @@
       "posted": null,
       "title": "Student Application Developer-SAP ABAP",
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=148708"
+    },
+    "ibm:148799": {
+      "active": true,
+      "category": "AI/ML",
+      "company": "IBM",
+      "degrees": [],
+      "external_id": "148799",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "locations": [
+        "Multiple Cities"
+      ],
+      "posted": null,
+      "title": "AI & Automation Consultant Intern / Stagiaire conseiller en IA et automatisation",
+      "url": "https://careers.ibm.com/careers/JobDetail?jobId=148799"
     },
     "ibm:148859": {
       "active": false,
@@ -12792,6 +12898,21 @@
       "posted": null,
       "title": "Student Application Developer-SAP ABAP",
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=148989"
+    },
+    "ibm:149047": {
+      "active": true,
+      "category": "Software",
+      "company": "IBM",
+      "degrees": [],
+      "external_id": "149047",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "locations": [
+        "Toronto, Canada"
+      ],
+      "posted": null,
+      "title": "Customer Experience Developer Intern (May 2027 - 4 Months)",
+      "url": "https://careers.ibm.com/careers/JobDetail?jobId=149047"
     },
     "ibm:149103": {
       "active": false,
@@ -12841,9 +12962,25 @@
       "title": "Application Developer-Azure Cloud FullStack",
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=149174"
     },
-    "ibm:149456": {
+    "ibm:149346": {
       "active": true,
+      "category": "Security",
+      "company": "IBM",
+      "degrees": [],
+      "external_id": "149346",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "locations": [
+        "Toronto, Canada"
+      ],
+      "posted": null,
+      "title": "X-Force Red Penetration Testing Intern (May 2027 - 4 months)",
+      "url": "https://careers.ibm.com/careers/JobDetail?jobId=149346"
+    },
+    "ibm:149456": {
+      "active": false,
       "category": "Data",
+      "closed": "2026-12-18",
       "company": "IBM",
       "degrees": [],
       "external_id": "149456",
@@ -12871,6 +13008,36 @@
       "title": "Internship - AI Performance on IBM Z (f/m/x)",
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=149477"
     },
+    "ibm:149509": {
+      "active": true,
+      "category": "AI/ML",
+      "company": "IBM",
+      "degrees": [],
+      "external_id": "149509",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "locations": [
+        "Toronto, Canada"
+      ],
+      "posted": null,
+      "title": "AI & Automation Data Scientist Intern (May 2027 - 4 months)",
+      "url": "https://careers.ibm.com/careers/JobDetail?jobId=149509"
+    },
+    "ibm:149511": {
+      "active": true,
+      "category": "Security",
+      "company": "IBM",
+      "degrees": [],
+      "external_id": "149511",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "locations": [
+        "Toronto, Canada"
+      ],
+      "posted": null,
+      "title": "Cyber Security Consultant Intern (May 2027 - 12 Months)",
+      "url": "https://careers.ibm.com/careers/JobDetail?jobId=149511"
+    },
     "ibm:149515": {
       "active": true,
       "category": "QA",
@@ -12888,8 +13055,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=149515"
     },
     "ibm:149715": {
-      "active": true,
+      "active": false,
       "category": "Software",
+      "closed": "2026-12-18",
       "company": "IBM",
       "degrees": [],
       "external_id": "149715",
@@ -12901,6 +13069,21 @@
       "posted": null,
       "title": "Software Developer Intern 2027 - CAMBRIDGE",
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=149715"
+    },
+    "ibm:150358": {
+      "active": true,
+      "category": "Data",
+      "company": "IBM",
+      "degrees": [],
+      "external_id": "150358",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "locations": [
+        "Rueschlikon, Switzerland"
+      ],
+      "posted": null,
+      "title": "Low-Latency Query Processing on Fresh Data for Agentic Workloads",
+      "url": "https://careers.ibm.com/careers/JobDetail?jobId=150358"
     },
     "intel:JR0282639": {
       "active": false,
@@ -16060,8 +16243,9 @@
       "url": "https://www.metacareers.com/jobs/1139996808441103"
     },
     "meta:1141752241867684": {
-      "active": true,
+      "active": false,
       "category": "AI/ML",
+      "closed": "2026-12-18",
       "company": "Meta",
       "degrees": [
         "PhD"
@@ -16712,8 +16896,9 @@
       "url": "https://www.metacareers.com/jobs/1463189352436520"
     },
     "meta:1464655882214150": {
-      "active": true,
+      "active": false,
       "category": "AI/ML",
+      "closed": "2026-12-18",
       "company": "Meta",
       "degrees": [],
       "external_id": "1464655882214150",
@@ -16912,6 +17097,21 @@
       "posted": null,
       "title": "Research Scientist Intern, Central Applied Science (PhD)",
       "url": "https://www.metacareers.com/jobs/1582569213186235"
+    },
+    "meta:1584010830440215": {
+      "active": true,
+      "category": "AI/ML",
+      "company": "Meta",
+      "degrees": [],
+      "external_id": "1584010830440215",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "locations": [
+        "Zurich, Switzerland"
+      ],
+      "posted": null,
+      "title": "Research Scientist Intern, Cross-Form-Factor Wearable Health & Physiological AI",
+      "url": "https://www.metacareers.com/jobs/1584010830440215"
     },
     "meta:1584033410435097": {
       "active": true,
@@ -18008,8 +18208,9 @@
       "url": "https://www.metacareers.com/jobs/2137583054300946"
     },
     "meta:2145755106044175": {
-      "active": true,
+      "active": false,
       "category": "AI/ML",
+      "closed": "2026-12-18",
       "company": "Meta",
       "degrees": [
         "PhD"
@@ -18597,8 +18798,9 @@
       "url": "https://www.metacareers.com/jobs/2586686598441521"
     },
     "meta:2615214025585454": {
-      "active": true,
+      "active": false,
       "category": "AI/ML",
+      "closed": "2026-12-18",
       "company": "Meta",
       "degrees": [
         "PhD"
@@ -18684,6 +18886,23 @@
       "posted": null,
       "title": "Research Scientist Intern, TPU(PhD)",
       "url": "https://www.metacareers.com/jobs/2690374264750493"
+    },
+    "meta:2700681457060166": {
+      "active": true,
+      "category": "AI/ML",
+      "company": "Meta",
+      "degrees": [
+        "PhD"
+      ],
+      "external_id": "2700681457060166",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "locations": [
+        "London, UK"
+      ],
+      "posted": null,
+      "title": "Research Scientist Intern, AI & Compute Foundation - MTIA SW (PhD)",
+      "url": "https://www.metacareers.com/jobs/2700681457060166"
     },
     "meta:2725531314532977": {
       "active": true,
@@ -28698,5 +28917,5 @@
       "url": "https://wise.jobs/job/software-engineering-intern-in-london-jid-4355"
     }
   },
-  "updated_at": "2026-12-18T13:03:18Z"
+  "updated_at": "2026-12-18T19:09:09Z"
 }
