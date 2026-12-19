@@ -9346,14 +9346,14 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=129258"
     },
     "ibm:129628": {
-      "active": false,
+      "active": true,
       "category": "AI/ML",
       "closed": "2026-12-19",
       "company": "IBM",
       "degrees": [],
       "external_id": "129628",
       "first_seen": "2026-10-15",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "locations": [
         "Monroe, United States"
       ],
@@ -10002,9 +10002,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=130787"
     },
     "ibm:130788": {
-      "active": true,
+      "active": false,
       "category": "Backend/Infra",
-      "closed": "2026-12-17",
+      "closed": "2026-12-19",
       "company": "IBM",
       "degrees": [],
       "external_id": "130788",
@@ -10465,14 +10465,14 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=132407"
     },
     "ibm:132416": {
-      "active": false,
+      "active": true,
       "category": "AI/ML",
       "closed": "2026-12-19",
       "company": "IBM",
       "degrees": [],
       "external_id": "132416",
       "first_seen": "2026-10-15",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "locations": [
         "Yorktown Heights, United States"
       ],
@@ -10835,14 +10835,14 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=133139"
     },
     "ibm:133140": {
-      "active": false,
+      "active": true,
       "category": "Software",
       "closed": "2026-12-18",
       "company": "IBM",
       "degrees": [],
       "external_id": "133140",
       "first_seen": "2026-10-15",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "locations": [
         "Yorktown Heights, United States"
       ],
@@ -10851,14 +10851,14 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=133140"
     },
     "ibm:133145": {
-      "active": false,
+      "active": true,
       "category": "Backend/Infra",
       "closed": "2026-12-18",
       "company": "IBM",
       "degrees": [],
       "external_id": "133145",
       "first_seen": "2026-10-15",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "locations": [
         "Multiple Cities"
       ],
@@ -10915,9 +10915,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=133462"
     },
     "ibm:133470": {
-      "active": true,
+      "active": false,
       "category": "Backend/Infra",
-      "closed": "2026-12-17",
+      "closed": "2026-12-19",
       "company": "IBM",
       "degrees": [],
       "external_id": "133470",
@@ -11867,9 +11867,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=138998"
     },
     "ibm:139034": {
-      "active": true,
+      "active": false,
       "category": "Backend/Infra",
-      "closed": "2026-12-17",
+      "closed": "2026-12-19",
       "company": "IBM",
       "degrees": [],
       "external_id": "139034",
@@ -11995,9 +11995,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=139968"
     },
     "ibm:140053": {
-      "active": true,
+      "active": false,
       "category": "AI/ML",
-      "closed": "2026-11-25",
+      "closed": "2026-12-19",
       "company": "IBM",
       "degrees": [],
       "external_id": "140053",
@@ -12795,14 +12795,14 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=148056"
     },
     "ibm:148378": {
-      "active": false,
+      "active": true,
       "category": "Security",
       "closed": "2026-12-19",
       "company": "IBM",
       "degrees": [],
       "external_id": "148378",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "locations": [
         "Bucharest, Romania"
       ],
@@ -12841,14 +12841,14 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=148558"
     },
     "ibm:148574": {
-      "active": false,
+      "active": true,
       "category": "Data",
       "closed": "2026-12-19",
       "company": "IBM",
       "degrees": [],
       "external_id": "148574",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "locations": [
         "Toronto, Canada"
       ],
@@ -12902,14 +12902,14 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=148769"
     },
     "ibm:148799": {
-      "active": false,
+      "active": true,
       "category": "AI/ML",
       "closed": "2026-12-18",
       "company": "IBM",
       "degrees": [],
       "external_id": "148799",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "locations": [
         "Multiple Cities"
       ],
@@ -12965,14 +12965,14 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=148989"
     },
     "ibm:149047": {
-      "active": false,
+      "active": true,
       "category": "Software",
       "closed": "2026-12-19",
       "company": "IBM",
       "degrees": [],
       "external_id": "149047",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "locations": [
         "Toronto, Canada"
       ],
@@ -13135,9 +13135,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=149511"
     },
     "ibm:149515": {
-      "active": true,
+      "active": false,
       "category": "QA",
-      "closed": "2026-12-17",
+      "closed": "2026-12-19",
       "company": "IBM",
       "degrees": [],
       "external_id": "149515",
@@ -26240,7 +26240,7 @@
       "locations": [
         "Singapore - Singapore"
       ],
-      "posted": "2026-12-16",
+      "posted": "2026-12-15",
       "title": "Summer 2027 Intern - AI Research",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Singapore---Singapore/XMLNAME-2025-PhD-Intern---AI-Research--Singapore_JR267880-2"
     },
@@ -26365,7 +26365,7 @@
       "locations": [
         "2 Locations"
       ],
-      "posted": "2026-12-11",
+      "posted": "2026-12-10",
       "title": "Summer 2027 Intern - DevOps Engineer - Security & Government",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---DevOps-Engineer---Security---Government_JR364927-2"
     },
@@ -26442,7 +26442,7 @@
       "locations": [
         "New York - New York"
       ],
-      "posted": "2026-12-15",
+      "posted": "2026-12-14",
       "title": "Summer 2027 Intern - AI Builder",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/New-York---New-York/Summer-2027-Intern---AI-Builder_JR372300-1"
     },
@@ -29015,5 +29015,5 @@
       "url": "https://wise.jobs/job/software-engineering-intern-in-london-jid-4355"
     }
   },
-  "updated_at": "2026-12-19T05:23:18Z"
+  "updated_at": "2026-12-19T12:22:39Z"
 }
