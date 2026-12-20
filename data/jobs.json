@@ -5798,9 +5798,9 @@
       "url": "https://careers.cisco.com/global/en/job/2025890"
     },
     "cisco:2025924": {
-      "active": true,
+      "active": false,
       "category": "Backend/Infra",
-      "closed": "2026-10-26",
+      "closed": "2026-12-20",
       "company": "Cisco",
       "degrees": [],
       "external_id": "2025924",
@@ -9186,9 +9186,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=128807"
     },
     "ibm:128815": {
-      "active": true,
+      "active": false,
       "category": "Software",
-      "closed": "2026-12-18",
+      "closed": "2026-12-20",
       "company": "IBM",
       "degrees": [],
       "external_id": "128815",
@@ -9234,7 +9234,7 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=128818"
     },
     "ibm:128823": {
-      "active": false,
+      "active": true,
       "category": "Data",
       "closed": "2026-12-20",
       "company": "IBM",
@@ -9250,7 +9250,7 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=128823"
     },
     "ibm:128824": {
-      "active": false,
+      "active": true,
       "category": "Data",
       "closed": "2026-12-20",
       "company": "IBM",
@@ -10657,9 +10657,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=132725"
     },
     "ibm:132776": {
-      "active": true,
+      "active": false,
       "category": "Data",
-      "closed": "2026-12-18",
+      "closed": "2026-12-20",
       "company": "IBM",
       "degrees": [],
       "external_id": "132776",
@@ -10835,9 +10835,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=133139"
     },
     "ibm:133140": {
-      "active": true,
+      "active": false,
       "category": "Software",
-      "closed": "2026-12-18",
+      "closed": "2026-12-20",
       "company": "IBM",
       "degrees": [],
       "external_id": "133140",
@@ -10851,9 +10851,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=133140"
     },
     "ibm:133145": {
-      "active": true,
+      "active": false,
       "category": "Backend/Infra",
-      "closed": "2026-12-18",
+      "closed": "2026-12-20",
       "company": "IBM",
       "degrees": [],
       "external_id": "133145",
@@ -11509,7 +11509,7 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=137070"
     },
     "ibm:137086": {
-      "active": false,
+      "active": true,
       "category": "Backend/Infra",
       "closed": "2026-12-20",
       "company": "IBM",
@@ -12797,9 +12797,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=148056"
     },
     "ibm:148378": {
-      "active": true,
+      "active": false,
       "category": "Security",
-      "closed": "2026-12-19",
+      "closed": "2026-12-20",
       "company": "IBM",
       "degrees": [],
       "external_id": "148378",
@@ -12813,7 +12813,7 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=148378"
     },
     "ibm:148465": {
-      "active": false,
+      "active": true,
       "category": "Data",
       "closed": "2026-12-20",
       "company": "IBM",
@@ -12829,7 +12829,7 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=148465"
     },
     "ibm:148558": {
-      "active": false,
+      "active": true,
       "category": "Software",
       "closed": "2026-12-20",
       "company": "IBM",
@@ -12907,9 +12907,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=148769"
     },
     "ibm:148799": {
-      "active": true,
+      "active": false,
       "category": "AI/ML",
-      "closed": "2026-12-18",
+      "closed": "2026-12-20",
       "company": "IBM",
       "degrees": [],
       "external_id": "148799",
@@ -12970,9 +12970,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=148989"
     },
     "ibm:149047": {
-      "active": true,
+      "active": false,
       "category": "Software",
-      "closed": "2026-12-19",
+      "closed": "2026-12-20",
       "company": "IBM",
       "degrees": [],
       "external_id": "149047",
@@ -29023,5 +29023,5 @@
       "url": "https://wise.jobs/job/software-engineering-intern-in-london-jid-4355"
     }
   },
-  "updated_at": "2026-12-20T08:21:12Z"
+  "updated_at": "2026-12-20T14:44:25Z"
 }
