@@ -9186,7 +9186,7 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=128807"
     },
     "ibm:128815": {
-      "active": false,
+      "active": true,
       "category": "Software",
       "closed": "2026-12-20",
       "company": "IBM",
@@ -9234,7 +9234,7 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=128818"
     },
     "ibm:128823": {
-      "active": true,
+      "active": false,
       "category": "Data",
       "closed": "2026-12-20",
       "company": "IBM",
@@ -10481,9 +10481,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=132416"
     },
     "ibm:132423": {
-      "active": true,
+      "active": false,
       "category": "AI/ML",
-      "closed": "2026-12-15",
+      "closed": "2026-12-20",
       "company": "IBM",
       "degrees": [],
       "external_id": "132423",
@@ -10657,7 +10657,7 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=132725"
     },
     "ibm:132776": {
-      "active": false,
+      "active": true,
       "category": "Data",
       "closed": "2026-12-20",
       "company": "IBM",
@@ -11059,9 +11059,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=134121"
     },
     "ibm:134130": {
-      "active": true,
+      "active": false,
       "category": "QA",
-      "closed": "2026-12-15",
+      "closed": "2026-12-20",
       "company": "IBM",
       "degrees": [],
       "external_id": "134130",
@@ -11995,7 +11995,7 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=139968"
     },
     "ibm:140053": {
-      "active": false,
+      "active": true,
       "category": "AI/ML",
       "closed": "2026-12-20",
       "company": "IBM",
@@ -29023,5 +29023,5 @@
       "url": "https://wise.jobs/job/software-engineering-intern-in-london-jid-4355"
     }
   },
-  "updated_at": "2026-12-20T20:13:19Z"
+  "updated_at": "2026-12-20T23:42:44Z"
 }
