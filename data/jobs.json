@@ -39,7 +39,7 @@
       "degrees": [],
       "external_id": "R171519",
       "first_seen": "2026-08-31",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "locations": [
         "7 Locations"
       ],
@@ -54,7 +54,7 @@
       "degrees": [],
       "external_id": "R171666",
       "first_seen": "2026-09-03",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "locations": [
         "7 Locations"
       ],
@@ -69,11 +69,11 @@
       "degrees": [],
       "external_id": "R172064",
       "first_seen": "2026-10-05",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "locations": [
         "6 Locations"
       ],
-      "posted": "2026-11-24",
+      "posted": "2026-11-23",
       "title": "2027 Intern - Applied and Research Scientist/Engineer",
       "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Applied-and-Research-Scientist-Engineer_R172064"
     },
@@ -116,7 +116,7 @@
       "degrees": [],
       "external_id": "R172998",
       "first_seen": "2026-10-19",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "locations": [
         "San Jose"
       ],
@@ -131,7 +131,7 @@
       "degrees": [],
       "external_id": "R173000",
       "first_seen": "2026-10-19",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "locations": [
         "Lehi"
       ],
@@ -146,7 +146,7 @@
       "degrees": [],
       "external_id": "R173001",
       "first_seen": "2026-10-20",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "locations": [
         "San Jose"
       ],
@@ -161,7 +161,7 @@
       "degrees": [],
       "external_id": "R173015",
       "first_seen": "2026-10-19",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "locations": [
         "Basel"
       ],
@@ -208,7 +208,7 @@
       "degrees": [],
       "external_id": "R173345",
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "locations": [
         "London"
       ],
@@ -266,6 +266,23 @@
       "posted": "2026-11-11",
       "title": "Advanced Analytics Intern",
       "url": "https://careers.airbnb.com/positions/8380007?gh_jid=8380007"
+    },
+    "airbnb:8506861": {
+      "active": true,
+      "category": "Data",
+      "company": "Airbnb",
+      "degrees": [
+        "PhD"
+      ],
+      "external_id": "8506861",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "locations": [
+        "San Francisco, CA"
+      ],
+      "posted": "2026-12-21",
+      "title": "Data Science Intern, Guest & Host (PhD)",
+      "url": "https://careers.airbnb.com/positions/8506861?gh_jid=8506861"
     },
     "amazon:10375983": {
       "active": false,
@@ -5985,6 +6002,21 @@
       "title": "Quality Engineer I (Intern) - Mexico",
       "url": "https://careers.cisco.com/global/en/job/2029145"
     },
+    "cisco:2029867": {
+      "active": true,
+      "category": "Backend/Infra",
+      "company": "Cisco",
+      "degrees": [],
+      "external_id": "2029867",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "locations": [
+        "Research Triangle Park, North Carolina, United States of America"
+      ],
+      "posted": "2026-12-21",
+      "title": "Site Reliability Engineer I (Intern) - United States",
+      "url": "https://careers.cisco.com/global/en/job/2029867"
+    },
     "cisco:2030131": {
       "active": false,
       "category": "Data",
@@ -6448,8 +6480,9 @@
       "url": "https://www.coinbase.com/careers/positions/8175462?gh_jid=8175462"
     },
     "coinbase:8175471": {
-      "active": true,
+      "active": false,
       "category": "Data",
+      "closed": "2026-12-21",
       "company": "Coinbase",
       "degrees": [],
       "external_id": "8175471",
@@ -11396,14 +11429,14 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=135597"
     },
     "ibm:136549": {
-      "active": false,
+      "active": true,
       "category": "Software",
       "closed": "2026-12-17",
       "company": "IBM",
       "degrees": [],
       "external_id": "136549",
       "first_seen": "2026-10-15",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-21",
       "locations": [
         "Bogota, Colombia"
       ],
@@ -12090,14 +12123,14 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=140069"
     },
     "ibm:140091": {
-      "active": false,
+      "active": true,
       "category": "Software",
       "closed": "2026-12-09",
       "company": "IBM",
       "degrees": [],
       "external_id": "140091",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-21",
       "locations": [
         "Ehningen, Germany"
       ],
@@ -12249,14 +12282,14 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=140614"
     },
     "ibm:141091": {
-      "active": false,
+      "active": true,
       "category": "AI/ML",
       "closed": "2026-12-17",
       "company": "IBM",
       "degrees": [],
       "external_id": "141091",
       "first_seen": "2026-11-06",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-21",
       "locations": [
         "Multiple Cities"
       ],
@@ -13032,6 +13065,21 @@
       "title": "Student Application Developer-SAP ABAP",
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=149103"
     },
+    "ibm:149115": {
+      "active": true,
+      "category": "Software",
+      "company": "IBM",
+      "degrees": [],
+      "external_id": "149115",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "locations": [
+        "Multiple Cities"
+      ],
+      "posted": null,
+      "title": "IBM Internship: Full-Stack Developer - Composable Commerce",
+      "url": "https://careers.ibm.com/careers/JobDetail?jobId=149115"
+    },
     "ibm:149123": {
       "active": false,
       "category": "AI/ML",
@@ -13142,6 +13190,21 @@
       "title": "Internship - AI Performance on IBM Z (f/m/x)",
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=149477"
     },
+    "ibm:149488": {
+      "active": true,
+      "category": "AI/ML",
+      "company": "IBM",
+      "degrees": [],
+      "external_id": "149488",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "locations": [
+        "Multiple Cities"
+      ],
+      "posted": null,
+      "title": "AI Native Hardware & Software Codesign internship 2027",
+      "url": "https://careers.ibm.com/careers/JobDetail?jobId=149488"
+    },
     "ibm:149509": {
       "active": true,
       "category": "AI/ML",
@@ -13233,6 +13296,21 @@
       "posted": null,
       "title": "Software Developer Intern 2027 - CAMBRIDGE",
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=149715"
+    },
+    "ibm:150085": {
+      "active": true,
+      "category": "Backend/Infra",
+      "company": "IBM",
+      "degrees": [],
+      "external_id": "150085",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "locations": [
+        "Heredia, Costa Rica"
+      ],
+      "posted": null,
+      "title": "Site Reliability Engineer Professional - Internship",
+      "url": "https://careers.ibm.com/careers/JobDetail?jobId=150085"
     },
     "ibm:150358": {
       "active": true,
@@ -16163,6 +16241,21 @@
       "title": "Research Scientist Intern, Robotics Foundation Models (PhD)",
       "url": "https://www.metacareers.com/jobs/1085375117813817"
     },
+    "meta:1086502401129423": {
+      "active": true,
+      "category": "AI/ML",
+      "company": "Meta",
+      "degrees": [],
+      "external_id": "1086502401129423",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "locations": [
+        "Redmond, WA"
+      ],
+      "posted": null,
+      "title": "Research Scientist Intern, Soft Materials",
+      "url": "https://www.metacareers.com/jobs/1086502401129423"
+    },
     "meta:1097992326377524": {
       "active": false,
       "category": "AI/ML",
@@ -16855,8 +16948,9 @@
       "url": "https://www.metacareers.com/jobs/1418948513778654"
     },
     "meta:1420325362923811": {
-      "active": true,
+      "active": false,
       "category": "AI/ML",
+      "closed": "2026-12-21",
       "company": "Meta",
       "degrees": [
         "PhD"
@@ -17239,7 +17333,8 @@
       "last_seen": "2026-12-21",
       "locations": [
         "Menlo Park, CA",
-        "New York, NY"
+        "New York, NY",
+        "Seattle, WA"
       ],
       "posted": null,
       "title": "Research Scientist Intern, AI Research - Speech & Audio (PhD)",
@@ -25963,6 +26058,66 @@
       "title": "Intern Conversion - Application Software Engineer",
       "url": "https://careers.oracle.com/jobs/#en/sites/jobsearch/job/353769"
     },
+    "oracle:354943": {
+      "active": true,
+      "category": "Backend/Infra",
+      "company": "Oracle",
+      "degrees": [],
+      "external_id": "354943",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "locations": [
+        "LONDON, United Kingdom"
+      ],
+      "posted": "2026-12-21",
+      "title": "Account Cloud Engineer (ACE) Intern",
+      "url": "https://careers.oracle.com/jobs/#en/sites/jobsearch/job/354943"
+    },
+    "oracle:354944": {
+      "active": true,
+      "category": "AI/ML",
+      "company": "Oracle",
+      "degrees": [],
+      "external_id": "354944",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "locations": [
+        "LONDON, United Kingdom"
+      ],
+      "posted": "2026-12-21",
+      "title": "AI Platform & Strategy Intern",
+      "url": "https://careers.oracle.com/jobs/#en/sites/jobsearch/job/354944"
+    },
+    "oracle:354954": {
+      "active": true,
+      "category": "Backend/Infra",
+      "company": "Oracle",
+      "degrees": [],
+      "external_id": "354954",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "locations": [
+        "READING, United Kingdom"
+      ],
+      "posted": "2026-12-21",
+      "title": "Cloud Service Centre Site Reliability Developer Intern",
+      "url": "https://careers.oracle.com/jobs/#en/sites/jobsearch/job/354954"
+    },
+    "oracle:354955": {
+      "active": true,
+      "category": "Backend/Infra",
+      "company": "Oracle",
+      "degrees": [],
+      "external_id": "354955",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "locations": [
+        "READING, United Kingdom"
+      ],
+      "posted": "2026-12-21",
+      "title": "Cloud Service Centre Site Reliability Developer Intern",
+      "url": "https://careers.oracle.com/jobs/#en/sites/jobsearch/job/354955"
+    },
     "paypal:R0137285": {
       "active": false,
       "category": "Software",
@@ -28059,22 +28214,22 @@
       "url": "https://careers.withwaymo.com/jobs?gh_jid=8193295"
     },
     "waymo:8193731": {
-      "active": false,
+      "active": true,
       "category": "Software",
       "closed": "2026-09-29",
       "company": "Waymo",
       "degrees": [
-        "BS",
-        "MS"
+        "MS",
+        "PhD"
       ],
       "external_id": "8193731",
       "first_seen": "2026-09-14",
-      "last_seen": "2026-09-29",
+      "last_seen": "2026-12-21",
       "locations": [
         "San Francisco, California"
       ],
       "posted": "2026-09-14",
-      "title": "2027 Summer Intern, BS/MS, Software Engineer",
+      "title": "2027 Summer Intern, MS/PhD, Software Engineer",
       "url": "https://careers.withwaymo.com/jobs?gh_jid=8193731"
     },
     "waymo:8197554": {
@@ -29196,8 +29351,8 @@
       "category": "AI/ML",
       "company": "Waymo",
       "degrees": [
-        "BS",
-        "MS"
+        "MS",
+        "PhD"
       ],
       "external_id": "8464008",
       "first_seen": "2026-12-09",
@@ -29206,7 +29361,7 @@
         "Mountain View, California"
       ],
       "posted": "2026-12-08",
-      "title": "2027 Summer Intern, BS/MS, Machine Learning Engineer",
+      "title": "2027 Summer Intern, MS/PhD, Machine Learning Engineer",
       "url": "https://careers.withwaymo.com/jobs?gh_jid=8464008"
     },
     "waymo:8465430": {
@@ -29276,5 +29431,5 @@
       "url": "https://wise.jobs/job/software-engineering-intern-in-london-jid-4355"
     }
   },
-  "updated_at": "2026-12-21T15:37:32Z"
+  "updated_at": "2026-12-21T23:09:29Z"
 }
