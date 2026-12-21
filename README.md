@@ -7,7 +7,7 @@ GitHub Actions.
 
 🌐 **Check out the web version of the project: [emjumaev.github.io/FAANG-2027-Internships-Tracker](https://emjumaev.github.io/FAANG-2027-Internships-Tracker/)**
 
-> 🕐 Last updated: **2026-12-21 15:37:32 UTC** · 📌 **800** open internships
+> 🕐 Last updated: **2026-12-21 23:09:29 UTC** · 📌 **812** open internships
 > · 🆕 = added in the last 7 days · 🎓 Degree = BS / MS / PhD when the
 > title names one (— = not specified, usually open to all levels)
 
@@ -20,14 +20,14 @@ GitHub Actions.
 | Company | Open internships |
 |---|---|
 | [Adobe](#adobe) | 8 |
-| Airbnb | — |
+| [Airbnb](#airbnb) | 1 |
 | [Amazon](#amazon) | 131 |
 | Anthropic | — |
 | [Apple](#apple) | 47 |
 | [Bloomberg](#bloomberg) | 1 |
-| [Cisco](#cisco) | 3 |
+| [Cisco](#cisco) | 4 |
 | [Cloudflare](#cloudflare) | 3 |
-| [Coinbase](#coinbase) | 4 |
+| [Coinbase](#coinbase) | 3 |
 | [Databricks](#databricks) | 7 |
 | [DoorDash](#doordash) | 4 |
 | Dropbox | — |
@@ -35,7 +35,7 @@ GitHub Actions.
 | GitHub | — |
 | [Google](#google) | 17 |
 | [Hudson River Trading](#hudson-river-trading) | 2 |
-| [IBM](#ibm) | 70 |
+| [IBM](#ibm) | 76 |
 | [Intel](#intel) | 39 |
 | [Jane Street](#jane-street) | 18 |
 | [Lyft](#lyft) | 9 |
@@ -46,7 +46,7 @@ GitHub Actions.
 | [NVIDIA](#nvidia) | 154 |
 | [Netflix](#netflix) | 3 |
 | OpenAI | — |
-| Oracle | — |
+| [Oracle](#oracle) | 4 |
 | [PayPal](#paypal) | 7 |
 | [Perplexity AI](#perplexity-ai) | 3 |
 | [Pinterest](#pinterest) | 10 |
@@ -59,7 +59,7 @@ GitHub Actions.
 | [Stripe](#stripe) | 12 |
 | Uber | — |
 | [Visa](#visa) | 4 |
-| [Waymo](#waymo) | 27 |
+| [Waymo](#waymo) | 28 |
 | Wise | — |
 | ByteDance | *joinbytedance.com's job-search API rejects requests that don't carry its in-browser client signature; needs a headless browser* |
 | Revolut | *revolut.com serves a 'quick security check' browser challenge to every non-browser client, careers pages and sitemaps included; needs a headless browser* |
@@ -72,7 +72,7 @@ GitHub Actions.
 
 | Role | Category | Degree | Location | Posted | First seen |
 |---|---|---|---|---|---|
-| [2027 Intern - Applied and Research Scientist/Engineer](https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Applied-and-Research-Scientist-Engineer_R172064) | AI/ML | — | 6 Locations | 2026-11-24 |
+| [2027 Intern - Applied and Research Scientist/Engineer](https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Applied-and-Research-Scientist-Engineer_R172064) | AI/ML | — | 6 Locations | 2026-11-23 |
 | [2027 Intern - Research Scientist](https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/London/XMLNAME-2027-Intern---Research-Scientist_R173345) | AI/ML | — | London | 2026-11-13 |
 | [2027 Intern- Software Engineer](https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Basel/XMLNAME-2027-Intern--Software-Engineer_R173015) | Software | — | Basel | 2026-10-31 |
 | [2027 Intern - Security Engineer](https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Security-Engineer_R173001) | Security | — | San Jose | 2026-10-21 |
@@ -80,6 +80,12 @@ GitHub Actions.
 | [2027 Intern - AI & Architecture](https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-Intern---AI---Architecture_R172998) | AI/ML | — | San Jose | 2026-10-20 |
 | [2027 Intern - Machine Learning Engineer](https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Machine-Learning-Engineer_R171519) | AI/ML | — | 7 Locations | 2026-10-02 |
 | [2027 Intern - Software Engineer](https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Software-Engineer_R171666) | Software | — | 7 Locations | 2026-09-19 |
+
+## Airbnb
+
+| Role | Category | Degree | Location | Posted | First seen |
+|---|---|---|---|---|---|
+| [Data Science Intern, Guest & Host (PhD)](https://careers.airbnb.com/positions/8506861?gh_jid=8506861) 🆕 | Data | PhD | San Francisco, CA | 2026-12-21 |
 
 ## Amazon
 
@@ -281,6 +287,7 @@ GitHub Actions.
 |---|---|---|---|---|---|
 | [Software Engineer Intern (Frontend)](https://careers.cisco.com/global/en/job/2034846) 🆕 | Frontend | — | Krakow, Poland | 2026-12-21 |
 | [Software Engineer Intern (Backend)](https://careers.cisco.com/global/en/job/2034845) 🆕 | Backend/Infra | — | Krakow, Poland | 2026-12-21 |
+| [Site Reliability Engineer I (Intern) - United States](https://careers.cisco.com/global/en/job/2029867) 🆕 | Backend/Infra | — | Research Triangle Park, North Carolina, United States of America | 2026-12-21 |
 | [Test Engineer Intern, Vietnam](https://careers.cisco.com/global/en/job/2011415) | QA | — | Hanoi, Hà Nội, Vietnam | 2026-07-22 |
 
 ## Cloudflare
@@ -298,7 +305,6 @@ GitHub Actions.
 | [Security Engineer Intern](https://www.coinbase.com/careers/positions/8415869?gh_jid=8415869) | Security | — | Hybrid - New York, NY | 2026-11-25 |
 | [People Analytics Intern](https://www.coinbase.com/careers/positions/8175517?gh_jid=8175517) | Data | — | Hybrid - New York, NY | 2026-09-08 |
 | [Machine Learning Engineer Intern](https://www.coinbase.com/careers/positions/8175441?gh_jid=8175441) | AI/ML | — | Hybrid - San Francisco, CA | 2026-09-08 |
-| [Analytics Engineer Intern](https://www.coinbase.com/careers/positions/8175471?gh_jid=8175471) | Data | — | Hybrid - New York, NY | 2026-09-08 |
 
 ## Databricks
 
@@ -364,8 +370,11 @@ GitHub Actions.
 
 | Role | Category | Degree | Location | Posted | First seen |
 |---|---|---|---|---|---|
+| [Site Reliability Engineer Professional - Internship](https://careers.ibm.com/careers/JobDetail?jobId=150085) 🆕 | Backend/Infra | — | Heredia, Costa Rica | — |
+| [IBM Internship: Full-Stack Developer - Composable Commerce](https://careers.ibm.com/careers/JobDetail?jobId=149115) 🆕 | Software | — | Multiple Cities | — |
 | [Data Engineering Internship](https://careers.ibm.com/careers/JobDetail?jobId=149636) 🆕 | Data | — | Casablanca, Morocco | — |
 | [Data Engineering Internship](https://careers.ibm.com/careers/JobDetail?jobId=149681) 🆕 | Data | — | Casablanca, Morocco | — |
+| [AI Native Hardware & Software Codesign internship 2027](https://careers.ibm.com/careers/JobDetail?jobId=149488) 🆕 | AI/ML | — | Multiple Cities | — |
 | [Intern SAP AI and Process Automation Specialist – 2027](https://careers.ibm.com/careers/JobDetail?jobId=146962) 🆕 | AI/ML | — | Bedford, Canada | — |
 | [X-Force Red Penetration Testing Intern (May 2027 - 4 months)](https://careers.ibm.com/careers/JobDetail?jobId=149346) 🆕 | Security | — | Toronto, Canada | — |
 | [Microsoft Agentic AI Engineer Intern (May 2027 - 4 Months)](https://careers.ibm.com/careers/JobDetail?jobId=148595) 🆕 | AI/ML | — | Toronto, Canada | — |
@@ -388,6 +397,7 @@ GitHub Actions.
 | [Internship - AI Performance on IBM Z (f/m/x)](https://careers.ibm.com/careers/JobDetail?jobId=149477) 🆕 | AI/ML | — | Ehningen, Germany | — |
 | [IBM Internship Security Consultant with French/German](https://careers.ibm.com/careers/JobDetail?jobId=148378) | Security | — | Bucharest, Romania | — |
 | [Federal Cyber Security Apprentices (Rocket Center, WV)](https://careers.ibm.com/careers/JobDetail?jobId=140614) | Security | — | Rocket Center, United States | — |
+| [Working Student – Software Dependency Management (f/m/x)](https://careers.ibm.com/careers/JobDetail?jobId=140091) | Software | — | Ehningen, Germany | — |
 | [Software and Go-To-Market Strategy Summer Intern](https://careers.ibm.com/careers/JobDetail?jobId=145992) | Software | — | New York, United States | — |
 | [Linux Kernel OS Developer](https://careers.ibm.com/careers/JobDetail?jobId=146284) | Backend/Infra | — | Waterford, Ireland | — |
 | [Cloud Developer Intern - Storage - Austin, TX - 2027](https://careers.ibm.com/careers/JobDetail?jobId=131207) | Backend/Infra | — | Austin, United States | — |
@@ -397,6 +407,7 @@ GitHub Actions.
 | [Technical Consultant-Cloud Platform Engineering Services](https://careers.ibm.com/careers/JobDetail?jobId=139034) | Backend/Infra | — | Singapore, Singapore | — |
 | [LLM Adapters for Agentic Workflows- MSC/PHD Student Position- Research Lab](https://careers.ibm.com/careers/JobDetail?jobId=141838) | AI/ML | MS/PhD | Be'Er Sheva, Israel | — |
 | [Applied AI Specialist-Cloud FullStack Intern](https://careers.ibm.com/careers/JobDetail?jobId=140053) | AI/ML | — | Singapore, Singapore | — |
+| [Applied Scientist – R&D Internship – 2027](https://careers.ibm.com/careers/JobDetail?jobId=141091) | AI/ML | — | Multiple Cities | — |
 | [Application Developer-Cloud FullStack Intern](https://careers.ibm.com/careers/JobDetail?jobId=140154) | Backend/Infra | — | BANGKOK, Thailand | — |
 | [AI Foundations - Technical Product Management - Internship 2027](https://careers.ibm.com/careers/JobDetail?jobId=139968) | AI/ML | — | Cambridge, United States | — |
 | [Software and Go-To-Market Strategy Summer Intern](https://careers.ibm.com/careers/JobDetail?jobId=138967) | Software | — | Cambridge, United States | — |
@@ -427,6 +438,7 @@ GitHub Actions.
 | [Back End Developer Intern - NY POK JS - 2027](https://careers.ibm.com/careers/JobDetail?jobId=137106) | Backend/Infra | — | Poughkeepsie, United States | — |
 | [Back End Developer Intern - NY POK JO - 2027](https://careers.ibm.com/careers/JobDetail?jobId=137086) | Backend/Infra | — | Poughkeepsie, United States | — |
 | [Back End Developer Intern - NY POK CC - 2027](https://careers.ibm.com/careers/JobDetail?jobId=137095) | Backend/Infra | — | Poughkeepsie, United States | — |
+| [Application Developer - Estudiante](https://careers.ibm.com/careers/JobDetail?jobId=136549) | Software | — | Bogota, Colombia | — |
 | [AI-Native Security Research Intern 2027](https://careers.ibm.com/careers/JobDetail?jobId=132704) | Security | — | Yorktown Heights, United States | — |
 | [AI-First Transformation – Strategy Consultant Intern](https://careers.ibm.com/careers/JobDetail?jobId=133909) | AI/ML | — | New York, United States | — |
 | [AI Software Engineer Intern 2027](https://careers.ibm.com/careers/JobDetail?jobId=137214) | AI/ML | — | Multiple Cities | — |
@@ -520,6 +532,7 @@ GitHub Actions.
 
 | Role | Category | Degree | Location | Posted | First seen |
 |---|---|---|---|---|---|
+| [Research Scientist Intern, Soft Materials](https://www.metacareers.com/jobs/1086502401129423) 🆕 | AI/ML | — | Redmond, WA | — |
 | [Research Scientist Intern, Cross-Form-Factor Wearable Health & Physiological AI](https://www.metacareers.com/jobs/1584010830440215) 🆕 | AI/ML | — | Zurich, Switzerland | — |
 | [Research Scientist Intern, AI & Compute Foundation - MTIA SW (PhD)](https://www.metacareers.com/jobs/2700681457060166) 🆕 | AI/ML | PhD | London, UK | — |
 | [Research Scientist Intern, Multimodal Sensor Foundation Models (PhD)](https://www.metacareers.com/jobs/1559676779328422) 🆕 | AI/ML | PhD | Burlingame, CA | — |
@@ -604,7 +617,7 @@ GitHub Actions.
 | [Research Scientist Intern, Ranking & Recommendations (PhD)](https://www.metacareers.com/jobs/1625515955324134) | AI/ML | PhD | Bellevue, WA; Menlo Park, CA; New York, NY | — |
 | [Research Scientist Intern, FAIR - Video Generation Self-Improvement (PhD)](https://www.metacareers.com/jobs/29358420983776961) | AI/ML | PhD | Menlo Park, CA; Seattle, WA | — |
 | [Research Scientist Intern, Audio AI (PhD)](https://www.metacareers.com/jobs/1160814043168431) | AI/ML | PhD | Bellevue, WA; Menlo Park, CA | — |
-| [Research Scientist Intern, AI Research - Speech & Audio (PhD)](https://www.metacareers.com/jobs/1567168005156007) | AI/ML | PhD | Menlo Park, CA; New York, NY | — |
+| [Research Scientist Intern, AI Research - Speech & Audio (PhD)](https://www.metacareers.com/jobs/1567168005156007) | AI/ML | PhD | Menlo Park, CA; New York, NY; Seattle, WA | — |
 | [Research Scientist Intern, AI Research - Speech & Audio (PhD)](https://www.metacareers.com/jobs/1811645993254851) | AI/ML | PhD | London, UK | — |
 | [Research Scientist Intern, AI Core Machine Learning (PhD)](https://www.metacareers.com/jobs/1418948513778654) | AI/ML | PhD | London, UK | — |
 | [Research Scientist Intern - Neural Representations Compression](https://www.metacareers.com/jobs/2368433610564528) | AI/ML | — | Redmond, WA | — |
@@ -622,7 +635,6 @@ GitHub Actions.
 | [Research Scientist Intern, FAIR - Multimodal Foundations (PhD)](https://www.metacareers.com/jobs/2322361288548512) | AI/ML | PhD | Bellevue, WA; Boston, MA; Menlo Park, CA *(+3 more)* | — |
 | [Research Scientist Intern, Central Applied Science (PhD)](https://www.metacareers.com/jobs/1582569213186235) | AI/ML | PhD | Menlo Park, CA; New York, NY | — |
 | [Research Scientist Intern, AI Alignment](https://www.metacareers.com/jobs/2356892281747003) | AI/ML | — | Bellevue, WA; Boston, MA; Menlo Park, CA *(+3 more)* | — |
-| [Research Scientist Intern, Robotics - Meta Reality Labs Research (PhD)](https://www.metacareers.com/jobs/1420325362923811) | AI/ML | PhD | Zurich, Switzerland | — |
 | [Research Scientist Intern, PhD — Meta Superintelligence Labs](https://www.metacareers.com/jobs/1510576574212840) | AI/ML | PhD | Menlo Park, CA; New York, NY | — |
 | [Research Scientist Intern, Multimodal Learning for Robotics (PhD)](https://www.metacareers.com/jobs/1656954472496223) | AI/ML | PhD | Burlingame, CA | — |
 | [Research Scientist Intern, Audio, Machine Learning and Computer Vision (PhD)](https://www.metacareers.com/jobs/2288012098648243) | AI/ML | PhD | Cambridge, UK | — |
@@ -896,6 +908,15 @@ GitHub Actions.
 | [Machine Learning/AI Engineer Intern (Master's or PhD), Summer 2027](https://explore.jobs.netflix.net/careers/job/790319819644) | AI/ML | MS/PhD | Los Angeles,California,United States of America; Los Gatos,California,United States of America; New York,New York,United States of America | 2026-11-30 |
 | [Software Engineer Intern - Summer 2027](https://explore.jobs.netflix.net/careers/job/790318904468) | Software | — | Los Gatos,California,United States of America | 2026-10-13 |
 
+## Oracle
+
+| Role | Category | Degree | Location | Posted | First seen |
+|---|---|---|---|---|---|
+| [Cloud Service Centre Site Reliability Developer Intern](https://careers.oracle.com/jobs/#en/sites/jobsearch/job/354955) 🆕 | Backend/Infra | — | READING, United Kingdom | 2026-12-21 |
+| [Cloud Service Centre Site Reliability Developer Intern](https://careers.oracle.com/jobs/#en/sites/jobsearch/job/354954) 🆕 | Backend/Infra | — | READING, United Kingdom | 2026-12-21 |
+| [Account Cloud Engineer (ACE) Intern](https://careers.oracle.com/jobs/#en/sites/jobsearch/job/354943) 🆕 | Backend/Infra | — | LONDON, United Kingdom | 2026-12-21 |
+| [AI Platform & Strategy Intern](https://careers.oracle.com/jobs/#en/sites/jobsearch/job/354944) 🆕 | AI/ML | — | LONDON, United Kingdom | 2026-12-21 |
+
 ## PayPal
 
 | Role | Category | Degree | Location | Posted | First seen |
@@ -995,7 +1016,7 @@ GitHub Actions.
 
 | Role | Category | Degree | Location | Posted | First seen |
 |---|---|---|---|---|---|
-| [2027 Summer Intern, BS/MS, Machine Learning Engineer](https://careers.withwaymo.com/jobs?gh_jid=8464008) | AI/ML | BS/MS | Mountain View, California | 2026-12-08 |
+| [2027 Summer Intern, MS/PhD, Machine Learning Engineer](https://careers.withwaymo.com/jobs?gh_jid=8464008) | AI/ML | MS/PhD | Mountain View, California | 2026-12-08 |
 | [2027 Summer Intern, MS/PhD, Waymo Planner Technology - Machine Learning Engineer](https://careers.withwaymo.com/jobs?gh_jid=8458009) | AI/ML | MS/PhD | Mountain View, California | 2026-12-07 |
 | [2027 Summer Intern, PhD, Research, Multimodal LLM](https://careers.withwaymo.com/jobs?gh_jid=8418200) | AI/ML | PhD | Mountain View, CA, USA | 2026-11-30 |
 | [2027 Summer Intern, PhD, Generative Sensor Simulation](https://careers.withwaymo.com/jobs?gh_jid=8414710) | AI/ML | PhD | Mountain View, California, United States | 2026-11-30 |
@@ -1022,6 +1043,7 @@ GitHub Actions.
 | [2027 Summer Intern, PhD, Data Science](https://careers.withwaymo.com/jobs?gh_jid=8221956) | Data | PhD | Mountain View, CA, USA; San Francisco, CA, USA | 2026-09-22 |
 | [2027 Summer Intern, MS/PhD, Software/ML Engineer, Simulation](https://careers.withwaymo.com/jobs?gh_jid=8221851) | AI/ML | MS/PhD | Mountain View, California, USA | 2026-09-21 |
 | [2027 Summer Intern, PhD, Safety Research, Human Behavior Analytics](https://careers.withwaymo.com/jobs?gh_jid=8197899) | Data | PhD | Mountain View, CA, USA | 2026-09-14 |
+| [2027 Summer Intern, MS/PhD, Software Engineer](https://careers.withwaymo.com/jobs?gh_jid=8193731) | Software | MS/PhD | San Francisco, California | 2026-09-14 |
 
 
 ---
