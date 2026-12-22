@@ -9252,14 +9252,14 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=128807"
     },
     "ibm:128815": {
-      "active": false,
+      "active": true,
       "category": "Software",
       "closed": "2026-12-22",
       "company": "IBM",
       "degrees": [],
       "external_id": "128815",
       "first_seen": "2026-10-15",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "locations": [
         "Baton Rouge, United States"
       ],
@@ -10739,14 +10739,14 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=132725"
     },
     "ibm:132776": {
-      "active": false,
+      "active": true,
       "category": "Data",
       "closed": "2026-12-22",
       "company": "IBM",
       "degrees": [],
       "external_id": "132776",
       "first_seen": "2026-10-15",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "locations": [
         "Yorktown Heights, United States"
       ],
@@ -11591,9 +11591,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=137070"
     },
     "ibm:137086": {
-      "active": true,
+      "active": false,
       "category": "Backend/Infra",
-      "closed": "2026-12-20",
+      "closed": "2026-12-22",
       "company": "IBM",
       "degrees": [],
       "external_id": "137086",
@@ -12062,8 +12062,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=139849"
     },
     "ibm:139968": {
-      "active": true,
+      "active": false,
       "category": "AI/ML",
+      "closed": "2026-12-22",
       "company": "IBM",
       "degrees": [],
       "external_id": "139968",
@@ -12721,9 +12722,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=146757"
     },
     "ibm:146898": {
-      "active": true,
+      "active": false,
       "category": "Frontend",
-      "closed": "2026-12-03",
+      "closed": "2026-12-22",
       "company": "IBM",
       "degrees": [],
       "external_id": "146898",
@@ -12910,9 +12911,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=148378"
     },
     "ibm:148465": {
-      "active": true,
+      "active": false,
       "category": "Data",
-      "closed": "2026-12-20",
+      "closed": "2026-12-22",
       "company": "IBM",
       "degrees": [],
       "external_id": "148465",
@@ -12926,9 +12927,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=148465"
     },
     "ibm:148558": {
-      "active": true,
+      "active": false,
       "category": "Software",
-      "closed": "2026-12-20",
+      "closed": "2026-12-22",
       "company": "IBM",
       "degrees": [],
       "external_id": "148558",
@@ -13099,8 +13100,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=149103"
     },
     "ibm:149115": {
-      "active": true,
+      "active": false,
       "category": "Software",
+      "closed": "2026-12-22",
       "company": "IBM",
       "degrees": [],
       "external_id": "149115",
@@ -13361,6 +13363,21 @@
       "posted": null,
       "title": "Low-Latency Query Processing on Fresh Data for Agentic Workloads",
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=150358"
+    },
+    "ibm:150470": {
+      "active": true,
+      "category": "Backend/Infra",
+      "company": "IBM",
+      "degrees": [],
+      "external_id": "150470",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "locations": [
+        "GUADALAJARA, Mexico"
+      ],
+      "posted": null,
+      "title": "Site Reliability Intern",
+      "url": "https://careers.ibm.com/careers/JobDetail?jobId=150470"
     },
     "intel:JR0282639": {
       "active": false,
@@ -16965,8 +16982,9 @@
       "url": "https://www.metacareers.com/jobs/1418337243438665"
     },
     "meta:1418948513778654": {
-      "active": true,
+      "active": false,
       "category": "AI/ML",
+      "closed": "2026-12-22",
       "company": "Meta",
       "degrees": [
         "PhD"
@@ -19111,8 +19129,9 @@
       "url": "https://www.metacareers.com/jobs/2615214025585454"
     },
     "meta:2621256928341063": {
-      "active": true,
+      "active": false,
       "category": "AI/ML",
+      "closed": "2026-12-22",
       "company": "Meta",
       "degrees": [
         "PhD"
@@ -29416,6 +29435,24 @@
       "title": "2027 Summer Intern, BS, Infrastructure Software Engineer, Simulation",
       "url": "https://careers.withwaymo.com/jobs?gh_jid=8465430"
     },
+    "waymo:8508232": {
+      "active": true,
+      "category": "AI/ML",
+      "company": "Waymo",
+      "degrees": [
+        "MS",
+        "PhD"
+      ],
+      "external_id": "8508232",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "locations": [
+        "Mountain View, California"
+      ],
+      "posted": "2026-12-22",
+      "title": "2027 Summer Intern,  MS/PhD, Machine Learning Intern",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8508232"
+    },
     "wise:4352": {
       "active": false,
       "category": "Data",
@@ -29465,5 +29502,5 @@
       "url": "https://wise.jobs/job/software-engineering-intern-in-london-jid-4355"
     }
   },
-  "updated_at": "2026-12-22T16:00:46Z"
+  "updated_at": "2026-12-22T21:35:23Z"
 }

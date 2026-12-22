@@ -4,7 +4,6 @@
     "Intel": "request failed after 3 attempts: POST https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs (HTTP 429)",
     "Microsoft": "request failed after 3 attempts: GET https://apply.careers.microsoft.com/api/pcsx/search (HTTP 429)",
     "NVIDIA": "request failed after 3 attempts: POST https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs (HTTP 429)",
-    "Oracle": "request failed after 3 attempts: GET https://eeho.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions (HTTPSConnectionPool(host='eeho.fa.us2.oraclecloud.com', port=443): Read timed out. (read timeout=30))",
     "PayPal": "request failed after 3 attempts: POST https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jobs/jobs (HTTP 429)",
     "Snap": "request failed after 3 attempts: POST https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs (HTTP 429)",
     "Uber": "request failed after 3 attempts: POST https://www.uber.com/api/loadSearchJobsResults?localeCode=en (404 Client Error: Not Found for url: https://www.uber.com/api/loadSearchJobsResults?localeCode=en)"
@@ -33,6 +32,7 @@
     "MongoDB",
     "Netflix",
     "OpenAI",
+    "Oracle",
     "Perplexity AI",
     "Pinterest",
     "Reddit",
