@@ -2746,8 +2746,9 @@
       "url": "https://www.amazon.jobs/en/jobs/10599510/robotics-applied-scientist-ii-intern-co-op-2027-robotics-perception-manipulation-locomotion-planning-hri-and-more-amazon-development-center-taiwan"
     },
     "amazon:10600919": {
-      "active": true,
+      "active": false,
       "category": "AI/ML",
+      "closed": "2026-12-22",
       "company": "Amazon",
       "degrees": [],
       "external_id": "10600919",
@@ -10658,8 +10659,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=132569"
     },
     "ibm:132606": {
-      "active": true,
+      "active": false,
       "category": "Software",
+      "closed": "2026-12-22",
       "company": "IBM",
       "degrees": [],
       "external_id": "132606",
@@ -12139,9 +12141,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=140069"
     },
     "ibm:140091": {
-      "active": true,
+      "active": false,
       "category": "Software",
-      "closed": "2026-12-09",
+      "closed": "2026-12-22",
       "company": "IBM",
       "degrees": [],
       "external_id": "140091",
@@ -12605,14 +12607,14 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=145992"
     },
     "ibm:145997": {
-      "active": false,
+      "active": true,
       "category": "QA",
       "closed": "2026-12-20",
       "company": "IBM",
       "degrees": [],
       "external_id": "145997",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-22",
       "locations": [
         "GUADALAJARA, Mexico"
       ],
@@ -12637,9 +12639,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=146219"
     },
     "ibm:146284": {
-      "active": true,
+      "active": false,
       "category": "Backend/Infra",
-      "closed": "2026-12-20",
+      "closed": "2026-12-22",
       "company": "IBM",
       "degrees": [],
       "external_id": "146284",
@@ -12685,14 +12687,14 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=146420"
     },
     "ibm:146748": {
-      "active": false,
+      "active": true,
       "category": "Data",
       "closed": "2026-12-18",
       "company": "IBM",
       "degrees": [],
       "external_id": "146748",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-22",
       "locations": [
         "Multiple Cities"
       ],
@@ -12719,14 +12721,14 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=146757"
     },
     "ibm:146898": {
-      "active": false,
+      "active": true,
       "category": "Frontend",
       "closed": "2026-12-03",
       "company": "IBM",
       "degrees": [],
       "external_id": "146898",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-22",
       "locations": [
         "Multiple Cities"
       ],
@@ -17179,9 +17181,7 @@
       "external_id": "1463189352436520",
       "first_seen": "2026-10-24",
       "last_seen": "2026-12-22",
-      "locations": [
-        "Paris, France"
-      ],
+      "locations": [],
       "posted": null,
       "title": "Research Intern, Neuro-AI - Brain & AI Team (PhD)",
       "url": "https://www.metacareers.com/jobs/1463189352436520"
@@ -26683,7 +26683,7 @@
       "locations": [
         "Singapore - Singapore"
       ],
-      "posted": "2026-12-16",
+      "posted": "2026-12-15",
       "title": "Summer 2027 Intern - AI Research",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Singapore---Singapore/XMLNAME-2025-PhD-Intern---AI-Research--Singapore_JR267880-2"
     },
@@ -26808,7 +26808,7 @@
       "locations": [
         "2 Locations"
       ],
-      "posted": "2026-12-11",
+      "posted": "2026-12-10",
       "title": "Summer 2027 Intern - DevOps Engineer - Security & Government",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---DevOps-Engineer---Security---Government_JR364927-2"
     },
@@ -26859,9 +26859,9 @@
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Applied-AI-Strategy---Research_JR367516-1"
     },
     "salesforce:JR372193": {
-      "active": true,
+      "active": false,
       "category": "Data",
-      "closed": "2026-12-17",
+      "closed": "2026-12-22",
       "company": "Salesforce",
       "degrees": [],
       "external_id": "JR372193",
@@ -27765,7 +27765,7 @@
       "degrees": [],
       "external_id": "REF089622W",
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-22",
       "locations": [
         "NL - Amsterdam, Netherlands"
       ],
@@ -27796,7 +27796,7 @@
       "degrees": [],
       "external_id": "REF089675W",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-22",
       "locations": [
         "PL - Warsaw, Poland"
       ],
@@ -27981,8 +27981,9 @@
       "url": "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/US---Atlanta-GA/Consulting---Analytics-Intern---Summer-2027_REF089900W"
     },
     "visa:REF089917W": {
-      "active": true,
+      "active": false,
       "category": "Data",
+      "closed": "2026-12-22",
       "company": "Visa",
       "degrees": [],
       "external_id": "REF089917W",
@@ -28148,11 +28149,11 @@
       ],
       "external_id": "REF091614W",
       "first_seen": "2026-12-13",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-22",
       "locations": [
         "US - Foster City, CA"
       ],
-      "posted": "2026-12-11",
+      "posted": "2026-12-10",
       "title": "Staff Research Scientist, Intern - PhD Quantum Security, Communications, and/or Networking",
       "url": "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/US---Foster-City-CA/Staff-Research-Scientist--Intern---PhD-Quantum-Security--Communications--and-or-Networking_REF091614W-1"
     },
@@ -29464,5 +29465,5 @@
       "url": "https://wise.jobs/job/software-engineering-intern-in-london-jid-4355"
     }
   },
-  "updated_at": "2026-12-22T06:52:45Z"
+  "updated_at": "2026-12-22T16:00:46Z"
 }
