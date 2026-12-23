@@ -5342,8 +5342,9 @@
       "url": "https://jobs.apple.com/en-us/details/200697022/internship-machine-learning-research"
     },
     "apple:200697050": {
-      "active": true,
+      "active": false,
       "category": "AI/ML",
+      "closed": "2026-12-23",
       "company": "Apple",
       "degrees": [
         "PhD"
@@ -9267,9 +9268,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=128807"
     },
     "ibm:128815": {
-      "active": true,
+      "active": false,
       "category": "Software",
-      "closed": "2026-12-22",
+      "closed": "2026-12-23",
       "company": "IBM",
       "degrees": [],
       "external_id": "128815",
@@ -9859,14 +9860,14 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=130107"
     },
     "ibm:130110": {
-      "active": false,
+      "active": true,
       "category": "Software",
       "closed": "2026-11-20",
       "company": "IBM",
       "degrees": [],
       "external_id": "130110",
       "first_seen": "2026-10-15",
-      "last_seen": "2026-11-20",
+      "last_seen": "2026-12-23",
       "locations": [
         "Austin, United States"
       ],
@@ -10099,9 +10100,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=130788"
     },
     "ibm:130876": {
-      "active": true,
+      "active": false,
       "category": "Backend/Infra",
-      "closed": "2026-12-20",
+      "closed": "2026-12-23",
       "company": "IBM",
       "degrees": [],
       "external_id": "130876",
@@ -10402,9 +10403,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=131598"
     },
     "ibm:131649": {
-      "active": true,
+      "active": false,
       "category": "AI/ML",
-      "closed": "2026-12-20",
+      "closed": "2026-12-23",
       "company": "IBM",
       "degrees": [],
       "external_id": "131649",
@@ -10562,7 +10563,7 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=132416"
     },
     "ibm:132423": {
-      "active": false,
+      "active": true,
       "category": "AI/ML",
       "closed": "2026-12-23",
       "company": "IBM",
@@ -10754,9 +10755,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=132725"
     },
     "ibm:132776": {
-      "active": true,
+      "active": false,
       "category": "Data",
-      "closed": "2026-12-22",
+      "closed": "2026-12-23",
       "company": "IBM",
       "degrees": [],
       "external_id": "132776",
@@ -11156,7 +11157,7 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=134121"
     },
     "ibm:134130": {
-      "active": false,
+      "active": true,
       "category": "QA",
       "closed": "2026-12-23",
       "company": "IBM",
@@ -11398,9 +11399,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=135456"
     },
     "ibm:135502": {
-      "active": true,
+      "active": false,
       "category": "Software",
-      "closed": "2026-12-20",
+      "closed": "2026-12-23",
       "company": "IBM",
       "degrees": [],
       "external_id": "135502",
@@ -12316,7 +12317,7 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=140614"
     },
     "ibm:141091": {
-      "active": false,
+      "active": true,
       "category": "AI/ML",
       "closed": "2026-12-23",
       "company": "IBM",
@@ -12575,9 +12576,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=145527"
     },
     "ibm:145719": {
-      "active": true,
+      "active": false,
       "category": "AI/ML",
-      "closed": "2026-12-20",
+      "closed": "2026-12-23",
       "company": "IBM",
       "degrees": [],
       "external_id": "145719",
@@ -13006,9 +13007,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=148708"
     },
     "ibm:148769": {
-      "active": true,
+      "active": false,
       "category": "Software",
-      "closed": "2026-12-20",
+      "closed": "2026-12-23",
       "company": "IBM",
       "degrees": [],
       "external_id": "148769",
@@ -13165,9 +13166,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=149174"
     },
     "ibm:149332": {
-      "active": true,
+      "active": false,
       "category": "Backend/Infra",
-      "closed": "2026-12-20",
+      "closed": "2026-12-23",
       "company": "IBM",
       "degrees": [],
       "external_id": "149332",
@@ -13181,9 +13182,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=149332"
     },
     "ibm:149346": {
-      "active": true,
+      "active": false,
       "category": "Security",
-      "closed": "2026-12-20",
+      "closed": "2026-12-23",
       "company": "IBM",
       "degrees": [],
       "external_id": "149346",
@@ -13382,6 +13383,36 @@
       "title": "Low-Latency Query Processing on Fresh Data for Agentic Workloads",
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=150358"
     },
+    "ibm:150415": {
+      "active": true,
+      "category": "Backend/Infra",
+      "company": "IBM",
+      "degrees": [],
+      "external_id": "150415",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "locations": [
+        "GUADALAJARA, Mexico"
+      ],
+      "posted": null,
+      "title": "TSE M\u00e9xico Practicante de Desarrollo Back-End",
+      "url": "https://careers.ibm.com/careers/JobDetail?jobId=150415"
+    },
+    "ibm:150469": {
+      "active": true,
+      "category": "Backend/Infra",
+      "company": "IBM",
+      "degrees": [],
+      "external_id": "150469",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "locations": [
+        "GUADALAJARA, Mexico"
+      ],
+      "posted": null,
+      "title": "Site Reliability Engineer Intern",
+      "url": "https://careers.ibm.com/careers/JobDetail?jobId=150469"
+    },
     "ibm:150470": {
       "active": true,
       "category": "Backend/Infra",
@@ -13396,6 +13427,36 @@
       "posted": null,
       "title": "Site Reliability Intern",
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=150470"
+    },
+    "ibm:150604": {
+      "active": true,
+      "category": "Backend/Infra",
+      "company": "IBM",
+      "degrees": [],
+      "external_id": "150604",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "locations": [
+        "Brasov, Romania"
+      ],
+      "posted": null,
+      "title": "IBM Internship Azure Cloud Developer with French or German language",
+      "url": "https://careers.ibm.com/careers/JobDetail?jobId=150604"
+    },
+    "ibm:150810": {
+      "active": true,
+      "category": "Data",
+      "company": "IBM",
+      "degrees": [],
+      "external_id": "150810",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "locations": [
+        "PETALING JAYA, Malaysia"
+      ],
+      "posted": null,
+      "title": "Data Scientist-Advanced Analytics Intern",
+      "url": "https://careers.ibm.com/careers/JobDetail?jobId=150810"
     },
     "intel:JR0282639": {
       "active": false,
@@ -16515,7 +16576,7 @@
         "Menlo Park, CA"
       ],
       "posted": null,
-      "title": "Research Scientist Intern, MSL Agents (PhD)",
+      "title": "Research Scientist Intern, Agents (PhD)",
       "url": "https://www.metacareers.com/jobs/1136354555738164"
     },
     "meta:1137225375529389": {
@@ -17208,8 +17269,9 @@
       "url": "https://www.metacareers.com/jobs/1457417369832343"
     },
     "meta:1463189352436520": {
-      "active": true,
+      "active": false,
       "category": "AI/ML",
+      "closed": "2026-12-23",
       "company": "Meta",
       "degrees": [
         "PhD"
@@ -18197,7 +18259,7 @@
         "Singapore"
       ],
       "posted": null,
-      "title": "Research Scientist Intern, MSL - Multimodal Interaction and Generation (PhD)",
+      "title": "Research Scientist Intern - Multimodal Interaction and Generation (PhD)",
       "url": "https://www.metacareers.com/jobs/1875991733421297"
     },
     "meta:1881544286327829": {
@@ -19089,8 +19151,9 @@
       "url": "https://www.metacareers.com/jobs/2558941294546763"
     },
     "meta:2572072169967580": {
-      "active": true,
+      "active": false,
       "category": "AI/ML",
+      "closed": "2026-12-23",
       "company": "Meta",
       "degrees": [
         "PhD"
@@ -19653,7 +19716,7 @@
         "New York, NY"
       ],
       "posted": null,
-      "title": "Research Scientist Intern, MSL - Multimodal Agentic Post-Training (PhD)",
+      "title": "Research Scientist Intern - Multimodal Agentic Post-Training (PhD)",
       "url": "https://www.metacareers.com/jobs/4748097332169551"
     },
     "meta:771948392580541": {
@@ -29435,8 +29498,9 @@
       "url": "https://careers.withwaymo.com/jobs?gh_jid=8418200"
     },
     "waymo:8458009": {
-      "active": true,
+      "active": false,
       "category": "AI/ML",
+      "closed": "2026-12-23",
       "company": "Waymo",
       "degrees": [
         "MS",
@@ -29555,5 +29619,5 @@
       "url": "https://wise.jobs/job/software-engineering-intern-in-london-jid-4355"
     }
   },
-  "updated_at": "2026-12-23T11:38:03Z"
+  "updated_at": "2026-12-23T19:07:41Z"
 }
