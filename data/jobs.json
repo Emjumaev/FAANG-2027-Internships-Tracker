@@ -3471,6 +3471,21 @@
       "title": "2027 Applied Scientist internship - Frontier AI & Robotics, Amazon University Talent Acquisition",
       "url": "https://www.amazon.jobs/en/jobs/10633146/2027-applied-scientist-internship-frontier-ai-robotics-amazon-university-talent-acquisition"
     },
+    "amazon:10636370": {
+      "active": true,
+      "category": "Software",
+      "company": "Amazon",
+      "degrees": [],
+      "external_id": "10636370",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "locations": [
+        "Shenzhen, CHN"
+      ],
+      "posted": "2026-12-23",
+      "title": "Software Dev Engineer Intern - Devices Team Shenzhen, Failure Analysis Team",
+      "url": "https://www.amazon.jobs/en/jobs/10636370/software-dev-engineer-intern-devices-team-shenzhen-failure-analysis-team"
+    },
     "amazon:3063220": {
       "active": false,
       "category": "Software",
@@ -9300,9 +9315,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=128818"
     },
     "ibm:128823": {
-      "active": true,
+      "active": false,
       "category": "Data",
-      "closed": "2026-12-20",
+      "closed": "2026-12-23",
       "company": "IBM",
       "degrees": [],
       "external_id": "128823",
@@ -10547,9 +10562,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=132416"
     },
     "ibm:132423": {
-      "active": true,
+      "active": false,
       "category": "AI/ML",
-      "closed": "2026-12-20",
+      "closed": "2026-12-23",
       "company": "IBM",
       "degrees": [],
       "external_id": "132423",
@@ -10691,14 +10706,14 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=132699"
     },
     "ibm:132704": {
-      "active": false,
+      "active": true,
       "category": "Security",
       "closed": "2026-12-23",
       "company": "IBM",
       "degrees": [],
       "external_id": "132704",
       "first_seen": "2026-10-15",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "locations": [
         "Yorktown Heights, United States"
       ],
@@ -10723,14 +10738,14 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=132708"
     },
     "ibm:132725": {
-      "active": false,
+      "active": true,
       "category": "AI/ML",
       "closed": "2026-12-23",
       "company": "IBM",
       "degrees": [],
       "external_id": "132725",
       "first_seen": "2026-10-15",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "locations": [
         "Multiple Cities"
       ],
@@ -11141,9 +11156,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=134121"
     },
     "ibm:134130": {
-      "active": true,
+      "active": false,
       "category": "QA",
-      "closed": "2026-12-20",
+      "closed": "2026-12-23",
       "company": "IBM",
       "degrees": [],
       "external_id": "134130",
@@ -12301,9 +12316,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=140614"
     },
     "ibm:141091": {
-      "active": true,
+      "active": false,
       "category": "AI/ML",
-      "closed": "2026-12-17",
+      "closed": "2026-12-23",
       "company": "IBM",
       "degrees": [],
       "external_id": "141091",
@@ -12959,14 +12974,14 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=148574"
     },
     "ibm:148595": {
-      "active": false,
+      "active": true,
       "category": "AI/ML",
       "closed": "2026-12-23",
       "company": "IBM",
       "degrees": [],
       "external_id": "148595",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "locations": [
         "Toronto, Canada"
       ],
@@ -12975,14 +12990,14 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=148595"
     },
     "ibm:148708": {
-      "active": false,
+      "active": true,
       "category": "Software",
       "closed": "2026-12-23",
       "company": "IBM",
       "degrees": [],
       "external_id": "148708",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "locations": [
         "Ciudad Aut\u00f3noma De Buenos Aires, Argentina"
       ],
@@ -13244,14 +13259,14 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=149488"
     },
     "ibm:149509": {
-      "active": false,
+      "active": true,
       "category": "AI/ML",
       "closed": "2026-12-23",
       "company": "IBM",
       "degrees": [],
       "external_id": "149509",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "locations": [
         "Toronto, Canada"
       ],
@@ -26740,7 +26755,7 @@
       "locations": [
         "Singapore - Singapore"
       ],
-      "posted": "2026-12-16",
+      "posted": "2026-12-15",
       "title": "Summer 2027 Intern - AI Research",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Singapore---Singapore/XMLNAME-2025-PhD-Intern---AI-Research--Singapore_JR267880-2"
     },
@@ -26865,7 +26880,7 @@
       "locations": [
         "2 Locations"
       ],
-      "posted": "2026-12-11",
+      "posted": "2026-12-10",
       "title": "Summer 2027 Intern - DevOps Engineer - Security & Government",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---DevOps-Engineer---Security---Government_JR364927-2"
     },
@@ -28210,7 +28225,7 @@
       "locations": [
         "US - Foster City, CA"
       ],
-      "posted": "2026-12-11",
+      "posted": "2026-12-10",
       "title": "Staff Research Scientist, Intern - PhD Quantum Security, Communications, and/or Networking",
       "url": "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/US---Foster-City-CA/Staff-Research-Scientist--Intern---PhD-Quantum-Security--Communications--and-or-Networking_REF091614W-1"
     },
@@ -29540,5 +29555,5 @@
       "url": "https://wise.jobs/job/software-engineering-intern-in-london-jid-4355"
     }
   },
-  "updated_at": "2026-12-23T02:31:17Z"
+  "updated_at": "2026-12-23T11:38:03Z"
 }
