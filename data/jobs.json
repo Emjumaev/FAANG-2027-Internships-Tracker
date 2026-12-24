@@ -9428,9 +9428,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=129258"
     },
     "ibm:129628": {
-      "active": true,
+      "active": false,
       "category": "AI/ML",
-      "closed": "2026-12-21",
+      "closed": "2026-12-24",
       "company": "IBM",
       "degrees": [],
       "external_id": "129628",
@@ -10547,9 +10547,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=132407"
     },
     "ibm:132416": {
-      "active": true,
+      "active": false,
       "category": "AI/ML",
-      "closed": "2026-12-19",
+      "closed": "2026-12-24",
       "company": "IBM",
       "degrees": [],
       "external_id": "132416",
@@ -10563,9 +10563,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=132416"
     },
     "ibm:132423": {
-      "active": true,
+      "active": false,
       "category": "AI/ML",
-      "closed": "2026-12-23",
+      "closed": "2026-12-24",
       "company": "IBM",
       "degrees": [],
       "external_id": "132423",
@@ -11157,9 +11157,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=134121"
     },
     "ibm:134130": {
-      "active": true,
+      "active": false,
       "category": "QA",
-      "closed": "2026-12-23",
+      "closed": "2026-12-24",
       "company": "IBM",
       "degrees": [],
       "external_id": "134130",
@@ -12800,7 +12800,7 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=146960"
     },
     "ibm:146962": {
-      "active": false,
+      "active": true,
       "category": "AI/ML",
       "closed": "2026-12-24",
       "company": "IBM",
@@ -12960,9 +12960,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=148558"
     },
     "ibm:148574": {
-      "active": true,
+      "active": false,
       "category": "Data",
-      "closed": "2026-12-21",
+      "closed": "2026-12-24",
       "company": "IBM",
       "degrees": [],
       "external_id": "148574",
@@ -13445,8 +13445,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=150470"
     },
     "ibm:150491": {
-      "active": true,
+      "active": false,
       "category": "Software",
+      "closed": "2026-12-24",
       "company": "IBM",
       "degrees": [],
       "external_id": "150491",
@@ -13535,8 +13536,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=150499"
     },
     "ibm:150500": {
-      "active": true,
+      "active": false,
       "category": "Software",
+      "closed": "2026-12-24",
       "company": "IBM",
       "degrees": [],
       "external_id": "150500",
@@ -26409,8 +26411,9 @@
       "url": "https://careers.oracle.com/jobs/#en/sites/jobsearch/job/354943"
     },
     "oracle:354944": {
-      "active": true,
+      "active": false,
       "category": "AI/ML",
+      "closed": "2026-12-24",
       "company": "Oracle",
       "degrees": [],
       "external_id": "354944",
@@ -29787,5 +29790,5 @@
       "url": "https://wise.jobs/job/software-engineering-intern-in-london-jid-4355"
     }
   },
-  "updated_at": "2026-12-24T09:01:13Z"
+  "updated_at": "2026-12-24T17:24:30Z"
 }
