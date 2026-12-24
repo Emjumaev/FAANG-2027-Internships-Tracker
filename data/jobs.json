@@ -12800,8 +12800,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=146960"
     },
     "ibm:146962": {
-      "active": true,
+      "active": false,
       "category": "AI/ML",
+      "closed": "2026-12-24",
       "company": "IBM",
       "degrees": [],
       "external_id": "146962",
@@ -12911,9 +12912,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=148056"
     },
     "ibm:148378": {
-      "active": true,
+      "active": false,
       "category": "Security",
-      "closed": "2026-12-20",
+      "closed": "2026-12-24",
       "company": "IBM",
       "degrees": [],
       "external_id": "148378",
@@ -13321,6 +13322,21 @@
       "title": "Data Engineering Internship",
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=149636"
     },
+    "ibm:149642": {
+      "active": true,
+      "category": "Data",
+      "company": "IBM",
+      "degrees": [],
+      "external_id": "149642",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "locations": [
+        "Casablanca, Morocco"
+      ],
+      "posted": null,
+      "title": "Data Engineering Internship",
+      "url": "https://careers.ibm.com/careers/JobDetail?jobId=149642"
+    },
     "ibm:149681": {
       "active": true,
       "category": "Data",
@@ -13427,6 +13443,156 @@
       "posted": null,
       "title": "Site Reliability Intern",
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=150470"
+    },
+    "ibm:150491": {
+      "active": true,
+      "category": "Software",
+      "company": "IBM",
+      "degrees": [],
+      "external_id": "150491",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "locations": [
+        "Giza, Egypt"
+      ],
+      "posted": null,
+      "title": "Application Developer-Mulesoft",
+      "url": "https://careers.ibm.com/careers/JobDetail?jobId=150491"
+    },
+    "ibm:150495": {
+      "active": true,
+      "category": "Software",
+      "company": "IBM",
+      "degrees": [],
+      "external_id": "150495",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "locations": [
+        "Giza, Egypt"
+      ],
+      "posted": null,
+      "title": "Application Developer-SAP UX",
+      "url": "https://careers.ibm.com/careers/JobDetail?jobId=150495"
+    },
+    "ibm:150496": {
+      "active": true,
+      "category": "Data",
+      "company": "IBM",
+      "degrees": [],
+      "external_id": "150496",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "locations": [
+        "Giza, Egypt"
+      ],
+      "posted": null,
+      "title": "Data Engineer-Data Warehouse",
+      "url": "https://careers.ibm.com/careers/JobDetail?jobId=150496"
+    },
+    "ibm:150497": {
+      "active": true,
+      "category": "QA",
+      "company": "IBM",
+      "degrees": [],
+      "external_id": "150497",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "locations": [
+        "Giza, Egypt"
+      ],
+      "posted": null,
+      "title": "Quality Engineer-Automation",
+      "url": "https://careers.ibm.com/careers/JobDetail?jobId=150497"
+    },
+    "ibm:150498": {
+      "active": true,
+      "category": "QA",
+      "company": "IBM",
+      "degrees": [],
+      "external_id": "150498",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "locations": [
+        "Giza, Egypt"
+      ],
+      "posted": null,
+      "title": "Quality Engineer-Automation",
+      "url": "https://careers.ibm.com/careers/JobDetail?jobId=150498"
+    },
+    "ibm:150499": {
+      "active": true,
+      "category": "QA",
+      "company": "IBM",
+      "degrees": [],
+      "external_id": "150499",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "locations": [
+        "Giza, Egypt"
+      ],
+      "posted": null,
+      "title": "Quality Engineer-Automation",
+      "url": "https://careers.ibm.com/careers/JobDetail?jobId=150499"
+    },
+    "ibm:150500": {
+      "active": true,
+      "category": "Software",
+      "company": "IBM",
+      "degrees": [],
+      "external_id": "150500",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "locations": [
+        "Giza, Egypt"
+      ],
+      "posted": null,
+      "title": "Application Developer-SAP ABAP",
+      "url": "https://careers.ibm.com/careers/JobDetail?jobId=150500"
+    },
+    "ibm:150501": {
+      "active": true,
+      "category": "Software",
+      "company": "IBM",
+      "degrees": [],
+      "external_id": "150501",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "locations": [
+        "Giza, Egypt"
+      ],
+      "posted": null,
+      "title": "Application Developer-SAP ABAP",
+      "url": "https://careers.ibm.com/careers/JobDetail?jobId=150501"
+    },
+    "ibm:150502": {
+      "active": true,
+      "category": "Software",
+      "company": "IBM",
+      "degrees": [],
+      "external_id": "150502",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "locations": [
+        "Giza, Egypt"
+      ],
+      "posted": null,
+      "title": "Application Developer-SAP ABAP",
+      "url": "https://careers.ibm.com/careers/JobDetail?jobId=150502"
+    },
+    "ibm:150503": {
+      "active": true,
+      "category": "Software",
+      "company": "IBM",
+      "degrees": [],
+      "external_id": "150503",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "locations": [
+        "Giza, Egypt"
+      ],
+      "posted": null,
+      "title": "Application Developer-SAP ABAP",
+      "url": "https://careers.ibm.com/careers/JobDetail?jobId=150503"
     },
     "ibm:150604": {
       "active": true,
@@ -26820,7 +26986,7 @@
       "locations": [
         "Singapore - Singapore"
       ],
-      "posted": "2026-12-16",
+      "posted": "2026-12-15",
       "title": "Summer 2027 Intern - AI Research",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Singapore---Singapore/XMLNAME-2025-PhD-Intern---AI-Research--Singapore_JR267880-2"
     },
@@ -26945,7 +27111,7 @@
       "locations": [
         "2 Locations"
       ],
-      "posted": "2026-12-11",
+      "posted": "2026-12-10",
       "title": "Summer 2027 Intern - DevOps Engineer - Security & Government",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---DevOps-Engineer---Security---Government_JR364927-2"
     },
@@ -28290,7 +28456,7 @@
       "locations": [
         "US - Foster City, CA"
       ],
-      "posted": "2026-12-11",
+      "posted": "2026-12-10",
       "title": "Staff Research Scientist, Intern - PhD Quantum Security, Communications, and/or Networking",
       "url": "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/US---Foster-City-CA/Staff-Research-Scientist--Intern---PhD-Quantum-Security--Communications--and-or-Networking_REF091614W-1"
     },
@@ -29621,5 +29787,5 @@
       "url": "https://wise.jobs/job/software-engineering-intern-in-london-jid-4355"
     }
   },
-  "updated_at": "2026-12-24T00:31:35Z"
+  "updated_at": "2026-12-24T09:01:13Z"
 }
