@@ -9268,9 +9268,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=128807"
     },
     "ibm:128815": {
-      "active": true,
+      "active": false,
       "category": "Software",
-      "closed": "2026-12-23",
+      "closed": "2026-12-25",
       "company": "IBM",
       "degrees": [],
       "external_id": "128815",
@@ -10755,9 +10755,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=132725"
     },
     "ibm:132776": {
-      "active": true,
+      "active": false,
       "category": "Data",
-      "closed": "2026-12-23",
+      "closed": "2026-12-25",
       "company": "IBM",
       "degrees": [],
       "external_id": "132776",
@@ -13024,7 +13024,7 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=148769"
     },
     "ibm:148799": {
-      "active": false,
+      "active": true,
       "category": "AI/ML",
       "closed": "2026-12-25",
       "company": "IBM",
@@ -29617,8 +29617,9 @@
       "url": "https://careers.withwaymo.com/jobs?gh_jid=8351210"
     },
     "waymo:8358262": {
-      "active": true,
+      "active": false,
       "category": "AI/ML",
+      "closed": "2026-12-25",
       "company": "Waymo",
       "degrees": [
         "MS",
@@ -29808,5 +29809,5 @@
       "url": "https://wise.jobs/job/software-engineering-intern-in-london-jid-4355"
     }
   },
-  "updated_at": "2026-12-25T13:59:37Z"
+  "updated_at": "2026-12-25T19:58:44Z"
 }
