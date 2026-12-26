@@ -9428,9 +9428,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=129258"
     },
     "ibm:129628": {
-      "active": true,
+      "active": false,
       "category": "AI/ML",
-      "closed": "2026-12-24",
+      "closed": "2026-12-26",
       "company": "IBM",
       "degrees": [],
       "external_id": "129628",
@@ -10451,7 +10451,7 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=131816"
     },
     "ibm:131827": {
-      "active": false,
+      "active": true,
       "category": "AI/ML",
       "closed": "2026-12-26",
       "company": "IBM",
@@ -10547,9 +10547,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=132407"
     },
     "ibm:132416": {
-      "active": true,
+      "active": false,
       "category": "AI/ML",
-      "closed": "2026-12-24",
+      "closed": "2026-12-26",
       "company": "IBM",
       "degrees": [],
       "external_id": "132416",
@@ -11673,7 +11673,7 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=137105"
     },
     "ibm:137106": {
-      "active": false,
+      "active": true,
       "category": "Backend/Infra",
       "closed": "2026-12-26",
       "company": "IBM",
@@ -12381,7 +12381,7 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=141637"
     },
     "ibm:141838": {
-      "active": false,
+      "active": true,
       "category": "AI/ML",
       "closed": "2026-12-26",
       "company": "IBM",
@@ -12896,7 +12896,7 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=147695"
     },
     "ibm:148056": {
-      "active": false,
+      "active": true,
       "category": "AI/ML",
       "closed": "2026-12-26",
       "company": "IBM",
@@ -12960,9 +12960,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=148558"
     },
     "ibm:148574": {
-      "active": true,
+      "active": false,
       "category": "Data",
-      "closed": "2026-12-24",
+      "closed": "2026-12-26",
       "company": "IBM",
       "degrees": [],
       "external_id": "148574",
@@ -13386,7 +13386,7 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=150085"
     },
     "ibm:150358": {
-      "active": false,
+      "active": true,
       "category": "Data",
       "closed": "2026-12-26",
       "company": "IBM",
@@ -13539,9 +13539,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=150499"
     },
     "ibm:150500": {
-      "active": true,
+      "active": false,
       "category": "Software",
-      "closed": "2026-12-24",
+      "closed": "2026-12-26",
       "company": "IBM",
       "degrees": [],
       "external_id": "150500",
@@ -20445,7 +20445,7 @@
       "degrees": [],
       "external_id": "1970393556917519",
       "first_seen": "2026-07-09",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "locations": [
         "India, Multiple Locations, Multiple Locations"
       ],
@@ -20813,7 +20813,7 @@
       "degrees": [],
       "external_id": "1970393556972877",
       "first_seen": "2026-08-20",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "locations": [
         "Japan, Tokyo-to, Tokyo"
       ],
@@ -20936,7 +20936,7 @@
       ],
       "external_id": "1970393556982928",
       "first_seen": "2026-09-02",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "locations": [
         "United States, Washington, Redmond"
       ],
@@ -21004,7 +21004,7 @@
       ],
       "external_id": "1970393556986140",
       "first_seen": "2026-09-03",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "locations": [
         "United States, California, Mountain View",
         "United States, Washington, Redmond"
@@ -21262,7 +21262,7 @@
       "degrees": [],
       "external_id": "1970393557008574",
       "first_seen": "2026-09-26",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "locations": [
         "United States, Washington, Redmond"
       ],
@@ -21341,7 +21341,7 @@
       "degrees": [],
       "external_id": "1970393557022480",
       "first_seen": "2026-10-02",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "locations": [
         "United States, Washington, Redmond"
       ],
@@ -21516,7 +21516,7 @@
       "degrees": [],
       "external_id": "1970393557040333",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "locations": [
         "United States, Massachusetts, Cambridge"
       ],
@@ -21532,7 +21532,7 @@
       "degrees": [],
       "external_id": "1970393557040344",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "locations": [
         "United States, Washington, Redmond"
       ],
@@ -21547,7 +21547,7 @@
       "degrees": [],
       "external_id": "1970393557040502",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "locations": [
         "United States, Massachusetts, Cambridge",
         "United States, Washington, Redmond"
@@ -21563,7 +21563,7 @@
       "degrees": [],
       "external_id": "1970393557040927",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "locations": [
         "Canada, Qu\u00e9bec, Montreal"
       ],
@@ -21628,7 +21628,7 @@
       "degrees": [],
       "external_id": "1970393557041731",
       "first_seen": "2026-10-16",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "locations": [
         "United States, Washington, Redmond"
       ],
@@ -21643,7 +21643,7 @@
       "degrees": [],
       "external_id": "1970393557042145",
       "first_seen": "2026-10-16",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "locations": [
         "United States, Massachusetts, Cambridge",
         "United States, New York, New York"
@@ -21659,7 +21659,7 @@
       "degrees": [],
       "external_id": "1970393557042156",
       "first_seen": "2026-10-16",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "locations": [
         "United States, New York, New York",
         "United States, Washington, Redmond"
@@ -21710,7 +21710,7 @@
       "degrees": [],
       "external_id": "1970393557042488",
       "first_seen": "2026-10-18",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "locations": [
         "Israel, Tel Aviv, Herzliya"
       ],
@@ -21773,7 +21773,7 @@
       "degrees": [],
       "external_id": "1970393557043740",
       "first_seen": "2026-10-19",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "locations": [
         "United States, Washington, Redmond"
       ],
@@ -21788,7 +21788,7 @@
       "degrees": [],
       "external_id": "1970393557043754",
       "first_seen": "2026-10-19",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "locations": [
         "United States, Washington, Redmond"
       ],
@@ -21883,7 +21883,7 @@
       "degrees": [],
       "external_id": "1970393557049981",
       "first_seen": "2026-10-30",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "locations": [
         "United States, Washington, Redmond"
       ],
@@ -21914,7 +21914,7 @@
       "degrees": [],
       "external_id": "1970393557050150",
       "first_seen": "2026-10-30",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "locations": [
         "United States, Washington, Redmond"
       ],
@@ -21931,7 +21931,7 @@
       ],
       "external_id": "1970393557050154",
       "first_seen": "2026-10-30",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "locations": [
         "United States, Washington, Redmond"
       ],
@@ -21962,7 +21962,7 @@
       "degrees": [],
       "external_id": "1970393557054069",
       "first_seen": "2026-11-05",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "locations": [
         "United States, Washington, Redmond"
       ],
@@ -21977,7 +21977,7 @@
       "degrees": [],
       "external_id": "1970393557056017",
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "locations": [
         "United States, Massachusetts, Cambridge",
         "United States, New York, New York"
@@ -21993,7 +21993,7 @@
       "degrees": [],
       "external_id": "1970393557070079",
       "first_seen": "2026-11-12",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "locations": [
         "United States, Washington, Redmond"
       ],
@@ -22043,7 +22043,7 @@
       "degrees": [],
       "external_id": "1970393557073162",
       "first_seen": "2026-11-14",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "locations": [
         "Egypt, Cairo, Cairo"
       ],
@@ -22058,7 +22058,7 @@
       "degrees": [],
       "external_id": "1970393557073416",
       "first_seen": "2026-11-14",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "locations": [
         "United States, Washington, Redmond"
       ],
@@ -22073,7 +22073,7 @@
       "degrees": [],
       "external_id": "1970393557073455",
       "first_seen": "2026-11-14",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "locations": [
         "United States, Washington, Redmond"
       ],
@@ -22090,7 +22090,7 @@
       ],
       "external_id": "1970393557074642",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "locations": [
         "United States, Washington, Redmond"
       ],
@@ -22105,7 +22105,7 @@
       "degrees": [],
       "external_id": "1970393557075136",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "locations": [
         "United States, Washington, Redmond"
       ],
@@ -22120,7 +22120,7 @@
       "degrees": [],
       "external_id": "1970393557075140",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "locations": [
         "United States, Washington, Redmond"
       ],
@@ -22151,7 +22151,7 @@
       "degrees": [],
       "external_id": "1970393557075490",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "locations": [
         "United States, Washington, Redmond"
       ],
@@ -22166,7 +22166,7 @@
       "degrees": [],
       "external_id": "1970393557075527",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "locations": [
         "United States, Washington, Redmond"
       ],
@@ -22197,7 +22197,7 @@
       "degrees": [],
       "external_id": "1970393557076095",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "locations": [
         "United States, Washington, Redmond"
       ],
@@ -22212,7 +22212,7 @@
       "degrees": [],
       "external_id": "1970393557076142",
       "first_seen": "2026-11-22",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "locations": [
         "United States, California, Mountain View",
         "United States, Washington, Redmond"
@@ -22228,7 +22228,7 @@
       "degrees": [],
       "external_id": "1970393557076159",
       "first_seen": "2026-11-22",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "locations": [
         "United States, California, Mountain View",
         "United States, Washington, Redmond"
@@ -22244,7 +22244,7 @@
       "degrees": [],
       "external_id": "1970393557076203",
       "first_seen": "2026-11-22",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "locations": [
         "Canada, British Columbia, Vancouver"
       ],
@@ -22259,7 +22259,7 @@
       "degrees": [],
       "external_id": "1970393557076215",
       "first_seen": "2026-11-22",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "locations": [
         "United States, California, Mountain View",
         "United States, Washington, Redmond"
@@ -22275,7 +22275,7 @@
       "degrees": [],
       "external_id": "1970393557077583",
       "first_seen": "2026-11-22",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "locations": [
         "United States, Oregon, Hillsboro"
       ],
@@ -22306,7 +22306,7 @@
       "degrees": [],
       "external_id": "1970393557097217",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "locations": [
         "United States, Washington, Redmond"
       ],
@@ -22321,7 +22321,7 @@
       "degrees": [],
       "external_id": "1970393557106762",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "locations": [
         "United Kingdom, Cambridgeshire, Cambridge"
       ],
@@ -22353,7 +22353,7 @@
       "degrees": [],
       "external_id": "1970393557113289",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "locations": [
         "United States, Washington, Redmond"
       ],
@@ -22368,7 +22368,7 @@
       "degrees": [],
       "external_id": "1970393557114581",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "locations": [
         "United States, Washington, Redmond"
       ],
@@ -22399,7 +22399,7 @@
       "degrees": [],
       "external_id": "1970393557114605",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "locations": [
         "United States, Washington, Redmond"
       ],
@@ -22414,7 +22414,7 @@
       "degrees": [],
       "external_id": "1970393557114913",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "locations": [
         "United States, Washington, Redmond"
       ],
@@ -22429,7 +22429,7 @@
       "degrees": [],
       "external_id": "1970393557115280",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "locations": [
         "United States, Oregon, Hillsboro",
         "United States, Washington, Redmond"
@@ -22445,7 +22445,7 @@
       "degrees": [],
       "external_id": "1970393557132582",
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "locations": [
         "United States, California, Mountain View",
         "United States, Washington, Redmond"
@@ -22461,7 +22461,7 @@
       "degrees": [],
       "external_id": "1970393557138158",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "locations": [
         "United Kingdom, Cambridgeshire, Cambridge"
       ],
@@ -22476,7 +22476,7 @@
       "degrees": [],
       "external_id": "1970393557138162",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "locations": [
         "United Kingdom, Cambridgeshire, Cambridge"
       ],
@@ -22491,7 +22491,7 @@
       "degrees": [],
       "external_id": "1970393557138179",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "locations": [
         "United Kingdom, Cambridgeshire, Cambridge"
       ],
@@ -22506,7 +22506,7 @@
       "degrees": [],
       "external_id": "1970393557138196",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "locations": [
         "United States, California, Mountain View",
         "United States, Oregon, Hillsboro"
@@ -22522,7 +22522,7 @@
       "degrees": [],
       "external_id": "1970393557138795",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "locations": [
         "Spain, Barcelona, Barcelona"
       ],
@@ -22537,7 +22537,7 @@
       "degrees": [],
       "external_id": "1970393557138802",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "locations": [
         "United Kingdom, Cambridgeshire, Cambridge"
       ],
@@ -22552,7 +22552,7 @@
       "degrees": [],
       "external_id": "1970393557138809",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "locations": [
         "United Kingdom, Cambridgeshire, Cambridge"
       ],
@@ -22567,7 +22567,7 @@
       "degrees": [],
       "external_id": "1970393557138831",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "locations": [
         "United States, Washington, Redmond"
       ],
@@ -22582,7 +22582,7 @@
       "degrees": [],
       "external_id": "1970393557139312",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "locations": [
         "United States, Washington, Redmond"
       ],
@@ -22597,7 +22597,7 @@
       "degrees": [],
       "external_id": "1970393557139610",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "locations": [
         "United Kingdom, Cambridgeshire, Cambridge"
       ],
@@ -22612,7 +22612,7 @@
       "degrees": [],
       "external_id": "1970393557140133",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "locations": [
         "United Kingdom, Cambridgeshire, Cambridge"
       ],
@@ -22627,7 +22627,7 @@
       "degrees": [],
       "external_id": "1970393557140508",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "locations": [
         "United States, California, Mountain View",
         "United States, Washington, Redmond"
@@ -22643,7 +22643,7 @@
       "degrees": [],
       "external_id": "1970393557141753",
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "locations": [
         "United States, California, Mountain View",
         "United States, Washington, Redmond"
@@ -22659,7 +22659,7 @@
       "degrees": [],
       "external_id": "1970393557158988",
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "locations": [
         "United Kingdom, Cambridgeshire, Cambridge"
       ],
@@ -29810,5 +29810,5 @@
       "url": "https://wise.jobs/job/software-engineering-intern-in-london-jid-4355"
     }
   },
-  "updated_at": "2026-12-26T13:17:24Z"
+  "updated_at": "2026-12-26T18:59:54Z"
 }
