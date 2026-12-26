@@ -9300,14 +9300,14 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=128816"
     },
     "ibm:128818": {
-      "active": false,
+      "active": true,
       "category": "AI/ML",
       "closed": "2026-12-26",
       "company": "IBM",
       "degrees": [],
       "external_id": "128818",
       "first_seen": "2026-10-15",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "locations": [
         "Baton Rouge, United States"
       ],
@@ -10451,9 +10451,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=131816"
     },
     "ibm:131827": {
-      "active": true,
+      "active": false,
       "category": "AI/ML",
-      "closed": "2026-12-21",
+      "closed": "2026-12-26",
       "company": "IBM",
       "degrees": [],
       "external_id": "131827",
@@ -10933,9 +10933,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=133139"
     },
     "ibm:133140": {
-      "active": true,
+      "active": false,
       "category": "Software",
-      "closed": "2026-12-20",
+      "closed": "2026-12-26",
       "company": "IBM",
       "degrees": [],
       "external_id": "133140",
@@ -10949,9 +10949,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=133140"
     },
     "ibm:133145": {
-      "active": true,
+      "active": false,
       "category": "Backend/Infra",
-      "closed": "2026-12-20",
+      "closed": "2026-12-26",
       "company": "IBM",
       "degrees": [],
       "external_id": "133145",
@@ -12800,14 +12800,14 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=146960"
     },
     "ibm:146962": {
-      "active": false,
+      "active": true,
       "category": "AI/ML",
       "closed": "2026-12-26",
       "company": "IBM",
       "degrees": [],
       "external_id": "146962",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "locations": [
         "Bedford, Canada"
       ],
@@ -13024,9 +13024,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=148769"
     },
     "ibm:148799": {
-      "active": true,
+      "active": false,
       "category": "AI/ML",
-      "closed": "2026-12-25",
+      "closed": "2026-12-26",
       "company": "IBM",
       "degrees": [],
       "external_id": "148799",
@@ -13072,14 +13072,14 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=148860"
     },
     "ibm:148989": {
-      "active": false,
+      "active": true,
       "category": "Software",
       "closed": "2026-12-26",
       "company": "IBM",
       "degrees": [],
       "external_id": "148989",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "locations": [
         "Capital Federal, Argentina"
       ],
@@ -13088,9 +13088,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=148989"
     },
     "ibm:149047": {
-      "active": true,
+      "active": false,
       "category": "Software",
-      "closed": "2026-12-20",
+      "closed": "2026-12-26",
       "company": "IBM",
       "degrees": [],
       "external_id": "149047",
@@ -13339,8 +13339,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=149642"
     },
     "ibm:149681": {
-      "active": true,
+      "active": false,
       "category": "Data",
+      "closed": "2026-12-26",
       "company": "IBM",
       "degrees": [],
       "external_id": "149681",
@@ -13385,9 +13386,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=150085"
     },
     "ibm:150358": {
-      "active": true,
+      "active": false,
       "category": "Data",
-      "closed": "2026-12-19",
+      "closed": "2026-12-26",
       "company": "IBM",
       "degrees": [],
       "external_id": "150358",
@@ -13477,14 +13478,14 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=150495"
     },
     "ibm:150496": {
-      "active": false,
+      "active": true,
       "category": "Data",
       "closed": "2026-12-26",
       "company": "IBM",
       "degrees": [],
       "external_id": "150496",
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "locations": [
         "Giza, Egypt"
       ],
@@ -13614,14 +13615,14 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=150604"
     },
     "ibm:150810": {
-      "active": false,
+      "active": true,
       "category": "Data",
       "closed": "2026-12-26",
       "company": "IBM",
       "degrees": [],
       "external_id": "150810",
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "locations": [
         "PETALING JAYA, Malaysia"
       ],
@@ -29809,5 +29810,5 @@
       "url": "https://wise.jobs/job/software-engineering-intern-in-london-jid-4355"
     }
   },
-  "updated_at": "2026-12-26T00:09:05Z"
+  "updated_at": "2026-12-26T06:03:55Z"
 }
