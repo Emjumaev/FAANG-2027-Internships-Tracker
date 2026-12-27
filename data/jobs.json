@@ -9428,14 +9428,14 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=129258"
     },
     "ibm:129628": {
-      "active": false,
+      "active": true,
       "category": "AI/ML",
       "closed": "2026-12-26",
       "company": "IBM",
       "degrees": [],
       "external_id": "129628",
       "first_seen": "2026-10-15",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-27",
       "locations": [
         "Monroe, United States"
       ],
@@ -10547,14 +10547,14 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=132407"
     },
     "ibm:132416": {
-      "active": false,
+      "active": true,
       "category": "AI/ML",
       "closed": "2026-12-27",
       "company": "IBM",
       "degrees": [],
       "external_id": "132416",
       "first_seen": "2026-10-15",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-27",
       "locations": [
         "Yorktown Heights, United States"
       ],
@@ -10563,9 +10563,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=132416"
     },
     "ibm:132423": {
-      "active": true,
+      "active": false,
       "category": "AI/ML",
-      "closed": "2026-12-24",
+      "closed": "2026-12-27",
       "company": "IBM",
       "degrees": [],
       "external_id": "132423",
@@ -11157,9 +11157,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=134121"
     },
     "ibm:134130": {
-      "active": true,
+      "active": false,
       "category": "QA",
-      "closed": "2026-12-24",
+      "closed": "2026-12-27",
       "company": "IBM",
       "degrees": [],
       "external_id": "134130",
@@ -12960,14 +12960,14 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=148558"
     },
     "ibm:148574": {
-      "active": false,
+      "active": true,
       "category": "Data",
       "closed": "2026-12-27",
       "company": "IBM",
       "degrees": [],
       "external_id": "148574",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-27",
       "locations": [
         "Toronto, Canada"
       ],
@@ -13447,14 +13447,14 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=150470"
     },
     "ibm:150491": {
-      "active": false,
+      "active": true,
       "category": "Software",
       "closed": "2026-12-26",
       "company": "IBM",
       "degrees": [],
       "external_id": "150491",
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-27",
       "locations": [
         "Giza, Egypt"
       ],
@@ -13539,14 +13539,14 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=150499"
     },
     "ibm:150500": {
-      "active": false,
+      "active": true,
       "category": "Software",
       "closed": "2026-12-26",
       "company": "IBM",
       "degrees": [],
       "external_id": "150500",
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-27",
       "locations": [
         "Giza, Egypt"
       ],
@@ -13615,14 +13615,14 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=150604"
     },
     "ibm:150810": {
-      "active": false,
+      "active": true,
       "category": "Data",
       "closed": "2026-12-27",
       "company": "IBM",
       "degrees": [],
       "external_id": "150810",
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-27",
       "locations": [
         "PETALING JAYA, Malaysia"
       ],
@@ -27008,7 +27008,7 @@
       "locations": [
         "Singapore - Singapore"
       ],
-      "posted": "2026-12-16",
+      "posted": "2026-12-15",
       "title": "Summer 2027 Intern - AI Research",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Singapore---Singapore/XMLNAME-2025-PhD-Intern---AI-Research--Singapore_JR267880-2"
     },
@@ -27133,7 +27133,7 @@
       "locations": [
         "2 Locations"
       ],
-      "posted": "2026-12-11",
+      "posted": "2026-12-10",
       "title": "Summer 2027 Intern - DevOps Engineer - Security & Government",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---DevOps-Engineer---Security---Government_JR364927-2"
     },
@@ -29810,5 +29810,5 @@
       "url": "https://wise.jobs/job/software-engineering-intern-in-london-jid-4355"
     }
   },
-  "updated_at": "2026-12-27T05:56:08Z"
+  "updated_at": "2026-12-27T13:30:14Z"
 }
