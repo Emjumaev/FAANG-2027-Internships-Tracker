@@ -7,7 +7,7 @@ GitHub Actions.
 
 🌐 **Check out the web version of the project: [emjumaev.github.io/FAANG-2027-Internships-Tracker](https://emjumaev.github.io/FAANG-2027-Internships-Tracker/)**
 
-> 🕐 Last updated: **2026-12-27 13:30:14 UTC** · 📌 **807** open internships
+> 🕐 Last updated: **2026-12-27 19:00:49 UTC** · 📌 **802** open internships
 > · 🆕 = added in the last 7 days · 🎓 Degree = BS / MS / PhD when the
 > title names one (— = not specified, usually open to all levels)
 
@@ -35,7 +35,7 @@ GitHub Actions.
 | GitHub | — |
 | [Google](#google) | 17 |
 | [Hudson River Trading](#hudson-river-trading) | 2 |
-| [IBM](#ibm) | 85 |
+| [IBM](#ibm) | 80 |
 | [Intel](#intel) | 39 |
 | [Jane Street](#jane-street) | 18 |
 | [Lyft](#lyft) | 9 |
@@ -370,7 +370,6 @@ GitHub Actions.
 | [Quality Engineer-Automation](https://careers.ibm.com/careers/JobDetail?jobId=150497) 🆕 | QA | — | Giza, Egypt | — |
 | [Quality Engineer-Automation](https://careers.ibm.com/careers/JobDetail?jobId=150498) 🆕 | QA | — | Giza, Egypt | — |
 | [Quality Engineer-Automation](https://careers.ibm.com/careers/JobDetail?jobId=150499) 🆕 | QA | — | Giza, Egypt | — |
-| [Data Engineering Internship](https://careers.ibm.com/careers/JobDetail?jobId=149642) 🆕 | Data | — | Casablanca, Morocco | — |
 | [Data Engineer-Data Warehouse](https://careers.ibm.com/careers/JobDetail?jobId=150496) 🆕 | Data | — | Giza, Egypt | — |
 | [Application Developer-SAP UX](https://careers.ibm.com/careers/JobDetail?jobId=150495) 🆕 | Software | — | Giza, Egypt | — |
 | [Application Developer-SAP ABAP](https://careers.ibm.com/careers/JobDetail?jobId=150500) 🆕 | Software | — | Giza, Egypt | — |
@@ -387,6 +386,7 @@ GitHub Actions.
 | [Site Reliability Engineer Professional - Internship](https://careers.ibm.com/careers/JobDetail?jobId=150085) 🆕 | Backend/Infra | — | Heredia, Costa Rica | — |
 | [IBM Internship: Full-Stack Developer - Composable Commerce](https://careers.ibm.com/careers/JobDetail?jobId=149115) 🆕 | Software | — | Multiple Cities | — |
 | [Data Engineering Internship](https://careers.ibm.com/careers/JobDetail?jobId=149636) 🆕 | Data | — | Casablanca, Morocco | — |
+| [Data Engineering Internship](https://careers.ibm.com/careers/JobDetail?jobId=149681) 🆕 | Data | — | Casablanca, Morocco | — |
 | [Intern SAP AI and Process Automation Specialist – 2027](https://careers.ibm.com/careers/JobDetail?jobId=146962) | AI/ML | — | Bedford, Canada | — |
 | [X-Force Red Penetration Testing Intern (May 2027 - 4 months)](https://careers.ibm.com/careers/JobDetail?jobId=149346) | Security | — | Toronto, Canada | — |
 | [Microsoft Agentic AI Engineer Intern (May 2027 - 4 Months)](https://careers.ibm.com/careers/JobDetail?jobId=148595) | AI/ML | — | Toronto, Canada | — |
@@ -398,11 +398,8 @@ GitHub Actions.
 | [Federal Developer Intern, Software Engineering (May 2027 - 4 Months)](https://careers.ibm.com/careers/JobDetail?jobId=148558) | Software | — | Ottawa, Canada | — |
 | [Data Services Developer Intern (May 2027 - 8 Months)](https://careers.ibm.com/careers/JobDetail?jobId=148465) | Data | — | Toronto, Canada | — |
 | [Data Services Consultant Intern (May 2027 - 8 Months)](https://careers.ibm.com/careers/JobDetail?jobId=148574) | Data | — | Toronto, Canada | — |
-| [Cyber Security Consultant Intern (May 2027 - 12 Months)](https://careers.ibm.com/careers/JobDetail?jobId=149511) | Security | — | Toronto, Canada | — |
-| [Customer Experience Developer Intern (May 2027 - 4 Months)](https://careers.ibm.com/careers/JobDetail?jobId=149047) | Software | — | Toronto, Canada | — |
 | [Application Modernization Developer Intern / Stagiaire Développeur en Modernisation d’Applications](https://careers.ibm.com/careers/JobDetail?jobId=148769) | Software | — | Multiple Cities | — |
 | [AI & Automation Data Scientist Intern (May 2027 - 4 months)](https://careers.ibm.com/careers/JobDetail?jobId=149509) | AI/ML | — | Toronto, Canada | — |
-| [AI & Automation Consultant Intern / Stagiaire conseiller en IA et automatisation](https://careers.ibm.com/careers/JobDetail?jobId=148799) | AI/ML | — | Multiple Cities | — |
 | [Student Application Developer-SAP ABAP](https://careers.ibm.com/careers/JobDetail?jobId=148708) | Software | — | Ciudad Autónoma De Buenos Aires, Argentina | — |
 | [Student Application Developer-SAP ABAP](https://careers.ibm.com/careers/JobDetail?jobId=148989) | Software | — | Capital Federal, Argentina | — |
 | [Pasante de Automatización de Pruebas QA/Test Developer](https://careers.ibm.com/careers/JobDetail?jobId=149515) | QA | — | GUADALAJARA, Mexico | — |
@@ -421,15 +418,13 @@ GitHub Actions.
 | [Application Developer-Cloud FullStack Intern](https://careers.ibm.com/careers/JobDetail?jobId=140154) | Backend/Infra | — | BANGKOK, Thailand | — |
 | [Software and Go-To-Market Strategy Summer Intern](https://careers.ibm.com/careers/JobDetail?jobId=138967) | Software | — | Cambridge, United States | — |
 | [Quantum Network Engineer Intern 2027](https://careers.ibm.com/careers/JobDetail?jobId=133470) | Backend/Infra | — | Yorktown Heights, United States | — |
-| [Praktikum – Firmware Development, Test Analytics & Firmware Tooling (f/m/x)](https://careers.ibm.com/careers/JobDetail?jobId=137019) | Data | — | Ehningen, Germany | — |
+| [Quantum Hardware Test Engineering Intern 2027](https://careers.ibm.com/careers/JobDetail?jobId=134130) | QA | — | Poughkeepsie, United States | — |
 | [[AI Foundation]Research Student Intern](https://careers.ibm.com/careers/JobDetail?jobId=131649) | AI/ML | — | Tokyo, Japan | — |
 | [Software Developer Intern 2027](https://careers.ibm.com/careers/JobDetail?jobId=128497) | Software | — | Multiple Cities | — |
 | [Research Intern — AI and Quantum Algorithms for Optimization 2027](https://careers.ibm.com/careers/JobDetail?jobId=132434) | AI/ML | — | Yorktown Heights, United States | — |
 | [Research Intern 2027 (3 months)  - Security & Privacy](https://careers.ibm.com/careers/JobDetail?jobId=134827) | Security | — | Dublin, Ireland | — |
 | [Quantum Data Scientist Intern - 2027](https://careers.ibm.com/careers/JobDetail?jobId=132776) | Data | — | Yorktown Heights, United States | — |
 | [Quantum Data Analyst Intern 2027](https://careers.ibm.com/careers/JobDetail?jobId=132431) | Data | — | Multiple Cities | — |
-| [Quantum Control Systems FPGA Developer Internship 2027](https://careers.ibm.com/careers/JobDetail?jobId=133140) | Software | — | Yorktown Heights, United States | — |
-| [Quantum Control Distributed Runtime Internship 2027](https://careers.ibm.com/careers/JobDetail?jobId=133145) | Backend/Infra | — | Multiple Cities | — |
 | [Quantum Algorithms and Quantum Machine Learning Intern 2027](https://careers.ibm.com/careers/JobDetail?jobId=132433) | AI/ML | — | Chicago, United States | — |
 | [Power Firmware Developer Intern - Rochester, MN & Austin, TX - 2027](https://careers.ibm.com/careers/JobDetail?jobId=130788) | Backend/Infra | — | Multiple Cities | — |
 | [Microarchitecture / Software Intern  2027 - AI Accelerators Research](https://careers.ibm.com/careers/JobDetail?jobId=132416) | AI/ML | — | Yorktown Heights, United States | — |
@@ -447,8 +442,8 @@ GitHub Actions.
 | [Back End Developer Intern - NY POK JO - 2027](https://careers.ibm.com/careers/JobDetail?jobId=137086) | Backend/Infra | — | Poughkeepsie, United States | — |
 | [Back End Developer Intern - NY POK CC - 2027](https://careers.ibm.com/careers/JobDetail?jobId=137095) | Backend/Infra | — | Poughkeepsie, United States | — |
 | [AI-Native Security Research Intern 2027](https://careers.ibm.com/careers/JobDetail?jobId=132704) | Security | — | Yorktown Heights, United States | — |
-| [AI-First Transformation – Strategy Consultant Intern](https://careers.ibm.com/careers/JobDetail?jobId=133909) | AI/ML | — | New York, United States | — |
 | [AI Software Engineer Intern 2027](https://careers.ibm.com/careers/JobDetail?jobId=137214) | AI/ML | — | Multiple Cities | — |
+| [AI Native Systems Research Scientist Intern 2027](https://careers.ibm.com/careers/JobDetail?jobId=132423) | AI/ML | — | Yorktown Heights, United States | — |
 | [AI Native Hardware & Software Codesign internship 2027](https://careers.ibm.com/careers/JobDetail?jobId=132725) | AI/ML | — | Multiple Cities | — |
 | [AI Foundations - Software Engineer - Research Internship 2027](https://careers.ibm.com/careers/JobDetail?jobId=131307) | AI/ML | — | Multiple Cities | — |
 | [AI Foundations - Research Scientist - Research Internship - 2027](https://careers.ibm.com/careers/JobDetail?jobId=131827) | AI/ML | — | Multiple Cities | — |
