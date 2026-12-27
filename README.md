@@ -7,7 +7,7 @@ GitHub Actions.
 
 🌐 **Check out the web version of the project: [emjumaev.github.io/FAANG-2027-Internships-Tracker](https://emjumaev.github.io/FAANG-2027-Internships-Tracker/)**
 
-> 🕐 Last updated: **2026-12-26 23:48:06 UTC** · 📌 **803** open internships
+> 🕐 Last updated: **2026-12-27 05:56:08 UTC** · 📌 **803** open internships
 > · 🆕 = added in the last 7 days · 🎓 Degree = BS / MS / PhD when the
 > title names one (— = not specified, usually open to all levels)
 
@@ -379,21 +379,21 @@ GitHub Actions.
 | [TSE México Practicante de Desarrollo Back-End](https://careers.ibm.com/careers/JobDetail?jobId=150415) 🆕 | Backend/Infra | — | GUADALAJARA, Mexico | — |
 | [Site Reliability Engineer Intern](https://careers.ibm.com/careers/JobDetail?jobId=150469) 🆕 | Backend/Infra | — | GUADALAJARA, Mexico | — |
 | [IBM Internship Azure Cloud Developer with French or German language](https://careers.ibm.com/careers/JobDetail?jobId=150604) 🆕 | Backend/Infra | — | Brasov, Romania | — |
-| [Data Scientist-Advanced Analytics Intern](https://careers.ibm.com/careers/JobDetail?jobId=150810) 🆕 | Data | — | PETALING JAYA, Malaysia | — |
 | [Site Reliability Intern](https://careers.ibm.com/careers/JobDetail?jobId=150470) 🆕 | Backend/Infra | — | GUADALAJARA, Mexico | — |
 | [Intern Quality Engineer – Software Testing and Automation – 2027](https://careers.ibm.com/careers/JobDetail?jobId=146957) 🆕 | QA | — | Bedford, Canada | — |
 | [Site Reliability Engineer Professional - Internship](https://careers.ibm.com/careers/JobDetail?jobId=150085) 🆕 | Backend/Infra | — | Heredia, Costa Rica | — |
 | [IBM Internship: Full-Stack Developer - Composable Commerce](https://careers.ibm.com/careers/JobDetail?jobId=149115) 🆕 | Software | — | Multiple Cities | — |
 | [Data Engineering Internship](https://careers.ibm.com/careers/JobDetail?jobId=149636) 🆕 | Data | — | Casablanca, Morocco | — |
-| [Intern SAP AI and Process Automation Specialist – 2027](https://careers.ibm.com/careers/JobDetail?jobId=146962) 🆕 | AI/ML | — | Bedford, Canada | — |
+| [Intern SAP AI and Process Automation Specialist – 2027](https://careers.ibm.com/careers/JobDetail?jobId=146962) | AI/ML | — | Bedford, Canada | — |
 | [X-Force Red Penetration Testing Intern (May 2027 - 4 months)](https://careers.ibm.com/careers/JobDetail?jobId=149346) | Security | — | Toronto, Canada | — |
 | [Microsoft Agentic AI Engineer Intern (May 2027 - 4 Months)](https://careers.ibm.com/careers/JobDetail?jobId=148595) | AI/ML | — | Toronto, Canada | — |
+| [Low-Latency Query Processing on Fresh Data for Agentic Workloads](https://careers.ibm.com/careers/JobDetail?jobId=150358) | Data | — | Rueschlikon, Switzerland | — |
 | [Intern Oracle HCM Cloud Specialist – 2027](https://careers.ibm.com/careers/JobDetail?jobId=149332) | Backend/Infra | — | Bedford, Canada | — |
+| [Intern Applied AI Specialist – Front-End Development – 2027](https://careers.ibm.com/careers/JobDetail?jobId=148056) | AI/ML | — | Bedford, Canada | — |
 | [Intern Applied AI Specialist – Cloud Full Stack Development – 2027](https://careers.ibm.com/careers/JobDetail?jobId=146960) | AI/ML | — | Bedford, Canada | — |
 | [Intern Application Developer – Contact Centre Solutions – 2027](https://careers.ibm.com/careers/JobDetail?jobId=149354) | Software | — | Bedford, Canada | — |
 | [Federal Developer Intern, Software Engineering (May 2027 - 4 Months)](https://careers.ibm.com/careers/JobDetail?jobId=148558) | Software | — | Ottawa, Canada | — |
 | [Data Services Developer Intern (May 2027 - 8 Months)](https://careers.ibm.com/careers/JobDetail?jobId=148465) | Data | — | Toronto, Canada | — |
-| [Data Services Consultant Intern (May 2027 - 8 Months)](https://careers.ibm.com/careers/JobDetail?jobId=148574) | Data | — | Toronto, Canada | — |
 | [Cyber Security Consultant Intern (May 2027 - 12 Months)](https://careers.ibm.com/careers/JobDetail?jobId=149511) | Security | — | Toronto, Canada | — |
 | [Customer Experience Developer Intern (May 2027 - 4 Months)](https://careers.ibm.com/careers/JobDetail?jobId=149047) | Software | — | Toronto, Canada | — |
 | [Application Modernization Developer Intern / Stagiaire Développeur en Modernisation d’Applications](https://careers.ibm.com/careers/JobDetail?jobId=148769) | Software | — | Multiple Cities | — |
@@ -412,6 +412,7 @@ GitHub Actions.
 | [[AI Native Systems] Research Student Intern](https://careers.ibm.com/careers/JobDetail?jobId=145719) | AI/ML | — | Tokyo, Japan | — |
 | [Hardware Developer Intern - Austin, TX - 2027](https://careers.ibm.com/careers/JobDetail?jobId=130094) | Software | — | Austin, United States | — |
 | [Technical Consultant-Cloud Platform Engineering Services](https://careers.ibm.com/careers/JobDetail?jobId=139034) | Backend/Infra | — | Singapore, Singapore | — |
+| [LLM Adapters for Agentic Workflows- MSC/PHD Student Position- Research Lab](https://careers.ibm.com/careers/JobDetail?jobId=141838) | AI/ML | MS/PhD | Be'Er Sheva, Israel | — |
 | [Applied AI Specialist-Cloud FullStack Intern](https://careers.ibm.com/careers/JobDetail?jobId=140053) | AI/ML | — | Singapore, Singapore | — |
 | [Application Developer-Cloud FullStack Intern](https://careers.ibm.com/careers/JobDetail?jobId=140154) | Backend/Infra | — | BANGKOK, Thailand | — |
 | [Software and Go-To-Market Strategy Summer Intern](https://careers.ibm.com/careers/JobDetail?jobId=138967) | Software | — | Cambridge, United States | — |
@@ -428,7 +429,6 @@ GitHub Actions.
 | [Quantum Control Distributed Runtime Internship 2027](https://careers.ibm.com/careers/JobDetail?jobId=133145) | Backend/Infra | — | Multiple Cities | — |
 | [Quantum Algorithms and Quantum Machine Learning Intern 2027](https://careers.ibm.com/careers/JobDetail?jobId=132433) | AI/ML | — | Chicago, United States | — |
 | [Power Firmware Developer Intern - Rochester, MN & Austin, TX - 2027](https://careers.ibm.com/careers/JobDetail?jobId=130788) | Backend/Infra | — | Multiple Cities | — |
-| [Microarchitecture / Software Intern  2027 - AI Accelerators Research](https://careers.ibm.com/careers/JobDetail?jobId=132416) | AI/ML | — | Yorktown Heights, United States | — |
 | [Master@IBM Werkstudent - Software Developer (f/m/x)](https://careers.ibm.com/careers/JobDetail?jobId=135456) | Software | MS | Ehningen, Germany | — |
 | [Internship - Software Developer (f/m/x)](https://careers.ibm.com/careers/JobDetail?jobId=135502) | Software | — | Ehningen, Germany | — |
 | [Intern Data Engineers - AI & Analytics - 2027](https://careers.ibm.com/careers/JobDetail?jobId=128818) | AI/ML | — | Baton Rouge, United States | — |
@@ -951,8 +951,8 @@ GitHub Actions.
 
 | Role | Category | Degree | Location | Posted | First seen |
 |---|---|---|---|---|---|
-| [Summer 2027 Intern - AI Research](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Singapore---Singapore/XMLNAME-2025-PhD-Intern---AI-Research--Singapore_JR267880-2) | AI/ML | — | Singapore - Singapore | 2026-12-15 |
-| [Summer 2027 Intern - DevOps Engineer - Security & Government](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---DevOps-Engineer---Security---Government_JR364927-2) | Security | — | 2 Locations | 2026-12-10 |
+| [Summer 2027 Intern - AI Research](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Singapore---Singapore/XMLNAME-2025-PhD-Intern---AI-Research--Singapore_JR267880-2) | AI/ML | — | Singapore - Singapore | 2026-12-16 |
+| [Summer 2027 Intern - DevOps Engineer - Security & Government](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---DevOps-Engineer---Security---Government_JR364927-2) | Security | — | 2 Locations | 2026-12-11 |
 | [Summer 2027 Intern - AI Research Incubator](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---Palo-Alto/Summer-2027-Intern---AI-Foundry-Incubation_JR366655) | AI/ML | — | 2 Locations | 2026-11-11 |
 | [Summer 2027 Intern - Software Engineer (Security/Government)](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Software-Engineer--Security-Government-_JR364911-1) | Security | — | 2 Locations | 2026-10-30 |
 | [Summer 2027 Intern - AI Research](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---Palo-Alto/Summer-2027-Intern---AI-Research_JR365111-1) | AI/ML | — | California - Palo Alto | 2026-10-20 |
