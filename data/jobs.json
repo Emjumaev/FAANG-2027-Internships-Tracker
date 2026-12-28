@@ -1515,6 +1515,21 @@
       "title": "Software Development Engineer Intern, Amazon Leo - Summer 2027 (USA)",
       "url": "https://www.amazon.jobs/en/jobs/10559762/software-development-engineer-intern-amazon-leo-summer-2027-usa"
     },
+    "amazon:10563243": {
+      "active": true,
+      "category": "Backend/Infra",
+      "company": "Amazon",
+      "degrees": [],
+      "external_id": "10563243",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "locations": [
+        "Mumbai, Maharashtra, IND"
+      ],
+      "posted": "2026-12-28",
+      "title": "Technical Infrastructure Program Manager Intern",
+      "url": "https://www.amazon.jobs/en/jobs/10563243/technical-infrastructure-program-manager-intern"
+    },
     "amazon:10564585": {
       "active": true,
       "category": "AI/ML",
@@ -10148,16 +10163,16 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=130927"
     },
     "ibm:130928": {
-      "active": false,
+      "active": true,
       "category": "Software",
       "closed": "2026-11-03",
       "company": "IBM",
       "degrees": [],
       "external_id": "130928",
       "first_seen": "2026-10-30",
-      "last_seen": "2026-11-03",
+      "last_seen": "2026-12-28",
       "locations": [
-        "TUCSON, United States"
+        "Tucson, United States"
       ],
       "posted": null,
       "title": "Hardware Developer Intern 2027 -Tucson, AZ",
@@ -11559,14 +11574,14 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=136983"
     },
     "ibm:137019": {
-      "active": false,
+      "active": true,
       "category": "Data",
       "closed": "2026-12-27",
       "company": "IBM",
       "degrees": [],
       "external_id": "137019",
       "first_seen": "2026-10-16",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "locations": [
         "Ehningen, Germany"
       ],
@@ -11915,7 +11930,7 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=138776"
     },
     "ibm:138790": {
-      "active": false,
+      "active": true,
       "category": "Backend/Infra",
       "closed": "2026-12-08",
       "company": "IBM",
@@ -11924,7 +11939,7 @@
       ],
       "external_id": "138790",
       "first_seen": "2026-11-02",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-28",
       "locations": [
         "Ehningen, Germany"
       ],
@@ -12992,9 +13007,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=148595"
     },
     "ibm:148708": {
-      "active": true,
+      "active": false,
       "category": "Software",
-      "closed": "2026-12-23",
+      "closed": "2026-12-28",
       "company": "IBM",
       "degrees": [],
       "external_id": "148708",
@@ -13072,7 +13087,7 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=148860"
     },
     "ibm:148989": {
-      "active": true,
+      "active": false,
       "category": "Software",
       "closed": "2026-12-28",
       "company": "IBM",
@@ -13310,8 +13325,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=149515"
     },
     "ibm:149636": {
-      "active": true,
+      "active": false,
       "category": "Data",
+      "closed": "2026-12-28",
       "company": "IBM",
       "degrees": [],
       "external_id": "149636",
@@ -13341,9 +13357,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=149642"
     },
     "ibm:149681": {
-      "active": true,
+      "active": false,
       "category": "Data",
-      "closed": "2026-12-26",
+      "closed": "2026-12-28",
       "company": "IBM",
       "degrees": [],
       "external_id": "149681",
@@ -13449,9 +13465,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=150470"
     },
     "ibm:150491": {
-      "active": true,
+      "active": false,
       "category": "Software",
-      "closed": "2026-12-26",
+      "closed": "2026-12-28",
       "company": "IBM",
       "degrees": [],
       "external_id": "150491",
@@ -13465,8 +13481,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=150491"
     },
     "ibm:150495": {
-      "active": true,
+      "active": false,
       "category": "Software",
+      "closed": "2026-12-28",
       "company": "IBM",
       "degrees": [],
       "external_id": "150495",
@@ -13480,9 +13497,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=150495"
     },
     "ibm:150496": {
-      "active": true,
+      "active": false,
       "category": "Data",
-      "closed": "2026-12-26",
+      "closed": "2026-12-28",
       "company": "IBM",
       "degrees": [],
       "external_id": "150496",
@@ -13541,9 +13558,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=150499"
     },
     "ibm:150500": {
-      "active": true,
+      "active": false,
       "category": "Software",
-      "closed": "2026-12-26",
+      "closed": "2026-12-28",
       "company": "IBM",
       "degrees": [],
       "external_id": "150500",
@@ -13557,8 +13574,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=150500"
     },
     "ibm:150501": {
-      "active": true,
+      "active": false,
       "category": "Software",
+      "closed": "2026-12-28",
       "company": "IBM",
       "degrees": [],
       "external_id": "150501",
@@ -13572,8 +13590,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=150501"
     },
     "ibm:150502": {
-      "active": true,
+      "active": false,
       "category": "Software",
+      "closed": "2026-12-28",
       "company": "IBM",
       "degrees": [],
       "external_id": "150502",
@@ -13587,8 +13606,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=150502"
     },
     "ibm:150503": {
-      "active": true,
+      "active": false,
       "category": "Software",
+      "closed": "2026-12-28",
       "company": "IBM",
       "degrees": [],
       "external_id": "150503",
@@ -13600,6 +13620,21 @@
       "posted": null,
       "title": "Application Developer-SAP ABAP",
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=150503"
+    },
+    "ibm:150602": {
+      "active": true,
+      "category": "Backend/Infra",
+      "company": "IBM",
+      "degrees": [],
+      "external_id": "150602",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "locations": [
+        "Bucharest, Romania"
+      ],
+      "posted": null,
+      "title": "IBM internship Azure Cloud Developer with French or German language",
+      "url": "https://careers.ibm.com/careers/JobDetail?jobId=150602"
     },
     "ibm:150604": {
       "active": true,
@@ -22737,8 +22772,9 @@
       "url": "https://www.mongodb.com/careers/job/?gh_jid=8346138"
     },
     "mongodb:8462940": {
-      "active": true,
+      "active": false,
       "category": "AI/ML",
+      "closed": "2026-12-28",
       "company": "MongoDB",
       "degrees": [],
       "external_id": "8462940",
@@ -26419,8 +26455,9 @@
       "url": "https://careers.oracle.com/jobs/#en/sites/jobsearch/job/353769"
     },
     "oracle:354943": {
-      "active": true,
+      "active": false,
       "category": "Backend/Infra",
+      "closed": "2026-12-28",
       "company": "Oracle",
       "degrees": [],
       "external_id": "354943",
@@ -27012,7 +27049,7 @@
       "locations": [
         "Singapore - Singapore"
       ],
-      "posted": "2026-12-16",
+      "posted": "2026-12-15",
       "title": "Summer 2027 Intern - AI Research",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Singapore---Singapore/XMLNAME-2025-PhD-Intern---AI-Research--Singapore_JR267880-2"
     },
@@ -27137,7 +27174,7 @@
       "locations": [
         "2 Locations"
       ],
-      "posted": "2026-12-11",
+      "posted": "2026-12-10",
       "title": "Summer 2027 Intern - DevOps Engineer - Security & Government",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---DevOps-Engineer---Security---Government_JR364927-2"
     },
@@ -29587,8 +29624,9 @@
       "url": "https://careers.withwaymo.com/jobs?gh_jid=8337719"
     },
     "waymo:8350832": {
-      "active": true,
+      "active": false,
       "category": "Software",
+      "closed": "2026-12-28",
       "company": "Waymo",
       "degrees": [
         "BS",
@@ -29814,5 +29852,5 @@
       "url": "https://wise.jobs/job/software-engineering-intern-in-london-jid-4355"
     }
   },
-  "updated_at": "2026-12-28T06:49:20Z"
+  "updated_at": "2026-12-28T19:12:28Z"
 }
