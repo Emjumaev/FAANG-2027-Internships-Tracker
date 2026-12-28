@@ -9300,14 +9300,14 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=128816"
     },
     "ibm:128818": {
-      "active": false,
+      "active": true,
       "category": "AI/ML",
       "closed": "2026-12-28",
       "company": "IBM",
       "degrees": [],
       "external_id": "128818",
       "first_seen": "2026-10-15",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "locations": [
         "Baton Rouge, United States"
       ],
@@ -10933,9 +10933,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=133139"
     },
     "ibm:133140": {
-      "active": true,
+      "active": false,
       "category": "Software",
-      "closed": "2026-12-27",
+      "closed": "2026-12-28",
       "company": "IBM",
       "degrees": [],
       "external_id": "133140",
@@ -10949,9 +10949,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=133140"
     },
     "ibm:133145": {
-      "active": true,
+      "active": false,
       "category": "Backend/Infra",
-      "closed": "2026-12-27",
+      "closed": "2026-12-28",
       "company": "IBM",
       "degrees": [],
       "external_id": "133145",
@@ -13024,9 +13024,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=148769"
     },
     "ibm:148799": {
-      "active": true,
+      "active": false,
       "category": "AI/ML",
-      "closed": "2026-12-27",
+      "closed": "2026-12-28",
       "company": "IBM",
       "degrees": [],
       "external_id": "148799",
@@ -13072,14 +13072,14 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=148860"
     },
     "ibm:148989": {
-      "active": false,
+      "active": true,
       "category": "Software",
       "closed": "2026-12-28",
       "company": "IBM",
       "degrees": [],
       "external_id": "148989",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "locations": [
         "Capital Federal, Argentina"
       ],
@@ -13088,9 +13088,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=148989"
     },
     "ibm:149047": {
-      "active": true,
+      "active": false,
       "category": "Software",
-      "closed": "2026-12-27",
+      "closed": "2026-12-28",
       "company": "IBM",
       "degrees": [],
       "external_id": "149047",
@@ -13617,14 +13617,14 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=150604"
     },
     "ibm:150810": {
-      "active": false,
+      "active": true,
       "category": "Data",
       "closed": "2026-12-28",
       "company": "IBM",
       "degrees": [],
       "external_id": "150810",
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "locations": [
         "PETALING JAYA, Malaysia"
       ],
@@ -19440,8 +19440,9 @@
       "url": "https://www.metacareers.com/jobs/2637905303337145"
     },
     "meta:2690374264750493": {
-      "active": true,
+      "active": false,
       "category": "AI/ML",
+      "closed": "2026-12-28",
       "company": "Meta",
       "degrees": [
         "PhD"
@@ -27011,7 +27012,7 @@
       "locations": [
         "Singapore - Singapore"
       ],
-      "posted": "2026-12-15",
+      "posted": "2026-12-16",
       "title": "Summer 2027 Intern - AI Research",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Singapore---Singapore/XMLNAME-2025-PhD-Intern---AI-Research--Singapore_JR267880-2"
     },
@@ -27136,7 +27137,7 @@
       "locations": [
         "2 Locations"
       ],
-      "posted": "2026-12-10",
+      "posted": "2026-12-11",
       "title": "Summer 2027 Intern - DevOps Engineer - Security & Government",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---DevOps-Engineer---Security---Government_JR364927-2"
     },
@@ -29813,5 +29814,5 @@
       "url": "https://wise.jobs/job/software-engineering-intern-in-london-jid-4355"
     }
   },
-  "updated_at": "2026-12-28T00:03:40Z"
+  "updated_at": "2026-12-28T06:49:20Z"
 }
