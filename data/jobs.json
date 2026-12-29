@@ -9347,7 +9347,7 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=128823"
     },
     "ibm:128824": {
-      "active": false,
+      "active": true,
       "category": "Data",
       "closed": "2026-12-29",
       "company": "IBM",
@@ -9443,9 +9443,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=129258"
     },
     "ibm:129628": {
-      "active": true,
+      "active": false,
       "category": "AI/ML",
-      "closed": "2026-12-26",
+      "closed": "2026-12-29",
       "company": "IBM",
       "degrees": [],
       "external_id": "129628",
@@ -10562,9 +10562,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=132407"
     },
     "ibm:132416": {
-      "active": true,
+      "active": false,
       "category": "AI/ML",
-      "closed": "2026-12-27",
+      "closed": "2026-12-29",
       "company": "IBM",
       "degrees": [],
       "external_id": "132416",
@@ -11930,9 +11930,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=138776"
     },
     "ibm:138790": {
-      "active": true,
+      "active": false,
       "category": "Backend/Infra",
-      "closed": "2026-12-08",
+      "closed": "2026-12-29",
       "company": "IBM",
       "degrees": [
         "MS"
@@ -12173,9 +12173,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=140069"
     },
     "ibm:140091": {
-      "active": true,
+      "active": false,
       "category": "Software",
-      "closed": "2026-12-22",
+      "closed": "2026-12-29",
       "company": "IBM",
       "degrees": [],
       "external_id": "140091",
@@ -12975,9 +12975,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=148558"
     },
     "ibm:148574": {
-      "active": true,
+      "active": false,
       "category": "Data",
-      "closed": "2026-12-27",
+      "closed": "2026-12-29",
       "company": "IBM",
       "degrees": [],
       "external_id": "148574",
@@ -13667,6 +13667,21 @@
       "title": "Data Scientist-Advanced Analytics Intern",
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=150810"
     },
+    "ibm:151006": {
+      "active": true,
+      "category": "Security",
+      "company": "IBM",
+      "degrees": [],
+      "external_id": "151006",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "locations": [
+        "Ciudad Aut\u00f3noma De Buenos Aires, Argentina"
+      ],
+      "posted": null,
+      "title": "Package Specialist-SAP Application Security",
+      "url": "https://careers.ibm.com/careers/JobDetail?jobId=151006"
+    },
     "ibm:151244": {
       "active": true,
       "category": "AI/ML",
@@ -13681,6 +13696,51 @@
       "posted": null,
       "title": "AI Engineering Internship",
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=151244"
+    },
+    "ibm:151425": {
+      "active": true,
+      "category": "Data",
+      "company": "IBM",
+      "degrees": [],
+      "external_id": "151425",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "locations": [
+        "Giza, Egypt"
+      ],
+      "posted": null,
+      "title": "Data Engineer-Data Platforms-Databricks Internships",
+      "url": "https://careers.ibm.com/careers/JobDetail?jobId=151425"
+    },
+    "ibm:151427": {
+      "active": true,
+      "category": "Data",
+      "company": "IBM",
+      "degrees": [],
+      "external_id": "151427",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "locations": [
+        "Giza, Egypt"
+      ],
+      "posted": null,
+      "title": "Data Engineer-Data Platforms-Databricks Internships",
+      "url": "https://careers.ibm.com/careers/JobDetail?jobId=151427"
+    },
+    "ibm:151428": {
+      "active": true,
+      "category": "Data",
+      "company": "IBM",
+      "degrees": [],
+      "external_id": "151428",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "locations": [
+        "Giza, Egypt"
+      ],
+      "posted": null,
+      "title": "Data Engineer-Data Platforms-Databricks Internships",
+      "url": "https://careers.ibm.com/careers/JobDetail?jobId=151428"
     },
     "intel:JR0282639": {
       "active": false,
@@ -27099,6 +27159,21 @@
       "title": "Summer 2027 Intern - Software Engineer",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Software-Engineer_JR340771-1"
     },
+    "salesforce:JR353085": {
+      "active": true,
+      "category": "Security",
+      "company": "Salesforce",
+      "degrees": [],
+      "external_id": "JR353085",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "locations": [
+        "3 Locations"
+      ],
+      "posted": "2026-12-29",
+      "title": "Summer 2027 Intern - Product Management, Enterprise Security",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Product-Management--Enterprise-Security_JR353085"
+    },
     "salesforce:JR355842": {
       "active": false,
       "category": "Software",
@@ -27179,8 +27254,9 @@
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Software-Engineer--Security-Government-_JR364911-1"
     },
     "salesforce:JR364927": {
-      "active": true,
+      "active": false,
       "category": "Security",
+      "closed": "2026-12-29",
       "company": "Salesforce",
       "degrees": [],
       "external_id": "JR364927",
@@ -29867,5 +29943,5 @@
       "url": "https://wise.jobs/job/software-engineering-intern-in-london-jid-4355"
     }
   },
-  "updated_at": "2026-12-29T12:43:21Z"
+  "updated_at": "2026-12-29T21:20:24Z"
 }
