@@ -9347,9 +9347,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=128823"
     },
     "ibm:128824": {
-      "active": true,
+      "active": false,
       "category": "Data",
-      "closed": "2026-12-20",
+      "closed": "2026-12-29",
       "company": "IBM",
       "degrees": [],
       "external_id": "128824",
@@ -12173,14 +12173,14 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=140069"
     },
     "ibm:140091": {
-      "active": false,
+      "active": true,
       "category": "Software",
       "closed": "2026-12-22",
       "company": "IBM",
       "degrees": [],
       "external_id": "140091",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-29",
       "locations": [
         "Ehningen, Germany"
       ],
@@ -27064,7 +27064,7 @@
       "locations": [
         "Singapore - Singapore"
       ],
-      "posted": "2026-12-16",
+      "posted": "2026-12-15",
       "title": "Summer 2027 Intern - AI Research",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Singapore---Singapore/XMLNAME-2025-PhD-Intern---AI-Research--Singapore_JR267880-2"
     },
@@ -27189,7 +27189,7 @@
       "locations": [
         "2 Locations"
       ],
-      "posted": "2026-12-11",
+      "posted": "2026-12-10",
       "title": "Summer 2027 Intern - DevOps Engineer - Security & Government",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---DevOps-Engineer---Security---Government_JR364927-2"
     },
@@ -29867,5 +29867,5 @@
       "url": "https://wise.jobs/job/software-engineering-intern-in-london-jid-4355"
     }
   },
-  "updated_at": "2026-12-29T03:05:14Z"
+  "updated_at": "2026-12-29T12:43:21Z"
 }
