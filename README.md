@@ -7,7 +7,7 @@ GitHub Actions.
 
 🌐 **Check out the web version of the project: [emjumaev.github.io/FAANG-2027-Internships-Tracker](https://emjumaev.github.io/FAANG-2027-Internships-Tracker/)**
 
-> 🕐 Last updated: **2026-12-30 12:01:20 UTC** · 📌 **792** open internships
+> 🕐 Last updated: **2026-12-30 19:42:52 UTC** · 📌 **793** open internships
 > · 🆕 = added in the last 7 days · 🎓 Degree = BS / MS / PhD when the
 > title names one (— = not specified, usually open to all levels)
 
@@ -21,7 +21,7 @@ GitHub Actions.
 |---|---|
 | [Adobe](#adobe) | 8 |
 | [Airbnb](#airbnb) | 1 |
-| [Amazon](#amazon) | 129 |
+| [Amazon](#amazon) | 130 |
 | Anthropic | — |
 | [Apple](#apple) | 45 |
 | [Bloomberg](#bloomberg) | 1 |
@@ -91,6 +91,7 @@ GitHub Actions.
 
 | Role | Category | Degree | Location | Posted | First seen |
 |---|---|---|---|---|---|
+| [Acoustic Engineer Intern (Audio AI) - Taiwan, Ring Hardware](https://www.amazon.jobs/en/jobs/10639143/acoustic-engineer-intern-audio-ai-taiwan-ring-hardware) 🆕 | AI/ML | — | Taipei City, TWN | 2026-12-30 |
 | [Technical Infrastructure Program Manager Intern](https://www.amazon.jobs/en/jobs/10563243/technical-infrastructure-program-manager-intern) 🆕 | Backend/Infra | — | Mumbai, Maharashtra, IND | 2026-12-28 |
 | [Software Dev Engineer Intern - Devices Team Shenzhen, Failure Analysis Team](https://www.amazon.jobs/en/jobs/10636370/software-dev-engineer-intern-devices-team-shenzhen-failure-analysis-team) 🆕 | Software | — | Shenzhen, CHN | 2026-12-23 |
 | [Software Dev Engineer Intern - AI (Summer 2027), Amazon Devices & Services](https://www.amazon.jobs/en/jobs/10632879/software-dev-engineer-intern-ai-summer-2027-amazon-devices-services) | AI/ML | — | Taipei City, TWN | 2026-12-18 |
