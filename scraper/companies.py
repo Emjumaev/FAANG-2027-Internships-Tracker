@@ -42,6 +42,8 @@ COMPANIES = [
     {"name": "Lyft", "fetch": greenhouse.fetch, "token": "lyft"},
     {"name": "Coinbase", "fetch": greenhouse.fetch, "token": "coinbase"},
     {"name": "MongoDB", "fetch": greenhouse.fetch, "token": "mongodb"},
+    {"name": "Datadog", "fetch": greenhouse.fetch, "token": "datadog"},
+    {"name": "Rubrik", "fetch": greenhouse.fetch, "token": "rubrik"},
 
     # --- Ashby ---------------------------------------------------------------
     {"name": "OpenAI", "fetch": ashby.fetch, "org": "openai"},
