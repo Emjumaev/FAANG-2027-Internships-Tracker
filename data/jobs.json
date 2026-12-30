@@ -1388,8 +1388,9 @@
       "url": "https://www.amazon.jobs/en/jobs/10555873/2027-software-dev-engineer-intern-poland"
     },
     "amazon:10555877": {
-      "active": true,
+      "active": false,
       "category": "Backend/Infra",
+      "closed": "2026-12-30",
       "company": "Amazon",
       "degrees": [],
       "external_id": "10555877",
@@ -2342,8 +2343,9 @@
       "url": "https://www.amazon.jobs/en/jobs/10587087/system-development-engineer-intern-co-op-robotics-2027"
     },
     "amazon:10587269": {
-      "active": true,
+      "active": false,
       "category": "Backend/Infra",
+      "closed": "2026-12-30",
       "company": "Amazon",
       "degrees": [],
       "external_id": "10587269",
@@ -2650,8 +2652,9 @@
       "url": "https://www.amazon.jobs/en/jobs/10595274/slam-computer-vision-intern-rivr"
     },
     "amazon:10596307": {
-      "active": true,
+      "active": false,
       "category": "Backend/Infra",
+      "closed": "2026-12-30",
       "company": "Amazon",
       "degrees": [],
       "external_id": "10596307",
@@ -11622,14 +11625,14 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=137070"
     },
     "ibm:137086": {
-      "active": false,
+      "active": true,
       "category": "Backend/Infra",
       "closed": "2026-12-30",
       "company": "IBM",
       "degrees": [],
       "external_id": "137086",
       "first_seen": "2026-10-15",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "locations": [
         "Poughkeepsie, United States"
       ],
@@ -27139,7 +27142,7 @@
       "locations": [
         "Singapore - Singapore"
       ],
-      "posted": "2026-12-16",
+      "posted": "2026-12-15",
       "title": "Summer 2027 Intern - AI Research",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Singapore---Singapore/XMLNAME-2025-PhD-Intern---AI-Research--Singapore_JR267880-2"
     },
@@ -27185,7 +27188,7 @@
       "locations": [
         "3 Locations"
       ],
-      "posted": "2026-12-30",
+      "posted": "2026-12-29",
       "title": "Summer 2027 Intern - Product Management, Enterprise Security",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Product-Management--Enterprise-Security_JR353085"
     },
@@ -29958,5 +29961,5 @@
       "url": "https://wise.jobs/job/software-engineering-intern-in-london-jid-4355"
     }
   },
-  "updated_at": "2026-12-30T02:49:38Z"
+  "updated_at": "2026-12-30T12:01:20Z"
 }
