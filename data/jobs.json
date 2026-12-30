@@ -3504,6 +3504,21 @@
       "title": "Software Dev Engineer Intern - Devices Team Shenzhen, Failure Analysis Team",
       "url": "https://www.amazon.jobs/en/jobs/10636370/software-dev-engineer-intern-devices-team-shenzhen-failure-analysis-team"
     },
+    "amazon:10639143": {
+      "active": true,
+      "category": "AI/ML",
+      "company": "Amazon",
+      "degrees": [],
+      "external_id": "10639143",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "locations": [
+        "Taipei City, TWN"
+      ],
+      "posted": "2026-12-30",
+      "title": "Acoustic Engineer Intern (Audio AI) - Taiwan, Ring Hardware",
+      "url": "https://www.amazon.jobs/en/jobs/10639143/acoustic-engineer-intern-audio-ai-taiwan-ring-hardware"
+    },
     "amazon:3063220": {
       "active": false,
       "category": "Software",
@@ -29961,5 +29976,5 @@
       "url": "https://wise.jobs/job/software-engineering-intern-in-london-jid-4355"
     }
   },
-  "updated_at": "2026-12-30T12:01:20Z"
+  "updated_at": "2026-12-30T19:42:52Z"
 }
