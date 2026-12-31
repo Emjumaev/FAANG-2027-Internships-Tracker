@@ -3534,6 +3534,21 @@
       "title": "Acoustic Engineer Intern (Audio AI) - Taiwan, Ring Hardware",
       "url": "https://www.amazon.jobs/en/jobs/10639143/acoustic-engineer-intern-audio-ai-taiwan-ring-hardware"
     },
+    "amazon:10640394": {
+      "active": true,
+      "category": "Backend/Infra",
+      "company": "Amazon",
+      "degrees": [],
+      "external_id": "10640394",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "locations": [
+        "Seattle, Washington, USA"
+      ],
+      "posted": "2026-12-31",
+      "title": "Cloud Hardware Development Engineer intern, Summer 2027",
+      "url": "https://www.amazon.jobs/en/jobs/10640394/cloud-hardware-development-engineer-intern-summer-2027"
+    },
     "amazon:3063220": {
       "active": false,
       "category": "Software",
@@ -13295,14 +13310,14 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=149477"
     },
     "ibm:149488": {
-      "active": false,
+      "active": true,
       "category": "AI/ML",
       "closed": "2026-12-22",
       "company": "IBM",
       "degrees": [],
       "external_id": "149488",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-31",
       "locations": [
         "Multiple Cities"
       ],
@@ -30128,5 +30143,5 @@
       "url": "https://wise.jobs/job/software-engineering-intern-in-london-jid-4355"
     }
   },
-  "updated_at": "2026-12-31T18:01:27Z"
+  "updated_at": "2026-12-31T23:45:19Z"
 }
