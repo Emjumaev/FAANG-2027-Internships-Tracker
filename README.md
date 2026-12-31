@@ -7,7 +7,7 @@ GitHub Actions.
 
 🌐 **Check out the web version of the project: [emjumaev.github.io/FAANG-2027-Internships-Tracker](https://emjumaev.github.io/FAANG-2027-Internships-Tracker/)**
 
-> 🕐 Last updated: **2026-12-31 01:10:22 UTC** · 📌 **793** open internships
+> 🕐 Last updated: **2026-12-31 09:36:31 UTC** · 📌 **789** open internships
 > · 🆕 = added in the last 7 days · 🎓 Degree = BS / MS / PhD when the
 > title names one (— = not specified, usually open to all levels)
 
@@ -23,9 +23,9 @@ GitHub Actions.
 | [Airbnb](#airbnb) | 1 |
 | [Amazon](#amazon) | 131 |
 | Anthropic | — |
-| [Apple](#apple) | 45 |
+| [Apple](#apple) | 44 |
 | [Bloomberg](#bloomberg) | 1 |
-| [Cisco](#cisco) | 4 |
+| [Cisco](#cisco) | 3 |
 | [Cloudflare](#cloudflare) | 3 |
 | [Coinbase](#coinbase) | 2 |
 | [Databricks](#databricks) | 7 |
@@ -35,7 +35,7 @@ GitHub Actions.
 | GitHub | — |
 | [Google](#google) | 17 |
 | [Hudson River Trading](#hudson-river-trading) | 2 |
-| [IBM](#ibm) | 76 |
+| [IBM](#ibm) | 74 |
 | [Intel](#intel) | 39 |
 | [Jane Street](#jane-street) | 18 |
 | [Lyft](#lyft) | 8 |
@@ -229,7 +229,6 @@ GitHub Actions.
 |---|---|---|---|---|---|
 | [Internship - Data Science and Evaluation Methods, Siri Agentic Evaluation](https://jobs.apple.com/en-us/details/200701681/internship-data-science-and-evaluation-methods-siri-agentic-evaluation) | Data | — | Cambridge | 2026-12-18 |
 | [AI Developer Intern - LLM](https://jobs.apple.com/en-us/details/200698698/ai-developer-intern-llm) | AI/ML | — | Shanghai | 2026-12-17 |
-| [Internship - Software Engineering - AI-Assisted Baseband Debugging Evaluation, WTE](https://jobs.apple.com/en-us/details/200689711/internship-software-engineering-ai-assisted-baseband-debugging-evaluation-wte) | AI/ML | — | Munich | 2026-12-10 |
 | [Internship - Character Animation with Neural Networks](https://jobs.apple.com/en-us/details/200697249/internship-character-animation-with-neural-networks) | Backend/Infra | — | London | 2026-12-07 |
 | [Internship - Applied Machine Learning - Developer Publications Intelligence](https://jobs.apple.com/en-us/details/200698078/internship-applied-machine-learning-developer-publications-intelligence) | AI/ML | — | London | 2026-12-07 |
 | [2027 Apple Internship - Information Systems and Technology (Security)](https://jobs.apple.com/en-us/details/200697663/2027-apple-internship-information-systems-and-technology-security) | Security | — | Singapore | 2026-12-04 |
@@ -285,7 +284,6 @@ GitHub Actions.
 |---|---|---|---|---|---|
 | [Software Engineer Intern (Frontend)](https://careers.cisco.com/global/en/job/2034846) | Frontend | — | Krakow, Poland | 2026-12-21 |
 | [Software Engineer Intern (Backend)](https://careers.cisco.com/global/en/job/2034845) | Backend/Infra | — | Krakow, Poland | 2026-12-21 |
-| [Site Reliability Engineer I (Intern) - United States](https://careers.cisco.com/global/en/job/2029867) | Backend/Infra | — | Research Triangle Park, North Carolina, United States of America | 2026-12-21 |
 | [Test Engineer Intern, Vietnam](https://careers.cisco.com/global/en/job/2011415) | QA | — | Hanoi, Hà Nội, Vietnam | 2026-07-22 |
 
 ## Cloudflare
@@ -367,6 +365,10 @@ GitHub Actions.
 
 | Role | Category | Degree | Location | Posted | First seen |
 |---|---|---|---|---|---|
+| [[2027 IBM Consulting Internship] IT Consultant - Data](https://careers.ibm.com/careers/JobDetail?jobId=151443) 🆕 | Data | — | Seoul, Korea, Republic of | — |
+| [[2027 IBM Consulting Internship] Data Scientist - AI](https://careers.ibm.com/careers/JobDetail?jobId=151444) 🆕 | AI/ML | — | Seoul, Korea, Republic of | — |
+| [[2027 IBM Consulting Internship] AI Application Consultant](https://careers.ibm.com/careers/JobDetail?jobId=151439) 🆕 | AI/ML | — | Seoul, Korea, Republic of | — |
+| [[2027 IBM Consulting Internship] AI Application Consultant](https://careers.ibm.com/careers/JobDetail?jobId=151440) 🆕 | AI/ML | — | Seoul, Korea, Republic of | — |
 | [Oportunidad de Prácticas: Automatización en Desarrollo de Software](https://careers.ibm.com/careers/JobDetail?jobId=150850) 🆕 | Software | — | GUADALAJARA, Mexico | — |
 | [Package Specialist-SAP Application Security](https://careers.ibm.com/careers/JobDetail?jobId=151006) 🆕 | Security | — | Ciudad Autónoma De Buenos Aires, Argentina | — |
 | [Data Engineer-Data Platforms-Databricks Internships](https://careers.ibm.com/careers/JobDetail?jobId=151425) 🆕 | Data | — | Giza, Egypt | — |
@@ -417,7 +419,6 @@ GitHub Actions.
 | [Application Developer-Cloud FullStack Intern](https://careers.ibm.com/careers/JobDetail?jobId=140154) | Backend/Infra | — | BANGKOK, Thailand | — |
 | [Software and Go-To-Market Strategy Summer Intern](https://careers.ibm.com/careers/JobDetail?jobId=138967) | Software | — | Cambridge, United States | — |
 | [Quantum Network Engineer Intern 2027](https://careers.ibm.com/careers/JobDetail?jobId=133470) | Backend/Infra | — | Yorktown Heights, United States | — |
-| [[AI Foundation]Research Student Intern](https://careers.ibm.com/careers/JobDetail?jobId=131649) | AI/ML | — | Tokyo, Japan | — |
 | [Software Developer Intern 2027](https://careers.ibm.com/careers/JobDetail?jobId=128497) | Software | — | Multiple Cities | — |
 | [Research Intern — AI and Quantum Algorithms for Optimization 2027](https://careers.ibm.com/careers/JobDetail?jobId=132434) | AI/ML | — | Yorktown Heights, United States | — |
 | [Research Intern 2027 (3 months)  - Security & Privacy](https://careers.ibm.com/careers/JobDetail?jobId=134827) | Security | — | Dublin, Ireland | — |
@@ -428,11 +429,6 @@ GitHub Actions.
 | [Master@IBM Werkstudent - Software Developer (f/m/x)](https://careers.ibm.com/careers/JobDetail?jobId=135456) | Software | MS | Ehningen, Germany | — |
 | [Internship - Software Developer (f/m/x)](https://careers.ibm.com/careers/JobDetail?jobId=135502) | Software | — | Ehningen, Germany | — |
 | [Intern Data Engineers - AI & Analytics - 2027](https://careers.ibm.com/careers/JobDetail?jobId=128818) | AI/ML | — | Baton Rouge, United States | — |
-| [Intern Data Engineer - Data Services - 2027](https://careers.ibm.com/careers/JobDetail?jobId=128824) | Data | — | Baton Rouge, United States | — |
-| [Intern Data Engineer - AI & Analytics - 2027](https://careers.ibm.com/careers/JobDetail?jobId=129628) | AI/ML | — | Monroe, United States | — |
-| [Intern Application Developer – Oracle - 2027](https://careers.ibm.com/careers/JobDetail?jobId=128790) | Software | — | Baton Rouge, United States | — |
-| [Intern Application Developer – Adobe - 2027](https://careers.ibm.com/careers/JobDetail?jobId=128797) | Software | — | Buffalo, United States | — |
-| [Intern Application Developer - Oracle - 2027](https://careers.ibm.com/careers/JobDetail?jobId=128815) | Software | — | Baton Rouge, United States | — |
 | [Hardware and Systems Developer Intern 2027 -Austin, TX](https://careers.ibm.com/careers/JobDetail?jobId=130110) | Software | — | Austin, United States | — |
 | [Back End Developer Intern - NY POK JS - 2027](https://careers.ibm.com/careers/JobDetail?jobId=137106) | Backend/Infra | — | Poughkeepsie, United States | — |
 | [Back End Developer Intern - NY POK JO - 2027](https://careers.ibm.com/careers/JobDetail?jobId=137086) | Backend/Infra | — | Poughkeepsie, United States | — |
@@ -664,6 +660,7 @@ GitHub Actions.
 
 | Role | Category | Degree | Location | Posted | First seen |
 |---|---|---|---|---|---|
+| [Research Intern - AI Frameworks](https://apply.careers.microsoft.com/careers/job/1970393557167996) 🆕 | AI/ML | — | United States, Washington, Redmond | 2026-12-28 |
 | [Research Internship - Robotics and Control](https://apply.careers.microsoft.com/careers/job/1970393557158988) 🆕 | AI/ML | — | United Kingdom, Cambridgeshire, Cambridge | 2026-12-24 |
 | [Research Intern - MSR AI Interaction and Learning](https://apply.careers.microsoft.com/careers/job/1970393557141753) | AI/ML | — | United States, California, Mountain View; United States, Washington, Redmond | 2026-12-21 |
 | [Applied Scientist Intern - Multi-Person Tracking](https://apply.careers.microsoft.com/careers/job/1970393557140133) | AI/ML | — | United Kingdom, Cambridgeshire, Cambridge | 2026-12-21 |
@@ -691,7 +688,6 @@ GitHub Actions.
 | [Data Science: PhD Internship Opportunities - Redmond](https://apply.careers.microsoft.com/careers/job/1970393556982928) | Data | PhD | United States, Washington, Redmond | 2026-12-01 |
 | [Applied Scientist: Internship Opportunities, Turing](https://apply.careers.microsoft.com/careers/job/1970393557050150) | AI/ML | — | United States, Washington, Redmond | 2026-12-01 |
 | [Applied Science: PhD Internship Opportunities, Turing](https://apply.careers.microsoft.com/careers/job/1970393557050154) | AI/ML | PhD | United States, Washington, Redmond | 2026-12-01 |
-| [Cambridge Research Intern - Distributed AI systems for agentic workflows](https://apply.careers.microsoft.com/careers/job/1970393557106762) | AI/ML | — | United Kingdom, Cambridgeshire, Cambridge | 2026-11-27 |
 | [Research Intern - Machine Learning for Biology and Healthcare](https://apply.careers.microsoft.com/careers/job/1970393557097217) | AI/ML | — | United States, Washington, Redmond | 2026-11-25 |
 | [Research Intern - AI System Architecture Modeling and Performance](https://apply.careers.microsoft.com/careers/job/1970393557077583) | AI/ML | — | United States, Oregon, Hillsboro | 2026-11-20 |
 | [Research Intern - AI /Machine Learning Numerics & Efficiency](https://apply.careers.microsoft.com/careers/job/1970393557076215) | AI/ML | — | United States, California, Mountain View; United States, Washington, Redmond | 2026-11-20 |
@@ -942,8 +938,8 @@ GitHub Actions.
 
 | Role | Category | Degree | Location | Posted | First seen |
 |---|---|---|---|---|---|
-| [Summer 2027 Intern - Product Management, Enterprise Security](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Product-Management--Enterprise-Security_JR353085) 🆕 | Security | — | 3 Locations | 2026-12-30 |
-| [Summer 2027 Intern - AI Research](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Singapore---Singapore/XMLNAME-2025-PhD-Intern---AI-Research--Singapore_JR267880-2) | AI/ML | — | Singapore - Singapore | 2026-12-16 |
+| [Summer 2027 Intern - Product Management, Enterprise Security](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Product-Management--Enterprise-Security_JR353085) 🆕 | Security | — | 3 Locations | 2026-12-29 |
+| [Summer 2027 Intern - AI Research](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Singapore---Singapore/XMLNAME-2025-PhD-Intern---AI-Research--Singapore_JR267880-2) | AI/ML | — | Singapore - Singapore | 2026-12-15 |
 | [Summer 2027 Intern - AI Research Incubator](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---Palo-Alto/Summer-2027-Intern---AI-Foundry-Incubation_JR366655) | AI/ML | — | 2 Locations | 2026-11-11 |
 | [Summer 2027 Intern - Software Engineer (Security/Government)](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Software-Engineer--Security-Government-_JR364911-1) | Security | — | 2 Locations | 2026-10-30 |
 | [Summer 2027 Intern - AI Research](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---Palo-Alto/Summer-2027-Intern---AI-Research_JR365111-1) | AI/ML | — | California - Palo Alto | 2026-10-20 |
