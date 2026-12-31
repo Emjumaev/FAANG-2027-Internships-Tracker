@@ -5298,18 +5298,18 @@
       "url": "https://jobs.apple.com/en-us/details/200695453/internship-software-development-engineer"
     },
     "apple:200695667": {
-      "active": false,
+      "active": true,
       "category": "Software",
       "closed": "2026-11-27",
       "company": "Apple",
       "degrees": [],
       "external_id": "200695667",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-11-27",
+      "last_seen": "2026-12-31",
       "locations": [
         "Dublin"
       ],
-      "posted": "2026-11-25",
+      "posted": "2026-12-31",
       "title": "Software Engineering Intern, Apple Services - Dublin, Ireland",
       "url": "https://jobs.apple.com/en-us/details/200695667/software-engineering-intern-apple-services-dublin-ireland"
     },
@@ -11608,14 +11608,14 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=136983"
     },
     "ibm:137019": {
-      "active": false,
+      "active": true,
       "category": "Data",
       "closed": "2026-12-29",
       "company": "IBM",
       "degrees": [],
       "external_id": "137019",
       "first_seen": "2026-10-16",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-31",
       "locations": [
         "Ehningen, Germany"
       ],
@@ -11964,7 +11964,7 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=138776"
     },
     "ibm:138790": {
-      "active": false,
+      "active": true,
       "category": "Backend/Infra",
       "closed": "2026-12-29",
       "company": "IBM",
@@ -11973,7 +11973,7 @@
       ],
       "external_id": "138790",
       "first_seen": "2026-11-02",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-31",
       "locations": [
         "Ehningen, Germany"
       ],
@@ -13453,6 +13453,51 @@
       "title": "Low-Latency Query Processing on Fresh Data for Agentic Workloads",
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=150358"
     },
+    "ibm:150404": {
+      "active": true,
+      "category": "Backend/Infra",
+      "company": "IBM",
+      "degrees": [],
+      "external_id": "150404",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "locations": [
+        "GUADALAJARA, Mexico"
+      ],
+      "posted": null,
+      "title": "Practicante: Application Developer Cloud FullStack",
+      "url": "https://careers.ibm.com/careers/JobDetail?jobId=150404"
+    },
+    "ibm:150407": {
+      "active": true,
+      "category": "Backend/Infra",
+      "company": "IBM",
+      "degrees": [],
+      "external_id": "150407",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "locations": [
+        "GUADALAJARA, Mexico"
+      ],
+      "posted": null,
+      "title": "Practicante: Infrastructure Specialist-Platform Engineering Services",
+      "url": "https://careers.ibm.com/careers/JobDetail?jobId=150407"
+    },
+    "ibm:150409": {
+      "active": true,
+      "category": "Data",
+      "company": "IBM",
+      "degrees": [],
+      "external_id": "150409",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "locations": [
+        "Mexico City, Mexico"
+      ],
+      "posted": null,
+      "title": "Practicante: Data Specialist Operations Specialist (Monterrey)",
+      "url": "https://careers.ibm.com/careers/JobDetail?jobId=150409"
+    },
     "ibm:150415": {
       "active": true,
       "category": "Backend/Infra",
@@ -13745,6 +13790,21 @@
       "posted": null,
       "title": "AI Engineering Internship",
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=151244"
+    },
+    "ibm:151415": {
+      "active": true,
+      "category": "Software",
+      "company": "IBM",
+      "degrees": [],
+      "external_id": "151415",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "locations": [
+        "GUADALAJARA, Mexico"
+      ],
+      "posted": null,
+      "title": "Practicante: Application Developer",
+      "url": "https://careers.ibm.com/careers/JobDetail?jobId=151415"
     },
     "ibm:151425": {
       "active": true,
@@ -27542,7 +27602,7 @@
       "degrees": [],
       "external_id": "R0047179",
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-31",
       "locations": [
         "Los Angeles, California"
       ],
@@ -28347,7 +28407,7 @@
       "degrees": [],
       "external_id": "REF089622W",
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-31",
       "locations": [
         "NL - Amsterdam, Netherlands"
       ],
@@ -28378,7 +28438,7 @@
       "degrees": [],
       "external_id": "REF089675W",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-31",
       "locations": [
         "PL - Warsaw, Poland"
       ],
@@ -28731,11 +28791,11 @@
       ],
       "external_id": "REF091614W",
       "first_seen": "2026-12-13",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-31",
       "locations": [
         "US - Foster City, CA"
       ],
-      "posted": "2026-12-11",
+      "posted": "2026-12-10",
       "title": "Staff Research Scientist, Intern - PhD Quantum Security, Communications, and/or Networking",
       "url": "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/US---Foster-City-CA/Staff-Research-Scientist--Intern---PhD-Quantum-Security--Communications--and-or-Networking_REF091614W-1"
     },
@@ -30068,5 +30128,5 @@
       "url": "https://wise.jobs/job/software-engineering-intern-in-london-jid-4355"
     }
   },
-  "updated_at": "2026-12-31T09:36:31Z"
+  "updated_at": "2026-12-31T18:01:27Z"
 }
