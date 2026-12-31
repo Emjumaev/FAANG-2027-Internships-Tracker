@@ -7,7 +7,7 @@ GitHub Actions.
 
 🌐 **Check out the web version of the project: [emjumaev.github.io/FAANG-2027-Internships-Tracker](https://emjumaev.github.io/FAANG-2027-Internships-Tracker/)**
 
-> 🕐 Last updated: **2026-12-31 09:36:31 UTC** · 📌 **789** open internships
+> 🕐 Last updated: **2026-12-31 18:01:27 UTC** · 📌 **796** open internships
 > · 🆕 = added in the last 7 days · 🎓 Degree = BS / MS / PhD when the
 > title names one (— = not specified, usually open to all levels)
 
@@ -23,7 +23,7 @@ GitHub Actions.
 | [Airbnb](#airbnb) | 1 |
 | [Amazon](#amazon) | 131 |
 | Anthropic | — |
-| [Apple](#apple) | 44 |
+| [Apple](#apple) | 45 |
 | [Bloomberg](#bloomberg) | 1 |
 | [Cisco](#cisco) | 3 |
 | [Cloudflare](#cloudflare) | 3 |
@@ -35,7 +35,7 @@ GitHub Actions.
 | GitHub | — |
 | [Google](#google) | 17 |
 | [Hudson River Trading](#hudson-river-trading) | 2 |
-| [IBM](#ibm) | 74 |
+| [IBM](#ibm) | 80 |
 | [Intel](#intel) | 39 |
 | [Jane Street](#jane-street) | 18 |
 | [Lyft](#lyft) | 8 |
@@ -227,6 +227,7 @@ GitHub Actions.
 
 | Role | Category | Degree | Location | Posted | First seen |
 |---|---|---|---|---|---|
+| [Software Engineering Intern, Apple Services - Dublin, Ireland](https://jobs.apple.com/en-us/details/200695667/software-engineering-intern-apple-services-dublin-ireland) | Software | — | Dublin | 2026-12-31 |
 | [Internship - Data Science and Evaluation Methods, Siri Agentic Evaluation](https://jobs.apple.com/en-us/details/200701681/internship-data-science-and-evaluation-methods-siri-agentic-evaluation) | Data | — | Cambridge | 2026-12-18 |
 | [AI Developer Intern - LLM](https://jobs.apple.com/en-us/details/200698698/ai-developer-intern-llm) | AI/ML | — | Shanghai | 2026-12-17 |
 | [Internship - Character Animation with Neural Networks](https://jobs.apple.com/en-us/details/200697249/internship-character-animation-with-neural-networks) | Backend/Infra | — | London | 2026-12-07 |
@@ -369,6 +370,10 @@ GitHub Actions.
 | [[2027 IBM Consulting Internship] Data Scientist - AI](https://careers.ibm.com/careers/JobDetail?jobId=151444) 🆕 | AI/ML | — | Seoul, Korea, Republic of | — |
 | [[2027 IBM Consulting Internship] AI Application Consultant](https://careers.ibm.com/careers/JobDetail?jobId=151439) 🆕 | AI/ML | — | Seoul, Korea, Republic of | — |
 | [[2027 IBM Consulting Internship] AI Application Consultant](https://careers.ibm.com/careers/JobDetail?jobId=151440) 🆕 | AI/ML | — | Seoul, Korea, Republic of | — |
+| [Practicante: Infrastructure Specialist-Platform Engineering Services](https://careers.ibm.com/careers/JobDetail?jobId=150407) 🆕 | Backend/Infra | — | GUADALAJARA, Mexico | — |
+| [Practicante: Data Specialist Operations Specialist (Monterrey)](https://careers.ibm.com/careers/JobDetail?jobId=150409) 🆕 | Data | — | Mexico City, Mexico | — |
+| [Practicante: Application Developer Cloud FullStack](https://careers.ibm.com/careers/JobDetail?jobId=150404) 🆕 | Backend/Infra | — | GUADALAJARA, Mexico | — |
+| [Practicante: Application Developer](https://careers.ibm.com/careers/JobDetail?jobId=151415) 🆕 | Software | — | GUADALAJARA, Mexico | — |
 | [Oportunidad de Prácticas: Automatización en Desarrollo de Software](https://careers.ibm.com/careers/JobDetail?jobId=150850) 🆕 | Software | — | GUADALAJARA, Mexico | — |
 | [Package Specialist-SAP Application Security](https://careers.ibm.com/careers/JobDetail?jobId=151006) 🆕 | Security | — | Ciudad Autónoma De Buenos Aires, Argentina | — |
 | [Data Engineer-Data Platforms-Databricks Internships](https://careers.ibm.com/careers/JobDetail?jobId=151425) 🆕 | Data | — | Giza, Egypt | — |
@@ -417,8 +422,10 @@ GitHub Actions.
 | [LLM Adapters for Agentic Workflows- MSC/PHD Student Position- Research Lab](https://careers.ibm.com/careers/JobDetail?jobId=141838) | AI/ML | MS/PhD | Be'Er Sheva, Israel | — |
 | [Applied AI Specialist-Cloud FullStack Intern](https://careers.ibm.com/careers/JobDetail?jobId=140053) | AI/ML | — | Singapore, Singapore | — |
 | [Application Developer-Cloud FullStack Intern](https://careers.ibm.com/careers/JobDetail?jobId=140154) | Backend/Infra | — | BANGKOK, Thailand | — |
+| [Master@IBM - Werkstudent Linux Kernel Developer (f/m/x)](https://careers.ibm.com/careers/JobDetail?jobId=138790) | Backend/Infra | MS | Ehningen, Germany | — |
 | [Software and Go-To-Market Strategy Summer Intern](https://careers.ibm.com/careers/JobDetail?jobId=138967) | Software | — | Cambridge, United States | — |
 | [Quantum Network Engineer Intern 2027](https://careers.ibm.com/careers/JobDetail?jobId=133470) | Backend/Infra | — | Yorktown Heights, United States | — |
+| [Praktikum – Firmware Development, Test Analytics & Firmware Tooling (f/m/x)](https://careers.ibm.com/careers/JobDetail?jobId=137019) | Data | — | Ehningen, Germany | — |
 | [Software Developer Intern 2027](https://careers.ibm.com/careers/JobDetail?jobId=128497) | Software | — | Multiple Cities | — |
 | [Research Intern — AI and Quantum Algorithms for Optimization 2027](https://careers.ibm.com/careers/JobDetail?jobId=132434) | AI/ML | — | Yorktown Heights, United States | — |
 | [Research Intern 2027 (3 months)  - Security & Privacy](https://careers.ibm.com/careers/JobDetail?jobId=134827) | Security | — | Dublin, Ireland | — |
@@ -988,7 +995,7 @@ GitHub Actions.
 
 | Role | Category | Degree | Location | Posted | First seen |
 |---|---|---|---|---|---|
-| [Staff Research Scientist, Intern - PhD Quantum Security, Communications, and/or Networking](https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/US---Foster-City-CA/Staff-Research-Scientist--Intern---PhD-Quantum-Security--Communications--and-or-Networking_REF091614W-1) | Security | PhD | US - Foster City, CA | 2026-12-11 |
+| [Staff Research Scientist, Intern - PhD Quantum Security, Communications, and/or Networking](https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/US---Foster-City-CA/Staff-Research-Scientist--Intern---PhD-Quantum-Security--Communications--and-or-Networking_REF091614W-1) | Security | PhD | US - Foster City, CA | 2026-12-10 |
 | [Consulting & Analytics Summer Intern (Dutch Speakers)](https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/NL---Amsterdam-Netherlands/Consulting---Analytics-Summer-Intern_REF089622W-2) | Data | — | NL - Amsterdam, Netherlands | 2026-11-19 |
 | [Software Engineer Intern](https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/PL---Warsaw-Poland/Software-Engineer-Intern_REF089675W-2) | Software | — | PL - Warsaw, Poland | 2026-11-18 |
 
