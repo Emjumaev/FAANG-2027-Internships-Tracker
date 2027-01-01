@@ -7,7 +7,7 @@ GitHub Actions.
 
 🌐 **Check out the web version of the project: [emjumaev.github.io/FAANG-2027-Internships-Tracker](https://emjumaev.github.io/FAANG-2027-Internships-Tracker/)**
 
-> 🕐 Last updated: **2027-01-01 16:49:32 UTC** · 📌 **796** open internships
+> 🕐 Last updated: **2027-01-01 23:48:57 UTC** · 📌 **796** open internships
 > · 🆕 = added in the last 7 days · 🎓 Degree = BS / MS / PhD when the
 > title names one (— = not specified, usually open to all levels)
 
@@ -35,13 +35,13 @@ GitHub Actions.
 | GitHub | — |
 | [Google](#google) | 17 |
 | [Hudson River Trading](#hudson-river-trading) | 2 |
-| [IBM](#ibm) | 79 |
+| [IBM](#ibm) | 81 |
 | [Intel](#intel) | 39 |
 | [Jane Street](#jane-street) | 18 |
 | [Lyft](#lyft) | 8 |
 | Mastercard | — |
 | [Meta](#meta) | 131 |
-| [Microsoft](#microsoft) | 58 |
+| [Microsoft](#microsoft) | 56 |
 | [MongoDB](#mongodb) | 1 |
 | [NVIDIA](#nvidia) | 154 |
 | [Netflix](#netflix) | 3 |
@@ -392,6 +392,7 @@ GitHub Actions.
 | [Site Reliability Intern](https://careers.ibm.com/careers/JobDetail?jobId=150470) | Backend/Infra | — | GUADALAJARA, Mexico | — |
 | [Intern Quality Engineer – Software Testing and Automation – 2027](https://careers.ibm.com/careers/JobDetail?jobId=146957) | QA | — | Bedford, Canada | — |
 | [Site Reliability Engineer Professional - Internship](https://careers.ibm.com/careers/JobDetail?jobId=150085) | Backend/Infra | — | Heredia, Costa Rica | — |
+| [IBM Internship: Full-Stack Developer - Composable Commerce](https://careers.ibm.com/careers/JobDetail?jobId=149115) | Software | — | Multiple Cities | — |
 | [AI Native Hardware & Software Codesign internship 2027](https://careers.ibm.com/careers/JobDetail?jobId=149488) | AI/ML | — | Multiple Cities | — |
 | [Intern SAP AI and Process Automation Specialist – 2027](https://careers.ibm.com/careers/JobDetail?jobId=146962) | AI/ML | — | Bedford, Canada | — |
 | [X-Force Red Penetration Testing Intern (May 2027 - 4 months)](https://careers.ibm.com/careers/JobDetail?jobId=149346) | Security | — | Toronto, Canada | — |
@@ -402,6 +403,7 @@ GitHub Actions.
 | [Intern Applied AI Specialist – Cloud Full Stack Development – 2027](https://careers.ibm.com/careers/JobDetail?jobId=146960) | AI/ML | — | Bedford, Canada | — |
 | [Intern Application Developer – Contact Centre Solutions – 2027](https://careers.ibm.com/careers/JobDetail?jobId=149354) | Software | — | Bedford, Canada | — |
 | [Federal Developer Intern, Software Engineering (May 2027 - 4 Months)](https://careers.ibm.com/careers/JobDetail?jobId=148558) | Software | — | Ottawa, Canada | — |
+| [Data Services Developer Intern (May 2027 - 8 Months)](https://careers.ibm.com/careers/JobDetail?jobId=148465) | Data | — | Toronto, Canada | — |
 | [Data Services Consultant Intern (May 2027 - 8 Months)](https://careers.ibm.com/careers/JobDetail?jobId=148574) | Data | — | Toronto, Canada | — |
 | [Cyber Security Consultant Intern (May 2027 - 12 Months)](https://careers.ibm.com/careers/JobDetail?jobId=149511) | Security | — | Toronto, Canada | — |
 | [Customer Experience Developer Intern (May 2027 - 4 Months)](https://careers.ibm.com/careers/JobDetail?jobId=149047) | Software | — | Toronto, Canada | — |
@@ -687,12 +689,10 @@ GitHub Actions.
 | [Research Intern - Data Accelerator Pathfinding](https://apply.careers.microsoft.com/careers/job/1970393557138196) | Data | — | United States, California, Mountain View; United States, Oregon, Hillsboro | 2026-12-14 |
 | [Applied Sciences INTERN](https://apply.careers.microsoft.com/careers/job/1970393556917519) | AI/ML | — | India, Multiple Locations, Multiple Locations | 2026-12-14 |
 | [Research Intern - Compiler and Runtime Optimization of LLM Inference](https://apply.careers.microsoft.com/careers/job/1970393557132582) | AI/ML | — | United States, California, Mountain View; United States, Washington, Redmond | 2026-12-10 |
-| [Software Engineer: Intern Opportunities for University Students, CoreAI, Redmond, WA](https://apply.careers.microsoft.com/careers/job/1970393557114913) | Software | — | United States, Washington, Redmond | 2026-12-07 |
 | [Research Intern - AI System Architecture Modeling and Performance](https://apply.careers.microsoft.com/careers/job/1970393557115280) | AI/ML | — | United States, Oregon, Hillsboro; United States, Washington, Redmond | 2026-12-04 |
 | [Research Intern - Cryptography](https://apply.careers.microsoft.com/careers/job/1970393557114581) | Security | — | United States, Washington, Redmond | 2026-12-03 |
 | [Research Intern - AI for Digital Fabrication: Models, Materials and Machines](https://apply.careers.microsoft.com/careers/job/1970393557114605) | AI/ML | — | United States, Washington, Redmond | 2026-12-03 |
 | [Research Intern - AI-Assisted Hardware Design and Security](https://apply.careers.microsoft.com/careers/job/1970393557113289) | Security | — | United States, Washington, Redmond | 2026-12-02 |
-| [Data Science: PhD Internship Opportunities - Redmond](https://apply.careers.microsoft.com/careers/job/1970393556982928) | Data | PhD | United States, Washington, Redmond | 2026-12-01 |
 | [Applied Scientist: Internship Opportunities, Turing](https://apply.careers.microsoft.com/careers/job/1970393557050150) | AI/ML | — | United States, Washington, Redmond | 2026-12-01 |
 | [Applied Science: PhD Internship Opportunities, Turing](https://apply.careers.microsoft.com/careers/job/1970393557050154) | AI/ML | PhD | United States, Washington, Redmond | 2026-12-01 |
 | [Research Intern - Machine Learning for Biology and Healthcare](https://apply.careers.microsoft.com/careers/job/1970393557097217) | AI/ML | — | United States, Washington, Redmond | 2026-11-25 |
