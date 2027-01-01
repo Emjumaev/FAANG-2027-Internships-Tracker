@@ -11737,14 +11737,14 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=137105"
     },
     "ibm:137106": {
-      "active": false,
+      "active": true,
       "category": "Backend/Infra",
       "closed": "2027-01-01",
       "company": "IBM",
       "degrees": [],
       "external_id": "137106",
       "first_seen": "2026-10-15",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "locations": [
         "Poughkeepsie, United States"
       ],
@@ -11979,7 +11979,7 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=138776"
     },
     "ibm:138790": {
-      "active": false,
+      "active": true,
       "category": "Backend/Infra",
       "closed": "2027-01-01",
       "company": "IBM",
@@ -11988,7 +11988,7 @@
       ],
       "external_id": "138790",
       "first_seen": "2026-11-02",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "locations": [
         "Ehningen, Germany"
       ],
@@ -12992,9 +12992,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=148378"
     },
     "ibm:148465": {
-      "active": true,
+      "active": false,
       "category": "Data",
-      "closed": "2026-12-22",
+      "closed": "2027-01-01",
       "company": "IBM",
       "degrees": [],
       "external_id": "148465",
@@ -13184,9 +13184,9 @@
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=149103"
     },
     "ibm:149115": {
-      "active": true,
+      "active": false,
       "category": "Software",
-      "closed": "2026-12-22",
+      "closed": "2027-01-01",
       "company": "IBM",
       "degrees": [],
       "external_id": "149115",
@@ -16962,7 +16962,7 @@
       "url": "https://www.metacareers.com/jobs/1126525590244595"
     },
     "meta:1126899676481179": {
-      "active": false,
+      "active": true,
       "category": "AI/ML",
       "closed": "2027-01-01",
       "company": "Meta",
@@ -16971,7 +16971,7 @@
       ],
       "external_id": "1126899676481179",
       "first_seen": "2026-10-30",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "locations": [
         "Bellevue, WA",
         "Menlo Park, CA"
@@ -27325,7 +27325,7 @@
       "locations": [
         "Singapore - Singapore"
       ],
-      "posted": "2026-12-16",
+      "posted": "2026-12-15",
       "title": "Summer 2027 Intern - AI Research",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Singapore---Singapore/XMLNAME-2025-PhD-Intern---AI-Research--Singapore_JR267880-2"
     },
@@ -27371,7 +27371,7 @@
       "locations": [
         "3 Locations"
       ],
-      "posted": "2026-12-30",
+      "posted": "2026-12-29",
       "title": "Summer 2027 Intern - Product Management, Enterprise Security",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Product-Management--Enterprise-Security_JR353085"
     },
@@ -28811,7 +28811,7 @@
       "locations": [
         "US - Foster City, CA"
       ],
-      "posted": "2026-12-11",
+      "posted": "2026-12-10",
       "title": "Staff Research Scientist, Intern - PhD Quantum Security, Communications, and/or Networking",
       "url": "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/US---Foster-City-CA/Staff-Research-Scientist--Intern---PhD-Quantum-Security--Communications--and-or-Networking_REF091614W-1"
     },
@@ -30144,5 +30144,5 @@
       "url": "https://wise.jobs/job/software-engineering-intern-in-london-jid-4355"
     }
   },
-  "updated_at": "2027-01-01T07:04:47Z"
+  "updated_at": "2027-01-01T16:49:32Z"
 }
